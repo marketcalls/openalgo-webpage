@@ -2,7 +2,7 @@
 
 import { Button } from "@/components/ui/button"
 import { useI18n } from "@/components/i18n/LanguageProvider"
-import { Download, Laptop, Monitor, Terminal, ExternalLink, Github, Package, Chrome, FileSpreadsheet, GitBranch, BookOpen, Brain, Code2, Hexagon, Coffee, Hash, Wind, Plug, History, Layers, Bot, Smartphone, Globe, Puzzle, Gauge, TrendingUp, Cog, Network, BarChart3, FlaskConical, LineChart, PieChart, LayoutGrid, Activity, Calculator, Sigma } from "lucide-react"
+import { Download, Laptop, Monitor, Terminal, ExternalLink, Github, Package, Chrome, FileSpreadsheet, GitBranch, BookOpen, Brain, Code2, Hexagon, Coffee, Hash, Wind, Plug, History, Layers, Bot, Smartphone, Globe, Puzzle, Gauge, TrendingUp, Cog, Network, BarChart3, FlaskConical, LineChart, PieChart, LayoutGrid, Activity, Calculator, Sigma, ChartCandlestick, Crosshair } from "lucide-react"
 import { useEffect, useState } from "react"
 
 const iconAccents = [
@@ -43,7 +43,9 @@ export default function DownloadPage() {
     { title: "Go", description: t('home.sdk.goDesc'), icon: Wind, url: "https://github.com/marketcalls/openalgo-go", docs: "https://docs.openalgo.in/trading-platform/go" },
     { title: "Rust", description: t('home.sdk.rustDesc'), icon: Cog, url: "https://github.com/marketcalls/openalgo-rust", docs: "https://docs.openalgo.in/trading-platform/rust" },
     { title: "R", description: t('home.sdk.rDesc'), icon: BarChart3, url: "https://github.com/marketcalls/openalgo-R-library", docs: "https://docs.openalgo.in/trading-platform/r" },
-    { title: "MATLAB", description: t('home.sdk.matlabDesc'), icon: Sigma, url: "https://github.com/marketcalls/openalgo-matlab-library", docs: "https://docs.openalgo.in/trading-platform/matlab" }
+    { title: "MATLAB", description: t('home.sdk.matlabDesc'), icon: Sigma, url: "https://github.com/marketcalls/openalgo-matlab-library", docs: "https://docs.openalgo.in/trading-platform/matlab" },
+    { title: "MetaTrader 5", description: t('home.sdk.mt5Desc'), icon: ChartCandlestick, url: "https://github.com/marketcalls/openalgo-mt5-connector", docs: "https://docs.openalgo.in/trading-platform/metatrader-5" },
+    { title: "NinjaTrader 8", description: t('home.sdk.nt8Desc'), icon: Crosshair, url: "https://github.com/marketcalls/openalgo-nt8-connector", docs: "https://docs.openalgo.in/trading-platform/ninjatrader-8" }
   ]
 
   const integrations = [
@@ -70,6 +72,24 @@ export default function DownloadPage() {
     { title: "OpenBull", description: t('home.int.21Desc'), icon: TrendingUp, url: "https://github.com/marketcalls/openbull" }
   ]
 
+
+  // The MetaTrader 5 and NinjaTrader 8 SDKs ship one source zip per release.
+  const platformSdks = [
+    {
+      key: "mt5", title: "MetaTrader 5 SDK", icon: ChartCandlestick, version: "1.0.0",
+      desc: t('dl.mt5Desc'), req: t('dl.mt5Req'),
+      zip: "https://github.com/marketcalls/openalgo-mt5-connector/releases/download/v1.0.0/OpenAlgo-MQL5-v1.0.0.zip",
+      repo: "https://github.com/marketcalls/openalgo-mt5-connector",
+      docs: "https://docs.openalgo.in/trading-platform/metatrader-5",
+    },
+    {
+      key: "nt8", title: "NinjaTrader 8 SDK", icon: Crosshair, version: "1.0.0",
+      desc: t('dl.nt8Desc'), req: t('dl.nt8Req'),
+      zip: "https://github.com/marketcalls/openalgo-nt8-connector/releases/download/v1.0.0/OpenAlgo-NT8-v1.0.0.zip",
+      repo: "https://github.com/marketcalls/openalgo-nt8-connector",
+      docs: "https://docs.openalgo.in/trading-platform/ninjatrader-8",
+    },
+  ]
 
   // OpenAlgo Desktop's installers carry the version in their file names, so a
   // new release changes only this constant.
@@ -273,7 +293,7 @@ export default function DownloadPage() {
             <p className="text-sm text-on-surface-variant mb-5">
               {t('dl.sdkDescPre')} <strong className="text-on-surface">API v1</strong> {t('dl.sdkDescPost')}
             </p>
-            <div className="grid gap-4 sm:grid-cols-2 md:grid-cols-3">
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
               {sdks.map((sdk, index) => (
                 <div key={index} className="obsidian-card p-5 rounded-xl hover-lift group ghost-border relative">
                   <a href={sdk.url} target="_blank" rel="noopener noreferrer"
@@ -335,7 +355,7 @@ export default function DownloadPage() {
             <p className="text-sm text-on-surface-variant mb-5">
               {t('dl.docsDesc')}
             </p>
-            <div className="grid gap-3 md:grid-cols-2 lg:grid-cols-4">
+            <div className="grid gap-3 md:grid-cols-2 lg:grid-cols-5">
               {[
                 { icon: Code2, name: "Python", url: "https://docs.openalgo.in/trading-platform/python" },
                 { icon: Hexagon, name: "Node.js", url: "https://docs.openalgo.in/trading-platform/nodejs" },
@@ -344,6 +364,8 @@ export default function DownloadPage() {
                 { icon: Wind, name: "Go", url: "https://docs.openalgo.in/trading-platform/go" },
                 { icon: FileSpreadsheet, name: "Excel", url: "https://docs.openalgo.in/trading-platform/excel" },
                 { icon: Plug, name: "Amibroker", url: "https://docs.openalgo.in/trading-platform/amibroker/amibroker-plugin" },
+                { icon: ChartCandlestick, name: "MetaTrader 5", url: "https://docs.openalgo.in/trading-platform/metatrader-5" },
+                { icon: Crosshair, name: "NinjaTrader 8", url: "https://docs.openalgo.in/trading-platform/ninjatrader-8" },
                 { icon: Bot, name: "MCP / AI", url: "https://docs.openalgo.in/mcp" },
               ].map(({ icon: Icon, name, url }) => (
                 <a key={name} href={url} target="_blank" rel="noopener noreferrer" className="text-sm text-primary hover:underline flex items-center gap-2 font-label">
@@ -530,7 +552,7 @@ export default function DownloadPage() {
         </div>
 
         {/* Excel Add-in Section */}
-        <div>
+        <div className="mb-16">
           <h2 className="text-display-sm text-center mb-10 text-on-surface">
             <FileSpreadsheet className="inline h-8 w-8 mr-3 text-primary" />
             {t('dl.excelTitle')}
@@ -581,6 +603,52 @@ export default function DownloadPage() {
                 </div>
               </div>
             </div>
+          </div>
+        </div>
+
+        {/* Trading Platform SDKs Section */}
+        <div>
+          <h2 className="text-display-sm text-center mb-3 text-on-surface">{t('dl.tpTitle')}</h2>
+          <p className="text-center text-on-surface-variant mb-10 max-w-3xl mx-auto">{t('dl.tpSub')}</p>
+
+          <div className="grid gap-6 md:grid-cols-2">
+            {platformSdks.map(({ key, title, icon: Icon, version, desc, req, zip, repo, docs }) => (
+              <div key={key} className="rounded-xl surface-low p-8 ghost-border flex flex-col">
+                <h3 className="text-headline-sm mb-4 flex items-center gap-3 text-on-surface">
+                  <Icon className="h-6 w-6 text-primary" aria-hidden="true" />
+                  {title}
+                </h3>
+                <p className="text-sm leading-relaxed text-on-surface-variant mb-5">{desc}</p>
+                <ul className="space-y-1.5 text-sm text-on-surface-variant mb-6">
+                  {[req, t('dl.tpReq')].map(item => (
+                    <li key={item} className="flex items-start gap-3">
+                      <span className="w-1.5 h-1.5 rounded-full bg-primary mt-2 shrink-0" />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+                <div className="mt-auto p-5 rounded-xl surface-container">
+                  <div className="flex items-center justify-between mb-3">
+                    <span className="font-label text-label-lg text-on-surface">{t('dl.versionLabel').replace('{n}', version)}</span>
+                    <span className="font-label text-label-md text-tertiary">{t('dl.latest')}</span>
+                  </div>
+                  <Button className="w-full" asChild>
+                    <a href={zip}>
+                      <Download className="mr-2 h-4 w-4" />
+                      {t('dl.downloadFmt').replace('{x}', "ZIP")}
+                    </a>
+                  </Button>
+                  <div className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-sm font-label">
+                    <a href={docs} target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">
+                      {t('dl.viewDocs')} &rarr;
+                    </a>
+                    <a href={repo} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 text-primary hover:underline">
+                      <Github className="h-4 w-4" aria-hidden="true" /> GitHub
+                    </a>
+                  </div>
+                </div>
+              </div>
+            ))}
           </div>
         </div>
       </div>

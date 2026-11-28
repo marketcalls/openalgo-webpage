@@ -28,6 +28,7 @@ import {
   Server,
   Database,
   ChartCandlestick,
+  Crosshair,
   Blocks,
   Zap,
   ShieldCheck,
@@ -113,7 +114,9 @@ export default function Home() {
     { title: "Go SDK", description: t('home.sdk.goDesc'), icon: Wind, url: "https://github.com/marketcalls/openalgo-go" },
     { title: "Rust SDK", description: t('home.sdk.rustDesc'), icon: Cog, url: "https://github.com/marketcalls/openalgo-rust" },
     { title: "R SDK", description: t('home.sdk.rDesc'), icon: BarChart3, url: "https://github.com/marketcalls/openalgo-R-library" },
-    { title: "MATLAB SDK", description: t('home.sdk.matlabDesc'), icon: Sigma, url: "https://github.com/marketcalls/openalgo-matlab-library" }
+    { title: "MATLAB SDK", description: t('home.sdk.matlabDesc'), icon: Sigma, url: "https://github.com/marketcalls/openalgo-matlab-library" },
+    { title: "MetaTrader 5 SDK", description: t('home.sdk.mt5Desc'), icon: ChartCandlestick, url: "https://github.com/marketcalls/openalgo-mt5-connector" },
+    { title: "NinjaTrader 8 SDK", description: t('home.sdk.nt8Desc'), icon: Crosshair, url: "https://github.com/marketcalls/openalgo-nt8-connector" }
   ]
 
   const platformBlocks = [
@@ -135,7 +138,7 @@ export default function Home() {
     },
     {
       label: t('hero.intSdk'),
-      items: ["Python", "Node.js", "Java", ".NET", "Go", "Rust", "R", "MATLAB"],
+      items: ["Python", "Node.js", "Java", ".NET", "Go", "Rust", "R", "MATLAB", "MQL5", "NinjaScript"],
     },
     {
       label: t('hero.intAgents'),
@@ -500,7 +503,7 @@ export default function Home() {
                 <Package className="h-4 w-4" aria-hidden="true" />
                 {t('foss.sdkLabel')}
               </h3>
-              <div className="grid gap-4 sm:grid-cols-2 md:grid-cols-3">
+              <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
                 {sdks.map((sdk) => (
                   <a
                     key={sdk.title}

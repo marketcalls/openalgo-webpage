@@ -639,6 +639,13 @@ const en = {
   'dl.excelR2': "Windows 10/11 or macOS",
   'dl.excelR3': "OpenAlgo instance running",
   'dl.excelR4': "Valid API credentials",
+  'dl.tpTitle': "Trading Platform SDKs",
+  'dl.tpSub': "Trade Indian markets from MetaTrader 5 and NinjaTrader 8. Both SDKs use the same calls as the Python SDK and send every order through your own OpenAlgo server.",
+  'dl.mt5Desc': "Expert Advisors and scripts place orders, read the account, fetch market data and stream quotes through OpenAlgo. Requests are blocked in the Strategy Tester.",
+  'dl.nt8Desc': "Strategies, indicators and add-ons place orders, read the account, fetch market data and stream quotes through OpenAlgo. Requests are blocked during backtests and Market Replay.",
+  'dl.mt5Req': "MetaTrader 5 desktop terminal",
+  'dl.nt8Req': "NinjaTrader 8 desktop",
+  'dl.tpReq': "A running OpenAlgo server and its API key",
 
   // Open Varsity hub (/learn)
   'learn.title': "Open Varsity",
@@ -1955,6 +1962,8 @@ const en = {
   "home.sdk.rustDesc": "Official Rust SDK for OpenAlgo",
   "home.sdk.rDesc": "Official R SDK for OpenAlgo",
   "home.sdk.matlabDesc": "Official MATLAB SDK for OpenAlgo",
+  "home.sdk.mt5Desc": "MQL5 SDK for MetaTrader 5 Expert Advisors",
+  "home.sdk.nt8Desc": "NinjaScript SDK for NinjaTrader 8 strategies",
   "home.int.1Desc": "Trade from Excel spreadsheets",
   "home.int.2Desc": "OpenAlgo Plugin for Amibroker",
   "home.int.3Desc": "Python Library for backtesting",

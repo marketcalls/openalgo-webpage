@@ -664,6 +664,13 @@ const dict = {
   'dl.excelR2': 'Windows 10/11 или macOS',
   'dl.excelR3': 'Запущенный экземпляр OpenAlgo',
   'dl.excelR4': 'Действующие учётные данные API',
+  'dl.tpTitle': "SDK для торговых платформ",
+  'dl.tpSub': "Торгуйте на индийских рынках из MetaTrader 5 и NinjaTrader 8. Оба SDK используют те же вызовы, что и Python SDK, и отправляют каждый ордер через ваш собственный сервер OpenAlgo.",
+  'dl.mt5Desc': "Советники и скрипты выставляют ордера, читают счёт, получают рыночные данные и транслируют котировки через OpenAlgo. В Strategy Tester запросы блокируются.",
+  'dl.nt8Desc': "Стратегии, индикаторы и надстройки выставляют ордера, читают счёт, получают рыночные данные и транслируют котировки через OpenAlgo. Во время бэктестов и Market Replay запросы блокируются.",
+  'dl.mt5Req': "Настольный терминал MetaTrader 5",
+  'dl.nt8Req': "Настольная версия NinjaTrader 8",
+  'dl.tpReq': "Работающий сервер OpenAlgo и его API-ключ",
 
   // Batch C
   // Open Varsity hub (/learn)
@@ -1950,6 +1957,8 @@ const dict = {
   'home.sdk.rustDesc': "Официальный Rust SDK для OpenAlgo",
   'home.sdk.rDesc': "Официальный R SDK для OpenAlgo",
   'home.sdk.matlabDesc': "Официальный MATLAB SDK для OpenAlgo",
+  'home.sdk.mt5Desc': "MQL5 SDK для советников (Expert Advisors) MetaTrader 5",
+  'home.sdk.nt8Desc': "NinjaScript SDK для стратегий NinjaTrader 8",
   'home.int.1Desc': "Торгуйте прямо из таблиц Excel",
   'home.int.2Desc': "Плагин OpenAlgo для Amibroker",
   'home.int.3Desc': "Библиотека Python для бэктестинга",

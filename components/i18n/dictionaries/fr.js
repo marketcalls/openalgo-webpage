@@ -662,6 +662,13 @@ const dict = {
   'dl.excelR2': "Windows 10/11 ou macOS",
   'dl.excelR3': "Instance OpenAlgo en cours d'exécution",
   'dl.excelR4': "Identifiants API valides",
+  'dl.tpTitle': "SDK pour plateformes de trading",
+  'dl.tpSub': "Tradez les marchés indiens depuis MetaTrader 5 et NinjaTrader 8. Les deux SDK utilisent les mêmes appels que le SDK Python et envoient chaque ordre via votre propre serveur OpenAlgo.",
+  'dl.mt5Desc': "Les Expert Advisors et les scripts passent des ordres, lisent le compte, récupèrent les données de marché et diffusent les cotations via OpenAlgo. Les requêtes sont bloquées dans le Strategy Tester.",
+  'dl.nt8Desc': "Les stratégies, indicateurs et add-ons passent des ordres, lisent le compte, récupèrent les données de marché et diffusent les cotations via OpenAlgo. Les requêtes sont bloquées pendant les backtests et le Market Replay.",
+  'dl.mt5Req': "Terminal de bureau MetaTrader 5",
+  'dl.nt8Req': "NinjaTrader 8 pour ordinateur",
+  'dl.tpReq': "Un serveur OpenAlgo en marche et sa clé API",
 
   // Batch C
   'learn.title': "Open Varsity",
@@ -1946,6 +1953,8 @@ const dict = {
   'home.sdk.rustDesc': "SDK Rust officiel pour OpenAlgo",
   'home.sdk.rDesc': "SDK R officiel pour OpenAlgo",
   'home.sdk.matlabDesc': "SDK MATLAB officiel pour OpenAlgo",
+  'home.sdk.mt5Desc': "SDK MQL5 pour les Expert Advisors MetaTrader 5",
+  'home.sdk.nt8Desc': "SDK NinjaScript pour les stratégies NinjaTrader 8",
   'home.int.1Desc': "Tradez depuis des feuilles de calcul Excel",
   'home.int.2Desc': "Plugin OpenAlgo pour Amibroker",
   'home.int.3Desc': "Bibliothèque Python pour le backtesting",

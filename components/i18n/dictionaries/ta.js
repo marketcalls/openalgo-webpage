@@ -676,6 +676,13 @@ const dict = {
   'dl.excelR2': "Windows 10/11 அல்லது macOS",
   'dl.excelR3': "OpenAlgo இன்ஸ்டன்ஸ் இயங்குதல்",
   'dl.excelR4': "செல்லுபடியாகும் API க்ரெடென்ஷியல்கள்",
+  'dl.tpTitle': "டிரேடிங் தள SDK-கள்",
+  'dl.tpSub': "MetaTrader 5 மற்றும் NinjaTrader 8 இலிருந்து இந்தியச் சந்தைகளில் டிரேட் செய்யுங்கள். இரண்டு SDK-களும் Python SDK-யின் அதே அழைப்புகளைப் பயன்படுத்தி, ஒவ்வொரு ஆர்டரையும் உங்கள் சொந்த OpenAlgo சர்வர் வழியாக அனுப்புகின்றன.",
+  'dl.mt5Desc': "Expert Advisors மற்றும் ஸ்கிரிப்டுகள் OpenAlgo வழியாக ஆர்டர்களை இடுகின்றன, கணக்கைப் படிக்கின்றன, சந்தைத் தரவைப் பெறுகின்றன, கோட்களை ஸ்ட்ரீம் செய்கின்றன. Strategy Tester-இல் கோரிக்கைகள் தடுக்கப்படும்.",
+  'dl.nt8Desc': "உத்திகள், இண்டிகேட்டர்கள் மற்றும் ஆட்-ஆன்கள் OpenAlgo வழியாக ஆர்டர்களை இடுகின்றன, கணக்கைப் படிக்கின்றன, சந்தைத் தரவைப் பெறுகின்றன, கோட்களை ஸ்ட்ரீம் செய்கின்றன. பேக்டெஸ்ட் மற்றும் Market Replay நேரத்தில் கோரிக்கைகள் தடுக்கப்படும்.",
+  'dl.mt5Req': "MetaTrader 5 டெஸ்க்டாப் டெர்மினல்",
+  'dl.nt8Req': "NinjaTrader 8 டெஸ்க்டாப்",
+  'dl.tpReq': "இயங்கும் OpenAlgo சர்வர் மற்றும் அதன் API key",
 
   // Batch C
   // Open Varsity hub (/learn)
@@ -1962,6 +1969,8 @@ const dict = {
   'home.sdk.rustDesc': "OpenAlgo-க்கான அதிகாரப்பூர்வ Rust SDK",
   'home.sdk.rDesc': "OpenAlgo-க்கான அதிகாரப்பூர்வ R SDK",
   'home.sdk.matlabDesc': "OpenAlgo-க்கான அதிகாரப்பூர்வ MATLAB SDK",
+  'home.sdk.mt5Desc': "MetaTrader 5 Expert Advisors-க்கான MQL5 SDK",
+  'home.sdk.nt8Desc': "NinjaTrader 8 உத்திகளுக்கான NinjaScript SDK",
   'home.int.1Desc': "Excel ஸ்ப்ரெட்ஷீட்களிலிருந்து டிரேட் செய்யுங்கள்",
   'home.int.2Desc': "Amibroker-க்கான OpenAlgo பிளக்இன்",
   'home.int.3Desc': "பேக்டெஸ்டிங்கிற்கான Python லைப்ரரி",

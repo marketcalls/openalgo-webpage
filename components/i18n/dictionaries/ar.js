@@ -662,6 +662,13 @@ const dict = {
   'dl.excelR2': "Windows 10/11 أو macOS",
   'dl.excelR3': "نسخة OpenAlgo قيد التشغيل",
   'dl.excelR4': "بيانات اعتماد API صالحة",
+  'dl.tpTitle': "حزم SDK لمنصات التداول",
+  'dl.tpSub': "تداول في الأسواق الهندية من MetaTrader 5 و NinjaTrader 8. تستخدم الحزمتان الاستدعاءات نفسها الموجودة في Python SDK، وترسلان كل أمر عبر خادم OpenAlgo الخاص بك.",
+  'dl.mt5Desc': "تضع مستشارات Expert Advisors والسكربتات الأوامر، وتقرأ الحساب، وتجلب بيانات السوق، وتبث الأسعار عبر OpenAlgo. تُحجب الطلبات داخل Strategy Tester.",
+  'dl.nt8Desc': "تضع الاستراتيجيات والمؤشرات والإضافات الأوامر، وتقرأ الحساب، وتجلب بيانات السوق، وتبث الأسعار عبر OpenAlgo. تُحجب الطلبات أثناء الاختبار الخلفي و Market Replay.",
+  'dl.mt5Req': "منصة MetaTrader 5 لسطح المكتب",
+  'dl.nt8Req': "NinjaTrader 8 لسطح المكتب",
+  'dl.tpReq': "خادم OpenAlgo قيد التشغيل ومفتاح API الخاص به",
 
   // Batch C
   // Open Varsity hub (/learn)
@@ -1948,6 +1955,8 @@ const dict = {
   'home.sdk.rustDesc': "حزمة SDK الرسمية للغة Rust لـ OpenAlgo",
   'home.sdk.rDesc': "حزمة SDK الرسمية للغة R لـ OpenAlgo",
   'home.sdk.matlabDesc': "حزمة SDK الرسمية للغة MATLAB لـ OpenAlgo",
+  'home.sdk.mt5Desc': "حزمة MQL5 SDK لمستشاري Expert Advisors في MetaTrader 5",
+  'home.sdk.nt8Desc': "حزمة NinjaScript SDK لاستراتيجيات NinjaTrader 8",
   'home.int.1Desc': "تداول من جداول بيانات Excel",
   'home.int.2Desc': "إضافة OpenAlgo لبرنامج Amibroker",
   'home.int.3Desc': "مكتبة Python للاختبار الخلفي (Backtesting)",

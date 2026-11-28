@@ -664,6 +664,13 @@ const dict = {
   'dl.excelR2': 'Windows 10/11 یا macOS',
   'dl.excelR3': 'OpenAlgo انسٹنس چل رہا ہو',
   'dl.excelR4': 'درست API کریڈینشلز',
+  'dl.tpTitle': "ٹریڈنگ پلیٹ فارم SDKs",
+  'dl.tpSub': "MetaTrader 5 اور NinjaTrader 8 سے بھارتی مارکیٹوں میں ٹریڈ کریں۔ دونوں SDK وہی کالز استعمال کرتے ہیں جو Python SDK میں ہیں، اور ہر آرڈر آپ کے اپنے OpenAlgo سرور کے ذریعے بھیجتے ہیں۔",
+  'dl.mt5Desc': "Expert Advisors اور اسکرپٹس OpenAlgo کے ذریعے آرڈر لگاتے ہیں، اکاؤنٹ پڑھتے ہیں، مارکیٹ ڈیٹا لاتے ہیں اور کوٹس اسٹریم کرتے ہیں۔ Strategy Tester میں درخواستیں بلاک رہتی ہیں۔",
+  'dl.nt8Desc': "اسٹریٹجیز، انڈیکیٹرز اور ایڈ آنز OpenAlgo کے ذریعے آرڈر لگاتے ہیں، اکاؤنٹ پڑھتے ہیں، مارکیٹ ڈیٹا لاتے ہیں اور کوٹس اسٹریم کرتے ہیں۔ بیک ٹیسٹ اور Market Replay کے دوران درخواستیں بلاک رہتی ہیں۔",
+  'dl.mt5Req': "MetaTrader 5 ڈیسک ٹاپ ٹرمینل",
+  'dl.nt8Req': "NinjaTrader 8 ڈیسک ٹاپ",
+  'dl.tpReq': "چلتا ہوا OpenAlgo سرور اور اس کی API key",
 
   // Batch C
   // Open Varsity hub (/learn)
@@ -1946,6 +1953,8 @@ const dict = {
   'home.sdk.rustDesc': "OpenAlgo کے لیے آفیشل Rust SDK",
   'home.sdk.rDesc': "OpenAlgo کے لیے آفیشل R SDK",
   'home.sdk.matlabDesc': "OpenAlgo کے لیے آفیشل MATLAB SDK",
+  'home.sdk.mt5Desc': "MetaTrader 5 Expert Advisors کے لیے MQL5 SDK",
+  'home.sdk.nt8Desc': "NinjaTrader 8 اسٹریٹجیز کے لیے NinjaScript SDK",
   'home.int.1Desc': "Excel اسپریڈشیٹس سے ٹریڈ کریں",
   'home.int.2Desc': "Amibroker کے لیے OpenAlgo پلگ ان",
   'home.int.3Desc': "بیک ٹیسٹنگ کے لیے Python لائبریری",
