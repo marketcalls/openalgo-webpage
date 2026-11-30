@@ -3,6 +3,7 @@
 import { Button } from "@/components/ui/button"
 import { useI18n } from "@/components/i18n/LanguageProvider"
 import ProductScreen from "@/components/ProductScreen"
+import InstallCommand from "@/components/InstallCommand"
 import {
   Github,
   Code2,
@@ -192,7 +193,7 @@ export default function Home() {
 
           <div className="reveal reveal-4 mb-12 flex flex-wrap items-center justify-center gap-x-12 gap-y-6">
             {[
-              { icon: Download, value: "5,80,000+", label: t('hero.statDownloads') },
+              { icon: Download, value: "5,90,000+", label: t('hero.statDownloads') },
               { icon: Code2, value: "100%", label: t('hero.statOpenSource') },
               { icon: Star, value: "3,100+", label: t('hero.statStars') },
             ].map(({ icon: Icon, value, label }) => (
@@ -204,20 +205,7 @@ export default function Home() {
             ))}
           </div>
 
-          <div className="reveal reveal-5 mb-20 flex flex-col justify-center gap-4 sm:flex-row">
-            <Button asChild size="lg">
-              <a href="/getting-started" className="flex items-center">
-                {t('hero.ctaGetStarted')}
-                <ArrowRight className="ml-2 h-4 w-4" />
-              </a>
-            </Button>
-            <Button variant="outline" size="lg" asChild>
-              <a href="https://github.com/marketcalls/openalgo" className="flex items-center" target="_blank" rel="noopener noreferrer">
-                <Github className="mr-2 h-5 w-5" />
-                {t('hero.ctaGithub')}
-              </a>
-            </Button>
-          </div>
+          <InstallCommand className="reveal reveal-5 mb-20" />
 
           <ProductScreen
             id="dashboard"

@@ -331,6 +331,33 @@ the CPU limit. Two mitigations are in place; keep both:
   any deploy, verify all routes return 200 and `wrangler rollback <VERSION_ID>`
   immediately if not.
 
+## Install scripts (public/install.sh, public/install.ps1)
+
+- The home hero (`components/InstallCommand.jsx`) shows one command per OS that
+  runs these files from `https://openalgo.in/install.sh` and `/install.ps1`. The
+  same command installs on the first run (`git clone --filter=blob:none` into
+  `~/openalgo`, `uv sync`, start) and updates on every later run: refuse while
+  OpenAlgo or anything else holds its port, back up `db/`, stash edits to
+  tracked files, `git pull --ff-only`, `uv sync`, `uv run
+  upgrade/migrate_all.py`, start `uv run app.py`. They mirror
+  `install/update.bat` in the openalgo repo; when that procedure changes,
+  change these too.
+- `install.sh` must stay LF (`.gitattributes` pins it): bash refuses a CRLF
+  script. Editing tools on Windows write CRLF, so check `grep -c $'\r'
+  public/install.sh` prints 0 before a deploy. It must run on macOS's bash 3.2
+  (no associative arrays, `${x,,}` or `mapfile`).
+- `install.ps1` targets Windows PowerShell 5.1 through `irm | iex`: keep it
+  ASCII (irm decodes without a charset), never call `exit` (it closes the
+  user's window; errors throw a marker that the last block catches), and read
+  native failures from `$LASTEXITCODE`, not `$ErrorActionPreference`.
+- Both run inside one function or script block called on the last line, so a
+  download cut off part way runs nothing.
+- Tested 2026-11-30: Linux in WSL (fresh install and start, update with
+  backup, stash and migrations, and each refusal) and Windows (the same
+  without starting OpenAlgo). Never start a test install on a machine where
+  OpenAlgo already runs: its publishers would join that instance's ZeroMQ bus.
+  macOS has not been run on hardware.
+
 ## Content & voice conventions
 
 - No emojis or icons in code or logger output.

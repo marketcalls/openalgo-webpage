@@ -1,0 +1,5 @@
+# The install scripts are served as-is from openalgo.in. bash refuses a script
+# with CRLF line endings, so install.sh must stay LF on every checkout,
+# including Windows ones with core.autocrlf=true.
+public/install.sh text eol=lf
+public/install.ps1 text eol=crlf
