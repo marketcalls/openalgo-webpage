@@ -3,3 +3,5 @@
 # including Windows ones with core.autocrlf=true.
 public/install.sh text eol=lf
 public/install.ps1 text eol=crlf
+# Cloudflare reads public/_headers as shipped; keep it LF as it was tested.
+public/_headers text eol=lf
