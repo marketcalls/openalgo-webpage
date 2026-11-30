@@ -81,17 +81,39 @@
         Write-OaOk (& git --version)
     }
 
+    # The folders uv's own installer puts it in, in the installer's order.
+    function Get-OaUvDirs {
+        $dirs = @()
+        if ($env:UV_INSTALL_DIR) { $dirs += $env:UV_INSTALL_DIR }
+        if ($env:XDG_BIN_HOME) { $dirs += $env:XDG_BIN_HOME }
+        if ($env:XDG_DATA_HOME) { $dirs += (Join-Path $env:XDG_DATA_HOME '..\bin') }
+        $dirs += (Join-Path $HOME '.local\bin')
+        $dirs += (Join-Path $HOME '.cargo\bin')
+        return $dirs
+    }
+
+    # Puts the first of those folders that holds uv at the front of PATH.
+    function Use-OaInstalledUv {
+        foreach ($dir in (Get-OaUvDirs)) {
+            if (Test-Path -LiteralPath (Join-Path $dir 'uv.exe')) {
+                $env:Path = "$dir;$env:Path"
+                return $true
+            }
+        }
+        return $false
+    }
+
     function Confirm-OaUv {
-        $uvBin = Join-Path $env:USERPROFILE '.local\bin'
-        if (-not (Test-OaCommand 'uv') -and (Test-Path -LiteralPath (Join-Path $uvBin 'uv.exe'))) {
-            $env:Path = "$uvBin;$env:Path"
+        if (-not (Test-OaCommand 'uv')) {
+            [void](Use-OaInstalledUv)
         }
         if (-not (Test-OaCommand 'uv')) {
-            Write-OaLine '  Installing uv, which sets up Python for OpenAlgo...'
+            Write-OaLine '  uv is not installed. Installing it (it sets up Python for OpenAlgo)...'
             & powershell -NoProfile -ExecutionPolicy ByPass -Command '[Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor 3072; irm https://astral.sh/uv/install.ps1 | iex'
-            Update-OaPath
-            if (-not (Test-OaCommand 'uv') -and (Test-Path -LiteralPath (Join-Path $uvBin 'uv.exe'))) {
-                $env:Path = "$uvBin;$env:Path"
+            # Use the copy just installed, even if an older one is on PATH;
+            # otherwise pick up the PATH the installer saved for new windows.
+            if (-not (Use-OaInstalledUv)) {
+                Update-OaPath
             }
         }
         if (-not (Test-OaCommand 'uv')) {

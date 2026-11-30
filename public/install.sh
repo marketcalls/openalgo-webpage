@@ -117,25 +117,46 @@ ensure_git() {
     ok "$(git --version)"
 }
 
+# The folders uv's own installer puts it in, in the installer's order.
+uv_dirs() {
+    if [ -n "${UV_INSTALL_DIR:-}" ]; then printf '%s\n' "$UV_INSTALL_DIR"; fi
+    if [ -n "${XDG_BIN_HOME:-}" ]; then printf '%s\n' "$XDG_BIN_HOME"; fi
+    if [ -n "${XDG_DATA_HOME:-}" ]; then printf '%s\n' "$XDG_DATA_HOME/../bin"; fi
+    printf '%s\n' "$HOME/.local/bin" "$HOME/.cargo/bin"
+}
+
+# Puts the first of those folders that holds uv at the front of PATH.
+use_installed_uv() {
+    local bindir
+    while IFS= read -r bindir; do
+        if [ -n "$bindir" ] && [ -x "$bindir/uv" ]; then
+            PATH="$bindir:$PATH"
+            export PATH
+            return 0
+        fi
+    done <<EOF
+$(uv_dirs)
+EOF
+    return 1
+}
+
 ensure_uv() {
     if ! command -v uv >/dev/null 2>&1; then
-        for bindir in "$HOME/.local/bin" "$HOME/.cargo/bin"; do
-            if [ -x "$bindir/uv" ]; then
-                PATH="$bindir:$PATH"
-                export PATH
-                break
-            fi
-        done
+        use_installed_uv || true
     fi
     if ! command -v uv >/dev/null 2>&1; then
-        say "  Installing uv, which sets up Python for OpenAlgo..."
+        say "  uv is not installed. Installing it (it sets up Python for OpenAlgo)..."
         if command -v curl >/dev/null 2>&1; then
             curl -LsSf https://astral.sh/uv/install.sh | sh
         elif command -v wget >/dev/null 2>&1; then
             wget -qO- https://astral.sh/uv/install.sh | sh
+        else
+            die "uv is not installed, and neither curl nor wget is available to download it." \
+                "Install curl with your system's package manager, then run the install command again:" \
+                "$INSTALL_CMD"
         fi
-        PATH="$HOME/.local/bin:$PATH"
-        export PATH
+        # Use the copy just installed, even if an older one is on PATH.
+        use_installed_uv || true
     fi
     if ! command -v uv >/dev/null 2>&1; then
         die "uv could not be installed." \
