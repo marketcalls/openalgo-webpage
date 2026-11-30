@@ -2,7 +2,7 @@
 
 import { Button } from "@/components/ui/button"
 import { useI18n } from "@/components/i18n/LanguageProvider"
-import { Download, Laptop, Monitor, Terminal, ExternalLink, Github, Package, Chrome, FileSpreadsheet, GitBranch, BookOpen, Brain, Code2, Hexagon, Coffee, Hash, Wind, Plug, History, Layers, Bot, Smartphone, Globe, Puzzle, Gauge, TrendingUp, Cog, Network, BarChart3, FlaskConical, LineChart, PieChart, LayoutGrid, Activity, Calculator, Sigma, ChartCandlestick, Crosshair } from "lucide-react"
+import { Download, Laptop, Monitor, Terminal, ExternalLink, Github, Package, Chrome, FileSpreadsheet, GitBranch, BookOpen, Brain, Code2, Hexagon, Coffee, Hash, Wind, Plug, History, Layers, Bot, Smartphone, Globe, Puzzle, Gauge, TrendingUp, Cog, Network, BarChart3, FlaskConical, LineChart, PieChart, LayoutGrid, Activity, Calculator, Sigma, ChartCandlestick, Crosshair, Tv, Radio } from "lucide-react"
 import { useEffect, useState } from "react"
 
 const iconAccents = [
@@ -62,10 +62,12 @@ export default function DownloadPage() {
     { title: "OpenStatz", description: t('home.int.15Desc'), icon: PieChart, url: "https://github.com/marketcalls/openstatz" },
     { title: "OpenAlgo Heatmap", description: t('home.int.16Desc'), icon: LayoutGrid, url: "https://github.com/marketcalls/openalgo-heatmap" },
     { title: "OpenQuest", description: t('home.int.17Desc'), icon: Activity, url: "https://github.com/marketcalls/openquest" },
+    { title: "tickpipe", description: t('home.int.24Desc'), icon: Radio, url: "https://github.com/marketcalls/tickpipe" },
     { title: "Marginism", description: t('home.int.18Desc'), icon: Calculator, url: "https://github.com/marketcalls/marginism" },
     { title: "OpenGreeks", description: t('home.int.20Desc'), icon: Sigma, url: "https://github.com/marketcalls/opengreeks" },
     { title: "OpenScript", description: t('home.int.19Desc'), icon: Code2, url: "https://github.com/marketcalls/openscript", docs: "/script" },
     { title: "OpenAlgo Mobile", description: t('home.int.10Desc'), icon: Smartphone, url: "https://github.com/marketcalls/openalgo-mobile" },
+    { title: "OpenAlgo TV", description: t('home.int.23Desc'), icon: Tv, url: "https://github.com/marketcalls/openalgo-tv" },
     { title: "Web Portal", description: t('home.int.11Desc'), icon: Globe, url: "https://github.com/marketcalls/openalgo-webpage" },
     { title: "Chrome Plugin", description: t('home.int.12Desc'), icon: Puzzle, url: "https://github.com/marketcalls/openalgo-chrome" },
     { title: "Fast Scalper", description: t('home.int.13Desc'), icon: Gauge, url: "https://github.com/marketcalls/fastscalper-tauri" },

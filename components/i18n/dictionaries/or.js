@@ -1978,6 +1978,8 @@ const dict = {
   'home.int.20Desc': "Python ପାଇଁ ଦ୍ରୁତ ଅପ୍ସନ୍ ପ୍ରାଇସିଂ ଏବଂ Greeks",
   'home.int.21Desc': "ସେଲ୍ଫ-ହୋଷ୍ଟେବଲ୍ ଅପ୍ସନ୍ ଟ୍ରେଡିଂ ପ୍ଲାଟଫର୍ମ",
   "home.int.22Desc": "ଆପଣଙ୍କ ନିଜ କମ୍ପ୍ୟୁଟରରେ OpenAlgo (Rust + Tauri)",
+  "home.int.23Desc": "କୋଡ୍ ସାଇନ-ଇନ୍ ସହ କେବଳ ଚାର୍ଟିଂ Android TV ଆପ୍। ବିକାଶ ଚାଲିଛି",
+  "home.int.24Desc": "ଲାଇଭ୍ ଟିକ୍ ରେକର୍ଡ, ସଂରକ୍ଷଣ ଏବଂ ମାର୍କେଟ ସିମୁଲେଟର ଭାବେ ରିପ୍ଲେ କରନ୍ତୁ (Python)",
   'home.ai.mcpTag1': "25+ ବିଲ୍ଟ-ଇନ୍ ଆକ୍ସନ୍",
   'home.ai.mcpTag2': "Claude / Cursor / Windsurf / ChatGPT",
   'home.ai.mcpTag3': "ଆପଣଙ୍କ କମ୍ପ୍ୟୁଟରରେ ଚାଲେ",

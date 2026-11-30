@@ -1987,6 +1987,8 @@ const dict = {
   'home.int.20Desc': "Precificação rápida de opções e Gregas para Python",
   'home.int.21Desc': "Plataforma auto-hospedável de negociação de opções",
   "home.int.22Desc": "OpenAlgo no seu próprio computador (Rust + Tauri)",
+  "home.int.23Desc": "App de Android TV só para gráficos, com login por código. Em desenvolvimento",
+  "home.int.24Desc": "Grave, armazene e reproduza ticks ao vivo como simulador de mercado (Python)",
   'home.ai.mcpTag1': "Mais de 25 ações integradas",
   'home.ai.mcpTag2': "Claude / Cursor / Windsurf / ChatGPT",
   'home.ai.mcpTag3': "Roda no seu computador",

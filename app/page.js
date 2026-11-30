@@ -52,6 +52,8 @@ import {
   Users,
   Terminal,
   Monitor,
+  Tv,
+  Radio,
 } from "lucide-react"
 
 function ProjectIcon({ icon: Icon, size = "h-5 w-5" }) {
@@ -163,6 +165,7 @@ export default function Home() {
     { title: "Indicator Skills", description: t('home.int.8Desc'), icon: BarChart3, url: "/skills" },
     { title: "Backtesting Skills", description: t('home.int.9Desc'), icon: FlaskConical, url: "/skills" },
     { title: "OpenAlgo Mobile", description: t('home.int.10Desc'), icon: Smartphone, url: "https://github.com/marketcalls/openalgo-mobile" },
+    { title: "OpenAlgo TV", description: t('home.int.23Desc'), icon: Tv, url: "https://github.com/marketcalls/openalgo-tv" },
     { title: "Web Portal", description: t('home.int.11Desc'), icon: Globe, url: "https://github.com/marketcalls/openalgo-webpage" },
     { title: "Chrome Plugin", description: t('home.int.12Desc'), icon: Puzzle, url: "https://github.com/marketcalls/openalgo-chrome" },
     { title: "Fast Scalper", description: t('home.int.13Desc'), icon: Gauge, url: "https://github.com/marketcalls/fastscalper-tauri" },
@@ -170,6 +173,7 @@ export default function Home() {
     { title: "OpenStatz", description: t('home.int.15Desc'), icon: PieChart, url: "https://github.com/marketcalls/openstatz" },
     { title: "OpenAlgo Heatmap", description: t('home.int.16Desc'), icon: LayoutGrid, url: "https://github.com/marketcalls/openalgo-heatmap" },
     { title: "OpenQuest", description: t('home.int.17Desc'), icon: Activity, url: "https://github.com/marketcalls/openquest" },
+    { title: "tickpipe", description: t('home.int.24Desc'), icon: Radio, url: "https://github.com/marketcalls/tickpipe" },
     { title: "Marginism", description: t('home.int.18Desc'), icon: Calculator, url: "https://github.com/marketcalls/marginism" },
     { title: "OpenScript", description: t('home.int.19Desc'), icon: Code2, url: "https://github.com/marketcalls/openscript" },
     { title: "OpenGreeks", description: t('home.int.20Desc'), icon: Sigma, url: "https://github.com/marketcalls/opengreeks" },

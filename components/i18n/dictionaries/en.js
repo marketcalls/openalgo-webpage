@@ -1990,6 +1990,8 @@ const en = {
   "home.int.20Desc": "Fast options pricing & Greeks for Python",
   "home.int.21Desc": "Self Hostable Options Trading Platform",
   "home.int.22Desc": "OpenAlgo on your own computer (Rust + Tauri)",
+  "home.int.23Desc": "Charting-only Android TV app with code sign-in. In development",
+  "home.int.24Desc": "Record, store and replay live ticks as a market simulator (Python)",
   "home.ai.mcpTag1": "25+ built-in actions",
   "home.ai.mcpTag2": "Claude / Cursor / Windsurf / ChatGPT",
   "home.ai.mcpTag3": "Runs on your computer",

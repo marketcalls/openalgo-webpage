@@ -1981,6 +1981,8 @@ const dict = {
   'home.int.20Desc': "Python کے لیے تیز آپشنز پرائسنگ اور گریکس",
   'home.int.21Desc': "سیلف ہوسٹیبل آپشنز ٹریڈنگ پلیٹ فارم",
   "home.int.22Desc": "آپ کے اپنے کمپیوٹر پر OpenAlgo (Rust + Tauri)",
+  "home.int.23Desc": "کوڈ سائن اِن کے ساتھ صرف چارٹنگ والی Android TV ایپ۔ زیرِ تیاری",
+  "home.int.24Desc": "لائیو ٹکس ریکارڈ، محفوظ اور مارکیٹ سمیولیٹر کی طرح ری پلے کریں (Python)",
   'home.ai.mcpTag1': "25+ بلٹ ان ایکشنز",
   'home.ai.mcpTag2': "Claude / Cursor / Windsurf / ChatGPT",
   'home.ai.mcpTag3': "آپ کے کمپیوٹر پر چلتا ہے",

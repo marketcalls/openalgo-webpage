@@ -1985,6 +1985,8 @@ const dict = {
   'home.int.20Desc': "Быстрый расчёт цен опционов и греков для Python",
   'home.int.21Desc': "Self-hosted платформа для торговли опционами",
   "home.int.22Desc": "OpenAlgo на вашем собственном компьютере (Rust + Tauri)",
+  "home.int.23Desc": "Приложение для Android TV только для графиков, вход по коду. В разработке",
+  "home.int.24Desc": "Запись, хранение и воспроизведение живых тиков как симулятор рынка (Python)",
   'home.ai.mcpTag1': "25+ встроенных действий",
   'home.ai.mcpTag2': "Claude / Cursor / Windsurf / ChatGPT",
   'home.ai.mcpTag3': "Работает на вашем компьютере",

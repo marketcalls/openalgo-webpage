@@ -1996,6 +1996,8 @@ const dict = {
   'home.int.20Desc': "Python માટે ઝડપી ઓપ્શન્સ પ્રાઈસિંગ અને ગ્રીક્સ",
   'home.int.21Desc': "સેલ્ફ-હોસ્ટેબલ ઓપ્શન્સ ટ્રેડિંગ પ્લેટફોર્મ",
   "home.int.22Desc": "તમારા પોતાના કમ્પ્યુટર પર OpenAlgo (Rust + Tauri)",
+  "home.int.23Desc": "કોડ સાઇન-ઇન સાથેની ફક્ત ચાર્ટિંગ Android TV એપ. વિકાસમાં",
+  "home.int.24Desc": "લાઇવ ટિક્સ રેકોર્ડ, સ્ટોર કરો અને માર્કેટ સિમ્યુલેટર તરીકે રિપ્લે કરો (Python)",
   'home.ai.mcpTag1': "25+ બિલ્ટ-ઇન એક્શન્સ",
   'home.ai.mcpTag2': "Claude / Cursor / Windsurf / ChatGPT",
   'home.ai.mcpTag3': "તમારા કમ્પ્યુટર પર ચાલે છે",

@@ -1998,6 +1998,8 @@ const dict = {
   'home.int.20Desc': "Python కోసం వేగవంతమైన ఆప్షన్స్ ప్రైసింగ్ & గ్రీక్స్",
   'home.int.21Desc': "సెల్ఫ్-హోస్టబుల్ ఆప్షన్స్ ట్రేడింగ్ ప్లాట్‌ఫారమ్",
   "home.int.22Desc": "మీ సొంత కంప్యూటర్‌లో OpenAlgo (Rust + Tauri)",
+  "home.int.23Desc": "కోడ్ సైన్-ఇన్‌తో కేవలం చార్టింగ్ కోసం Android TV యాప్. అభివృద్ధిలో ఉంది",
+  "home.int.24Desc": "లైవ్ టిక్‌లను రికార్డ్ చేసి, నిల్వ చేసి, మార్కెట్ సిమ్యులేటర్‌గా రీప్లే చేయండి (Python)",
   'home.ai.mcpTag1': "25+ బిల్ట్-ఇన్ యాక్షన్‌లు",
   'home.ai.mcpTag2': "Claude / Cursor / Windsurf / ChatGPT",
   'home.ai.mcpTag3': "మీ కంప్యూటర్‌పై రన్ అవుతుంది",

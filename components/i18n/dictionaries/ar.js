@@ -1983,6 +1983,8 @@ const dict = {
   'home.int.20Desc': "تسعير سريع للخيارات وحساب اليونانيات للغة Python",
   'home.int.21Desc': "منصة تداول خيارات قابلة للاستضافة الذاتية",
   "home.int.22Desc": "OpenAlgo على حاسوبك الخاص (Rust + Tauri)",
+  "home.int.23Desc": "تطبيق Android TV للرسوم البيانية فقط مع تسجيل الدخول برمز. قيد التطوير",
+  "home.int.24Desc": "سجّل التيكات الحية واحفظها وأعد تشغيلها كمحاكي للسوق (Python)",
   'home.ai.mcpTag1': "أكثر من 25 إجراءً مدمجًا",
   'home.ai.mcpTag2': "Claude / Cursor / Windsurf / ChatGPT",
   'home.ai.mcpTag3': "يعمل على جهاز الكمبيوتر الخاص بك",

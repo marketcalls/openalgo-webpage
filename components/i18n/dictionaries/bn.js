@@ -2031,6 +2031,8 @@ const dict = {
   'home.int.20Desc': "Python-এর জন্য দ্রুত অপশন প্রাইসিং ও গ্রিকস",
   'home.int.21Desc': "সেলফ-হোস্টেবল অপশন ট্রেডিং প্ল্যাটফর্ম",
   "home.int.22Desc": "আপনার নিজের কম্পিউটারে OpenAlgo (Rust + Tauri)",
+  "home.int.23Desc": "কোড সাইন-ইন সহ শুধু চার্টিংয়ের Android TV অ্যাপ। তৈরি হচ্ছে",
+  "home.int.24Desc": "লাইভ টিক রেকর্ড, সংরক্ষণ ও মার্কেট সিমুলেটরের মতো রিপ্লে করুন (Python)",
   'home.ai.mcpTag1': "২৫+ বিল্ট-ইন অ্যাকশন",
   'home.ai.mcpTag2': "Claude / Cursor / Windsurf / ChatGPT",
   'home.ai.mcpTag3': "আপনার কম্পিউটারে চলে",
