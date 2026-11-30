@@ -1,6 +1,10 @@
 # OpenAlgo installer and updater for Windows
 #
-#   powershell -ExecutionPolicy ByPass -c "irm https://openalgo.in/install.ps1 | iex"
+#   irm https://openalgo.in/install.ps1 | iex
+#
+# Run it in PowerShell (Windows PowerShell 5.1 or PowerShell 7). Execution
+# policy does not block it: iex runs text, and the script itself only runs
+# programs (git, uv, python), never .ps1 files.
 #
 # The first run installs OpenAlgo into %USERPROFILE%\openalgo and starts it.
 # Run the same command again to update: it backs up your databases, downloads
@@ -17,7 +21,7 @@
 
 & {
     $RepoUrl = 'https://github.com/marketcalls/openalgo.git'
-    $InstallCmd = 'powershell -ExecutionPolicy ByPass -c "irm https://openalgo.in/install.ps1 | iex"'
+    $InstallCmd = 'irm https://openalgo.in/install.ps1 | iex'
     $StopMarker = 'OpenAlgoInstallStopped'
     # Native tools such as git write progress to stderr. With 'Stop' that
     # text would end the script, so failures are read from $LASTEXITCODE.

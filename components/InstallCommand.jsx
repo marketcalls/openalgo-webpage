@@ -11,8 +11,9 @@ const PLATFORMS = [
   {
     id: "windows",
     label: "Windows",
-    prompt: ">",
-    command: 'powershell -ExecutionPolicy ByPass -c "irm https://openalgo.in/install.ps1 | iex"',
+    // Run in PowerShell; the prompt says so.
+    prompt: "PS>",
+    command: "irm https://openalgo.in/install.ps1 | iex",
   },
   { id: "macos", label: "macOS", prompt: "$", command: UNIX_COMMAND },
   { id: "ubuntu", label: "Ubuntu", prompt: "$", command: UNIX_COMMAND },
@@ -81,8 +82,8 @@ export default function InstallCommand({ className = "" }) {
   }
 
   return (
-    // 52rem fits the 80-character Windows command on one line on desktop;
-    // narrower screens scroll it inside the bar.
+    // 52rem keeps every command on one line on desktop; narrower screens
+    // scroll it inside the bar.
     <div className={`mx-auto w-full max-w-[52rem] ${className}`}>
       <div
         role="group"

@@ -1,0 +1,7 @@
+# Cloudflare static asset headers. Serve the install scripts as text, so
+# PowerShell's irm (5.1 and 7) returns a string for iex, and a browser shows
+# the script instead of downloading it.
+/install.sh
+  Content-Type: text/plain; charset=utf-8
+/install.ps1
+  Content-Type: text/plain; charset=utf-8

@@ -55,7 +55,7 @@ detect_platform() {
         *)
             die "This installer is for macOS and Linux." \
                 "On Windows, open PowerShell and run:" \
-                "powershell -ExecutionPolicy ByPass -c \"irm https://openalgo.in/install.ps1 | iex\""
+                "irm https://openalgo.in/install.ps1 | iex"
             ;;
     esac
     SUDO=""

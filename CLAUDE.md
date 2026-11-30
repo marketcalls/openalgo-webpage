@@ -346,6 +346,10 @@ the CPU limit. Two mitigations are in place; keep both:
   script. Editing tools on Windows write CRLF, so check `grep -c $'\r'
   public/install.sh` prints 0 before a deploy. It must run on macOS's bash 3.2
   (no associative arrays, `${x,,}` or `mapfile`).
+- `public/_headers` serves both scripts as `text/plain; charset=utf-8`.
+  Without it `.ps1` goes out with no content type, and the hero's short form
+  (`irm https://openalgo.in/install.ps1 | iex`) runs in whatever PowerShell
+  the user has open, 7 included; text keeps `irm` returning a string there.
 - `install.ps1` targets Windows PowerShell 5.1 through `irm | iex`: keep it
   ASCII (irm decodes without a charset), never call `exit` (it closes the
   user's window; errors throw a marker that the last block catches), and read
