@@ -2,7 +2,7 @@
 
 import { Button } from "@/components/ui/button"
 import { useI18n } from "@/components/i18n/LanguageProvider"
-import { Download, Laptop, Monitor, Terminal, ExternalLink, Github, Package, Chrome, FileSpreadsheet, GitBranch, BookOpen, Brain, Code2, Hexagon, Coffee, Hash, Wind, Plug, History, Layers, Bot, Smartphone, Globe, Puzzle, Gauge, TrendingUp, Cog, Network, BarChart3, FlaskConical, LineChart, PieChart, LayoutGrid, Activity, Calculator, Sigma, ChartCandlestick, Crosshair, Tv, Radio } from "lucide-react"
+import { Download, Laptop, Monitor, Terminal, ExternalLink, Github, Package, Chrome, FileSpreadsheet, GitBranch, BookOpen, Brain, Code2, Hexagon, Coffee, Hash, Wind, Plug, History, Layers, Bot, Smartphone, Globe, Puzzle, Gauge, TrendingUp, Cog, Network, BarChart3, FlaskConical, LineChart, PieChart, LayoutGrid, Activity, Calculator, Sigma, ChartCandlestick, Crosshair, Tv, Radio, Server } from "lucide-react"
 import { useEffect, useState } from "react"
 
 const iconAccents = [
@@ -48,8 +48,13 @@ export default function DownloadPage() {
     { title: "NinjaTrader 8", description: t('home.sdk.nt8Desc'), icon: Crosshair, url: "https://github.com/marketcalls/openalgo-nt8-connector", docs: "https://docs.openalgo.in/trading-platform/ninjatrader-8" }
   ]
 
+  // The same two builds as the home page's core cards, from the same strings.
+  const coreProjects = [
+    { title: "OpenAlgo Web", description: t('home.proj.coreDesc'), icon: Server, url: "https://github.com/marketcalls/openalgo" },
+    { title: "OpenAlgo Desktop", description: t('home.proj.desktopDesc'), icon: Monitor, url: "https://github.com/marketcalls/openalgo-desktop" },
+  ]
+
   const integrations = [
-    { title: "OpenAlgo Desktop", description: t('home.int.22Desc'), icon: Monitor, url: "https://github.com/marketcalls/openalgo-desktop", docs: "https://github.com/marketcalls/openalgo-desktop/blob/master/docs/userguide/README.md" },
     { title: "Excel Add-in", description: t('home.int.1Desc'), icon: FileSpreadsheet, url: "https://github.com/marketcalls/OpenAlgo-Excel", docs: "https://docs.openalgo.in/trading-platform/excel" },
     { title: "Amibroker Plugin", description: t('home.int.2Desc'), icon: Plug, url: "https://github.com/marketcalls/OpenAlgoPlugin", docs: "https://docs.openalgo.in/trading-platform/amibroker/amibroker-plugin" },
     { title: "Backtrader Integration", description: t('home.int.3Desc'), icon: History, url: "https://github.com/p2c2e/openalgo-backtrader" },
@@ -274,16 +279,24 @@ export default function DownloadPage() {
               <Brain className="h-5 w-5 text-primary" />
               <span className="font-label text-label-lg uppercase tracking-wider text-on-surface-variant">{t('dl.coreLabel')}</span>
             </h3>
-            <div className="flex justify-center">
-              <a href="https://github.com/marketcalls/openalgo" target="_blank" rel="noopener noreferrer"
-                 className="obsidian-card p-6 rounded-xl hover-lift group block max-w-lg ghost-border">
-                <div className="flex items-start justify-between mb-3">
-                  <h4 className="font-semibold text-on-surface">OpenAlgo Core</h4>
-                  <ExternalLink className="h-4 w-4 text-on-surface-variant group-hover:text-primary transition-colors" />
-                </div>
-                <p className="text-sm text-on-surface-variant">{t('dl.coreDesc')}</p>
-              </a>
+            <div className="mx-auto grid max-w-3xl gap-4 sm:grid-cols-2">
+              {coreProjects.map((project, index) => (
+                <a key={project.title} href={project.url} target="_blank" rel="noopener noreferrer"
+                   className="obsidian-card p-6 rounded-xl hover-lift group block ghost-border">
+                  <div className="flex items-start justify-between mb-3">
+                    <div className="flex items-center gap-3">
+                      <ProjectIcon icon={project.icon} index={index} />
+                      <h4 className="font-semibold text-on-surface">{project.title}</h4>
+                    </div>
+                    <ExternalLink className="h-4 w-4 text-on-surface-variant group-hover:text-primary transition-colors" />
+                  </div>
+                  <p className="text-sm text-on-surface-variant">{project.description}</p>
+                </a>
+              ))}
             </div>
+            <p className="mx-auto mt-4 max-w-3xl text-center text-sm text-on-surface-variant">
+              {t('foss.coreNote')}
+            </p>
           </div>
 
           {/* SDKs */}

@@ -37,7 +37,6 @@ import {
   PieChart,
   Wand2,
   Bot,
-  Brain,
   Hexagon,
   Coffee,
   Hash,
@@ -102,12 +101,12 @@ export default function Home() {
     { icon: Wallet, title: t('home.suite.t12'), desc: t('home.suite.d12') },
   ]
 
-  const coreProject = {
-    title: "OpenAlgo Core",
-    description: t('home.proj.coreDesc'),
-    icon: Brain,
-    url: "https://github.com/marketcalls/openalgo"
-  }
+  // The platform comes in two builds that serve the same API v1. /download
+  // shows the same two, from the same strings.
+  const coreProjects = [
+    { title: "OpenAlgo Web", description: t('home.proj.coreDesc'), icon: Server, url: "https://github.com/marketcalls/openalgo" },
+    { title: "OpenAlgo Desktop", description: t('home.proj.desktopDesc'), icon: Monitor, url: "https://github.com/marketcalls/openalgo-desktop" },
+  ]
 
   const sdks = [
     { title: "Python SDK", description: t('home.sdk.pythonDesc'), icon: Code2, url: "https://github.com/marketcalls/openalgo-python-library" },
@@ -154,7 +153,6 @@ export default function Home() {
   ]
 
   const integrations = [
-    { title: "OpenAlgo Desktop", description: t('home.int.22Desc'), icon: Monitor, url: "https://github.com/marketcalls/openalgo-desktop" },
     { title: "Excel Add-in", description: t('home.int.1Desc'), icon: FileSpreadsheet, url: "https://github.com/marketcalls/OpenAlgo-Excel" },
     { title: "Amibroker Plugin", description: t('home.int.2Desc'), icon: Plug, url: "https://github.com/marketcalls/OpenAlgoPlugin" },
     { title: "Backtrader", description: t('home.int.3Desc'), icon: History, url: "https://github.com/p2c2e/openalgo-backtrader" },
@@ -471,23 +469,29 @@ export default function Home() {
               <h3 className="mb-5 text-center font-label text-label-md uppercase text-on-surface-variant">
                 {t('foss.coreLabel')}
               </h3>
-              <div className="flex justify-center">
-                <a
-                  href={coreProject.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="obsidian-card group block max-w-md rounded-3xl p-6"
-                >
-                  <div className="mb-3 flex items-start justify-between">
-                    <div className="flex items-center gap-3">
-                      <ProjectIcon icon={coreProject.icon} />
-                      <h4 className="font-bold text-on-surface">{coreProject.title}</h4>
+              <div className="mx-auto grid max-w-3xl gap-4 sm:grid-cols-2">
+                {coreProjects.map((project) => (
+                  <a
+                    key={project.title}
+                    href={project.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="obsidian-card group block rounded-3xl p-6"
+                  >
+                    <div className="mb-3 flex items-start justify-between">
+                      <div className="flex items-center gap-3">
+                        <ProjectIcon icon={project.icon} />
+                        <h4 className="font-bold text-on-surface">{project.title}</h4>
+                      </div>
+                      <ExternalLink className="h-4 w-4 text-on-surface-variant transition-colors group-hover:text-on-surface" />
                     </div>
-                    <ExternalLink className="h-4 w-4 text-on-surface-variant transition-colors group-hover:text-on-surface" />
-                  </div>
-                  <p className="text-sm text-on-surface-variant">{coreProject.description}</p>
-                </a>
+                    <p className="text-sm text-on-surface-variant">{project.description}</p>
+                  </a>
+                ))}
               </div>
+              <p className="mx-auto mt-4 max-w-3xl text-center text-sm text-on-surface-variant">
+                {t('foss.coreNote')}
+              </p>
             </div>
 
             <div className="mb-12">
