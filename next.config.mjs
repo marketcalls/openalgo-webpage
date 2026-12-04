@@ -98,6 +98,12 @@ const nextConfig = {
         destination: 'https://docs.openalgo.in',
         permanent: false,
       },
+      // The address OpenAlgo Mobile links to (Account, "Privacy policy") and its Play listing names.
+      {
+        source: '/privacy',
+        destination: '/privacy-policy#openalgo-mobile',
+        permanent: false,
+      },
       // The language's pages live at /script; /scripts is the common misspelling.
       {
         source: '/scripts',

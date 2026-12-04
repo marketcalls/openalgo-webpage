@@ -308,7 +308,7 @@ const en = {
   // Privacy policy page
   'priv.title': "Privacy Policy",
   'priv.subtitle': "Your Privacy is Absolute - We Collect Nothing",
-  'priv.updated': "Last Updated: December 2024",
+  'priv.updated': "Last Updated: December 2026",
   'priv.zero.title': "Zero Data Collection Policy",
   'priv.zero.body': "OpenAlgo and the OpenAlgo Web Portal do not collect, store, transmit, or process any user data whatsoever. There are no analytics, no telemetry, no tracking cookies, no user behavior monitoring, and no data collection of any kind.",
   'priv.dont.title': "What We DON'T Collect",

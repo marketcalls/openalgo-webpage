@@ -293,7 +293,7 @@ const dict = {
 
   'priv.title': "Política de privacidad",
   'priv.subtitle': "Tu privacidad es absoluta - No recopilamos nada",
-  'priv.updated': "Última actualización: diciembre de 2024",
+  'priv.updated': "Última actualización: diciembre de 2026",
   'priv.zero.title': "Política de cero recopilación de datos",
   'priv.zero.body': "OpenAlgo y el Portal Web de OpenAlgo no recopilan, almacenan, transmiten ni procesan ningún dato de usuario. No hay analítica, ni telemetría, ni cookies de seguimiento, ni monitoreo del comportamiento del usuario, ni recopilación de datos de ningún tipo.",
   'priv.dont.title': "Qué NO recopilamos",
