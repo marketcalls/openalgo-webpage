@@ -4,6 +4,7 @@ import React from 'react';
 import { Shield, Lock, Server, Database, Eye, UserX, Globe, CheckCircle2 } from 'lucide-react';
 import { useI18n } from '@/components/i18n/LanguageProvider';
 import MobileAppPolicy from './MobileAppPolicy';
+import TvAppPolicy from './TvAppPolicy';
 
 export default function PrivacyPolicy() {
   const { t } = useI18n();
@@ -38,7 +39,8 @@ export default function PrivacyPolicy() {
       <p className="text-on-surface-variant mb-10 leading-relaxed">
         Using the OpenAlgo Mobile app for Android? Its own section,{' '}
         <a href="#openalgo-mobile" className="text-primary hover:underline">OpenAlgo Mobile app</a>, says what the app
-        keeps on your phone and what it sends to your OpenAlgo server.
+        keeps on your phone and what it sends to your OpenAlgo server. The OpenAlgo TV app has its own section too,{' '}
+        <a href="#openalgo-tv" className="text-primary hover:underline">OpenAlgo TV app</a>.
       </p>
 
       <div className="space-y-10">
@@ -153,6 +155,8 @@ export default function PrivacyPolicy() {
         </section>
 
         <MobileAppPolicy />
+
+        <TvAppPolicy />
 
         <section>
           <h2 className="text-headline-sm mb-4 text-on-surface">{t('priv.changes.title')}</h2>

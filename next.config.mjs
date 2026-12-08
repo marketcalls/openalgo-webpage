@@ -104,6 +104,12 @@ const nextConfig = {
         destination: '/privacy-policy#openalgo-mobile',
         permanent: false,
       },
+      // The address OpenAlgo TV's Play listing names.
+      {
+        source: '/privacy-tv',
+        destination: '/privacy-policy#openalgo-tv',
+        permanent: false,
+      },
       // The language's pages live at /script; /scripts is the common misspelling.
       {
         source: '/scripts',
