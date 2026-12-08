@@ -542,6 +542,7 @@ const en = {
   'dl.title': "Downloads",
   "dl.oadSub": "OpenAlgo on your own computer. Install it, sign in, connect your broker and trade. No server to run and nothing else to install.",
   "dl.oadMacHint": "Not sure which Mac you have? Open the Apple menu, then About This Mac: \"Chip: Apple M...\" means Apple Silicon, \"Processor: Intel\" means Intel.",
+  "dl.oadWinHint": "Not sure which Windows PC you have? Open Settings, then System, then About: \"System type\" ending in \"ARM-based processor\" means ARM64, otherwise choose x64. The x64 setup also runs on ARM PCs, but more slowly.",
   "dl.oadUnsigned": "The installers are not code-signed yet, so Windows and macOS show a warning the first time you open the app.",
   "dl.oadFirstOpen": "How to open it the first time",
   "dl.oadChecksums": "All files and SHA256 checksums of this release",
