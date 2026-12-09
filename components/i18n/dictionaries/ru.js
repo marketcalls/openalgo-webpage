@@ -32,6 +32,8 @@ const dict = {
   'hero.installCopied': 'Скопировано',
   'hero.installNote': 'Устанавливает OpenAlgo и запускает его на вашем компьютере. Чтобы обновить, снова выполните ту же команду.',
   'hero.installMore': 'Все варианты загрузки',
+  'hero.installServer': "Сервер",
+  'hero.installServerNote': "Для VPS с Ubuntu 22.04 или 24.04 и вашим доменом: устанавливает OpenAlgo с nginx, бесплатным SSL-сертификатом Let's Encrypt и службой, которая запускается при загрузке. Сначала направьте DNS-запись A вашего домена на сервер (для основного домена — и www) и откройте порты 80 и 443.",
   'hero.integrates': 'Интегрируется с',
   'hero.intPlatforms': 'Торговые платформы',
   'hero.intSdk': 'SDK',

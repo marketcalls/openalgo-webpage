@@ -32,6 +32,8 @@ const dict = {
   'hero.installCopied': 'تم النسخ',
   'hero.installNote': 'يثبّت OpenAlgo ويشغّله على جهازك. لتحديثه، شغّل الأمر نفسه مرة أخرى.',
   'hero.installMore': 'جميع خيارات التنزيل',
+  'hero.installServer': "خادم",
+  'hero.installServerNote': "لخادم VPS يعمل بنظام Ubuntu 22.04 أو 24.04 مع نطاقك الخاص: يُعدّ OpenAlgo مع nginx وشهادة SSL مجانية من Let's Encrypt وخدمة تبدأ تلقائيًا عند الإقلاع. وجّه أولًا سجل DNS من النوع A لنطاقك إلى الخادم (و www أيضًا للنطاق الرئيسي) وافتح المنفذين 80 و443.",
   'hero.integrates': 'يتكامل مع',
   'hero.intPlatforms': 'منصات التداول',
   'hero.intSdk': 'SDK',

@@ -32,6 +32,8 @@ const dict = {
   'hero.installCopied': 'Copiado',
   'hero.installNote': 'Instala OpenAlgo y lo inicia en tu ordenador. Para actualizarlo, ejecuta el mismo comando otra vez.',
   'hero.installMore': 'Todas las opciones de descarga',
+  'hero.installServer': "Servidor",
+  'hero.installServerNote': "Para un VPS con Ubuntu 22.04 o 24.04 y tu propio dominio: instala OpenAlgo con nginx, un certificado SSL gratuito de Let's Encrypt y un servicio que arranca al iniciar. Antes, apunta el registro DNS A de tu dominio al servidor (para un dominio principal, también www) y abre los puertos 80 y 443.",
   'hero.integrates': 'Se integra con',
   'hero.intPlatforms': 'Plataformas de trading',
   'hero.intSdk': 'SDK',

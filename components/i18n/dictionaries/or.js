@@ -32,6 +32,8 @@ const dict = {
   'hero.installCopied': 'କପି ହେଲା',
   'hero.installNote': 'OpenAlgo ଇନଷ୍ଟଲ କରି ଆପଣଙ୍କ କମ୍ପ୍ୟୁଟରରେ ଆରମ୍ଭ କରେ। ଅପଡେଟ କରିବାକୁ ସେହି କମାଣ୍ଡ ପୁଣି ଚଲାନ୍ତୁ।',
   'hero.installMore': 'ସମସ୍ତ ଡାଉନଲୋଡ ବିକଳ୍ପ',
+  'hero.installServer': "ସର୍ଭର",
+  'hero.installServerNote': "ନିଜ ଡୋମେନ ଥିବା Ubuntu 22.04 କିମ୍ବା 24.04 VPS ପାଇଁ: OpenAlgo କୁ nginx, Let's Encrypt ର ମାଗଣା SSL ସାର୍ଟିଫିକେଟ ଏବଂ ବୁଟରେ ନିଜେ ଆରମ୍ଭ ହେଉଥିବା ସର୍ଭିସ ସହ ସେଟ କରେ। ପ୍ରଥମେ ଆପଣଙ୍କ ଡୋମେନର DNS A ରେକର୍ଡକୁ ସର୍ଭର ଆଡକୁ କରନ୍ତୁ (ମୁଖ୍ୟ ଡୋମେନ ପାଇଁ www ମଧ୍ୟ) ଏବଂ ପୋର୍ଟ 80 ଓ 443 ଖୋଲନ୍ତୁ।",
   'hero.integrates': 'ଏହା ସହ ଯୋଡ଼ି ହୁଏ',
   'hero.intPlatforms': 'ଟ୍ରେଡିଂ ପ୍ଲାଟଫର୍ମ',
   'hero.intSdk': 'SDK',

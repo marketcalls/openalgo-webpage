@@ -7,6 +7,10 @@ import { useI18n } from "@/components/i18n/LanguageProvider"
 // One command installs on the first run and updates on every later run.
 const UNIX_COMMAND = "curl -fsSL https://openalgo.in/install.sh | bash"
 
+// public/server.sh sets up a VPS with a custom domain (nginx, Let's Encrypt,
+// systemd). It asks its questions on the terminal, so the pipe is safe.
+const SERVER_COMMAND = "curl -fsSL https://openalgo.in/server.sh | sudo bash"
+
 const PLATFORMS = [
   {
     id: "windows",
@@ -17,6 +21,14 @@ const PLATFORMS = [
   },
   { id: "macos", label: "macOS", prompt: "$", command: UNIX_COMMAND },
   { id: "ubuntu", label: "Ubuntu", prompt: "$", command: UNIX_COMMAND },
+  // Never detected: a visitor picks it. Its label and note are translated.
+  {
+    id: "server",
+    labelKey: "hero.installServer",
+    noteKey: "hero.installServerNote",
+    prompt: "$",
+    command: SERVER_COMMAND,
+  },
 ]
 
 // The visitor's system never changes while the page is open.
@@ -107,7 +119,7 @@ export default function InstallCommand({ className = "" }) {
                   : "border bg-surface-bright text-on-surface-variant hover:bg-surface-low hover:text-on-surface"
               }`}
             >
-              {p.label}
+              {p.labelKey ? t(p.labelKey) : p.label}
             </button>
           )
         })}
@@ -136,7 +148,7 @@ export default function InstallCommand({ className = "" }) {
       </div>
 
       <p className="mt-4 text-sm leading-relaxed text-on-surface-variant">
-        {t("hero.installNote")}{" "}
+        {t(current.noteKey ?? "hero.installNote")}{" "}
         <a
           href="/download"
           className="whitespace-nowrap font-semibold text-on-surface underline underline-offset-4 hover:no-underline"
