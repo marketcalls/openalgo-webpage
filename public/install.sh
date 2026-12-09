@@ -4,16 +4,19 @@
 #
 #   curl -fsSL https://openalgo.in/install.sh | bash
 #
-# The first run installs OpenAlgo into ~/openalgo and starts it. Run the same
-# command again to update: it backs up your databases, downloads the latest
-# code, updates the Python packages, upgrades the databases and starts
-# OpenAlgo again. Your .env file and your databases are never replaced.
+# The first run installs OpenAlgo in the folder you run the command from, and
+# starts it. If that folder is empty, OpenAlgo goes straight into it. If it
+# already has other files, OpenAlgo goes into an openalgo folder inside it.
+# Run the same command again from that folder to update: it backs up your
+# databases, downloads the latest code, updates the Python packages, upgrades
+# the databases and starts OpenAlgo again. Your .env file and your databases
+# are never replaced.
 #
 # Optional settings, as environment variables:
-#   OPENALGO_DIR=/some/path   install somewhere other than ~/openalgo
+#   OPENALGO_DIR=/some/path   install into that folder instead of the current one
 #   OPENALGO_NO_START=1       install or update without starting OpenAlgo
 #
-#   curl -fsSL https://openalgo.in/install.sh | OPENALGO_DIR="$HOME/algo" bash
+#   curl -fsSL https://openalgo.in/install.sh | OPENALGO_DIR="$PWD/algo" bash
 #
 # This sets OpenAlgo up to run on this computer (http://127.0.0.1:5000). For a
 # server with its own domain name and HTTPS, use the server installer in
@@ -64,23 +67,46 @@ detect_platform() {
     fi
 }
 
+is_openalgo_dir() {
+    [ -d "$1/.git" ] && [ -f "$1/app.py" ] && [ -d "$1/upgrade" ]
+}
+
+dir_is_empty() {
+    [ -d "$1" ] || return 1
+    [ -z "$(ls -A "$1" 2>/dev/null)" ]
+}
+
 choose_mode() {
-    DIR="${OPENALGO_DIR:-$HOME/openalgo}"
+    HERE="$(pwd)"
+    case "$HERE" in
+        */) HERE="${HERE%/}" ;;
+    esac
+    if [ -n "${OPENALGO_DIR:-}" ]; then
+        DIR="$OPENALGO_DIR"
+    elif is_openalgo_dir "$HERE"; then
+        DIR="$HERE"
+    elif is_openalgo_dir "$HERE/openalgo"; then
+        DIR="$HERE/openalgo"
+    elif dir_is_empty "$HERE"; then
+        DIR="$HERE"
+    else
+        DIR="$HERE/openalgo"
+    fi
     case "$DIR" in
         */) DIR="${DIR%/}" ;;
     esac
     if [ -d "$DIR/.git" ]; then
-        if [ ! -f "$DIR/app.py" ] || [ ! -d "$DIR/upgrade" ]; then
+        if ! is_openalgo_dir "$DIR"; then
             die "$DIR is a git folder, but not an OpenAlgo install." \
-                "Install OpenAlgo somewhere else, for example:" \
-                "curl -fsSL https://openalgo.in/install.sh | OPENALGO_DIR=\"\$HOME/openalgo-app\" bash"
+                "Move or rename that folder, then run the install command again from this folder:" \
+                "$INSTALL_CMD"
         fi
         MODE="update"
         TOTAL=5
     elif [ -e "$DIR" ] && [ -n "$(ls -A "$DIR" 2>/dev/null)" ]; then
         die "$DIR already exists and is not an OpenAlgo install." \
-            "Move it aside, or install OpenAlgo somewhere else, for example:" \
-            "curl -fsSL https://openalgo.in/install.sh | OPENALGO_DIR=\"\$HOME/openalgo-app\" bash"
+            "Move or rename that folder, then run the install command again from this folder:" \
+            "$INSTALL_CMD"
     else
         MODE="install"
         TOTAL=3

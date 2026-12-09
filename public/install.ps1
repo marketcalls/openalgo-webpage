@@ -6,13 +6,16 @@
 # policy does not block it: iex runs text, and the script itself only runs
 # programs (git, uv, python), never .ps1 files.
 #
-# The first run installs OpenAlgo into %USERPROFILE%\openalgo and starts it.
-# Run the same command again to update: it backs up your databases, downloads
-# the latest code, updates the Python packages, upgrades the databases and
-# starts OpenAlgo again. Your .env file and your databases are never replaced.
+# The first run installs OpenAlgo in the folder you run the command from, and
+# starts it. If that folder is empty, OpenAlgo goes straight into it. If it
+# already has other files, OpenAlgo goes into an openalgo folder inside it.
+# Run the same command again from that folder to update: it backs up your
+# databases, downloads the latest code, updates the Python packages, upgrades
+# the databases and starts OpenAlgo again. Your .env file and your databases
+# are never replaced.
 #
 # Optional settings, set in the same PowerShell window before the command:
-#   $env:OPENALGO_DIR = 'D:\openalgo'   install somewhere other than %USERPROFILE%\openalgo
+#   $env:OPENALGO_DIR = 'D:\openalgo'   install into that folder instead of the current one
 #   $env:OPENALGO_NO_START = '1'        install or update without starting OpenAlgo
 #
 # Everything runs inside one script block that closes on the last line, so a
@@ -125,31 +128,58 @@
         Write-OaOk (& uv --version)
     }
 
+    function Test-OaOpenAlgoDir([string]$Path) {
+        return (Test-Path -LiteralPath (Join-Path $Path '.git')) -and
+            (Test-Path -LiteralPath (Join-Path $Path 'app.py')) -and
+            (Test-Path -LiteralPath (Join-Path $Path 'upgrade'))
+    }
+
+    function Test-OaDirEmpty([string]$Path) {
+        if (-not (Test-Path -LiteralPath $Path)) {
+            return $false
+        }
+        $item = Get-ChildItem -LiteralPath $Path -Force -ErrorAction SilentlyContinue | Select-Object -First 1
+        return -not $item
+    }
+
     function Select-OaMode {
+        $here = (Get-Location).ProviderPath
+        if ($here.Length -gt 3) {
+            $here = $here.TrimEnd('\')
+        }
         $dir = $env:OPENALGO_DIR
         if (-not $dir) {
-            $dir = Join-Path $env:USERPROFILE 'openalgo'
+            if (Test-OaOpenAlgoDir $here) {
+                $dir = $here
+            }
+            elseif (Test-OaOpenAlgoDir (Join-Path $here 'openalgo')) {
+                $dir = Join-Path $here 'openalgo'
+            }
+            elseif (Test-OaDirEmpty $here) {
+                $dir = $here
+            }
+            else {
+                $dir = Join-Path $here 'openalgo'
+            }
         }
         $dir = $ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($dir)
         if ($dir.Length -gt 3) {
             $dir = $dir.TrimEnd('\')
         }
         $S.Dir = $dir
-        $example = "`$env:OPENALGO_DIR = '$env:USERPROFILE\openalgo-app'; $InstallCmd"
         if (Test-Path -LiteralPath (Join-Path $dir '.git')) {
-            $isOpenAlgo = (Test-Path -LiteralPath (Join-Path $dir 'app.py')) -and (Test-Path -LiteralPath (Join-Path $dir 'upgrade'))
-            if (-not $isOpenAlgo) {
+            if (-not (Test-OaOpenAlgoDir $dir)) {
                 Stop-OaInstall "$dir is a git folder, but not an OpenAlgo install." `
-                    'Install OpenAlgo somewhere else, for example:' `
-                    $example
+                    'Move or rename that folder, then run the install command again from this folder:' `
+                    $InstallCmd
             }
             $S.Mode = 'update'
             $S.Total = 5
         }
         elseif ((Test-Path -LiteralPath $dir) -and (Get-ChildItem -LiteralPath $dir -Force -ErrorAction SilentlyContinue | Select-Object -First 1)) {
             Stop-OaInstall "$dir already exists and is not an OpenAlgo install." `
-                'Move it aside, or install OpenAlgo somewhere else, for example:' `
-                $example
+                'Move or rename that folder, then run the install command again from this folder:' `
+                $InstallCmd
         }
         else {
             $S.Mode = 'install'
