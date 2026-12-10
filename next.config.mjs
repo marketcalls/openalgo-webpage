@@ -93,6 +93,13 @@ const nextConfig = {
         destination: 'https://github.com/marketcalls/openalgo',
         permanent: false,
       },
+      // A real redirect rather than a client-side page, so crawlers and the
+      // sitemap never see a "Redirecting..." stub.
+      {
+        source: '/discord',
+        destination: 'https://discord.com/invite/UPh7QPsNhP',
+        permanent: false,
+      },
       {
         source: '/docs',
         destination: 'https://docs.openalgo.in',
