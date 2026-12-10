@@ -127,7 +127,7 @@ The declaration sets the default size and the unit it is counted in. An order th
 A backtest fills in units and keeps no running equity to size against, so it cannot convert cash or a percentage of equity, and says so with OS6021 before any bar runs rather than filling the number as written. The runner behind the Strategies panel sends only a quantity the script states in units.
 
 :::warn Lots and closing orders in the backtest
-Under `qtyType = "lots"` the orders you size are converted correctly, but a close whose size the engine works out for you is not. A bare `close()`, a tagged `close(tag = ...)` and [[order.reverse()]] all work their size out in units, and the backtest in version 0.8.1 converts that size from lots a second time. With a lot size of 50, closing a two-lot position (100 units) sells 100 lots, 5,000 units, and leaves the strategy short 4,900.
+Under `qtyType = "lots"` the orders you size are converted correctly, but a close whose size the engine works out for you is not. A bare `close()`, a tagged `close(tag = ...)` and [[order.reverse()]] all work their size out in units, and the backtest in version 0.8.1 converts that size from lots a second time. With a lot size of 50 (an illustrative figure), closing a two-lot position (100 units) sells 100 lots, 5,000 units, and leaves the strategy short 4,900.
 
 Count in units and compute the size from [[chart.lotSize]], as the complete example does: that is also the only unit a deployment accepts. If you keep `qtyType = "lots"` for a backtest, flatten with a close that states its size in lots, such as `close(qty = lots)`. Do not flatten with `sell(qty = lots)`: under lots that opens a separate short beside the long, and the trade list then shows both as open trades that never close.
 :::

@@ -89,7 +89,7 @@ Test the size before the call, and use [[sell()]] to go the other way. See [Posi
 
 NFO futures and options, and MCX contracts, trade in lots: an order must be a whole multiple of the contract's lot size, and the exchange rejects anything else. This code is planned to refuse such a quantity in the engine too, so a backtest never reports a trade that could not have happened.
 
-**Not raised yet.** In version 0.8.1 nothing compares an order's quantity with the lot size, so `buy(qty = 100)` on a contract whose lot is 75 units is sent as written. Size in lots yourself: declare `qtyType = "lots"` and pass a number of lots, as the fix below does (with a lot of 75, `buy(qty = 2)` is 150 units). The fix line also names [[order.roundToLot()]], which is planned and does not compile in this release; until it arrives, round a computed quantity down to whole lots with `floor(qty / lot) * lot`.
+**Not raised yet.** In version 0.8.1 nothing compares an order's quantity with the lot size, so `buy(qty = 100)` on a contract whose lot is 75 units (an illustrative lot size) is sent as written. Size in lots yourself: declare `qtyType = "lots"` and pass a number of lots, as the fix below does (with a lot of 75, `buy(qty = 2)` is 150 units). The fix line also names [[order.roundToLot()]], which is planned and does not compile in this release; until it arrives, round a computed quantity down to whole lots with `floor(qty / lot) * lot`.
 
 {{error: OS7006}}
 

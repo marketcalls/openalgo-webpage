@@ -137,7 +137,7 @@ The contract is the instrument the money is priced under, and the one part of th
 | `pointValue` | Money per point of price per unit. `1` for an equity; set it for a contract whose point is worth more |
 | `digits` | Decimal places a fill's charges are rounded to, half to even, once per fill |
 
-On an NFO future or option a quantity is stated in units, so one lot of a contract whose lot size is 75 is `qty = 75` in the script. [Position and sizing](/script/strategies/position-and-sizing) covers sizing from [[chart.lotSize]].
+On an NFO future or option a quantity is stated in units, so one lot of a contract whose lot size is 75 (an illustrative figure) is `qty = 75` in the script. [Position and sizing](/script/strategies/position-and-sizing) covers sizing from [[chart.lotSize]].
 
 ### Settings
 

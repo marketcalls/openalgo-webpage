@@ -135,7 +135,7 @@ Under the settings, a line headed **Order size** says where the size comes from:
 | Writes a number other than 1, such as `qty = 5` | The script sets the size and it cannot be changed here |
 | Says nothing about size, or writes `qty = 1` | It trades 1 unit, which is also the default, and the line `qty = input(1, "Quantity", min = 1)` would hand the choice to you |
 
-State quantities in units. A strategy sized with `qtyType = "cash"` or `"equityPercent"` is refused by the backtest before its first bar, with OS6021, and the OpenAlgo strategy runner sends only quantities stated in units. On an NFO future or option, a quantity in units is the number of units, so one lot of a contract whose lot size is 75 is `qty = 75`. [Position and sizing](/script/strategies/position-and-sizing) covers sizing from [[chart.lotSize]].
+State quantities in units. A strategy sized with `qtyType = "cash"` or `"equityPercent"` is refused by the backtest before its first bar, with OS6021, and the OpenAlgo strategy runner sends only quantities stated in units. On an NFO future or option, a quantity in units is the number of units, so one lot of a contract whose lot size is 75 (an illustrative figure) is `qty = 75`. [Position and sizing](/script/strategies/position-and-sizing) covers sizing from [[chart.lotSize]].
 
 ### The instrument's own facts
 

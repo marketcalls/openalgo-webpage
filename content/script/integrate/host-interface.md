@@ -319,7 +319,7 @@ An **order intent**, at the end of a confirmed bar, through your route. It is no
 Four things hosts get wrong:
 
 - **Translate `product` yourself.** A product name is a venue's own word, and only you know the venue. Report what you actually sent in the frame, so both are on the record when they differ.
-- **Never multiply a quantity by a lot size the engine did not state.** On NFO, one lot of a contract whose lot size is 75 is a quantity of 75 units; the engine passes the unit it was given, and converting is yours.
+- **Never multiply a quantity by a lot size the engine did not state.** On NFO, one lot of a contract whose lot size is 75 (an illustrative figure) is a quantity of 75 units; the engine passes the unit it was given, and converting is yours.
 - **A bracket is an instruction, not an implementation.** Rest orders at the destination or watch the market yourself; the engine learns what happened only from frames. A trailing stop is never part of a bracket: when one is hit, you receive an ordinary exit order.
 - **A distance stays a distance.** On the bar that places an entry and its bracket together nothing has filled yet, so a `profit` or `loss` is measured from the entry's fill, which you see first.
 
