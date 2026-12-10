@@ -598,11 +598,11 @@ export default function DownloadPage() {
                 <div className="space-y-5">
                   <div className="p-5 rounded-xl surface-container">
                     <div className="flex items-center justify-between mb-3">
-                      <span className="font-label text-label-lg text-on-surface">{t('dl.versionLabel').replace('{n}', "1.0.1")}</span>
+                      <span className="font-label text-label-lg text-on-surface">{t('dl.versionLabel').replace('{n}', "1.0.7")}</span>
                       <span className="font-label text-label-md text-tertiary">{t('dl.latest')}</span>
                     </div>
                     <Button className="w-full" asChild>
-                      <a href="https://github.com/marketcalls/OpenAlgo-Excel/releases/tag/v1.0.1" target="_blank" rel="noopener noreferrer">
+                      <a href="https://github.com/marketcalls/OpenAlgo-Excel/releases/tag/v1.0.7" target="_blank" rel="noopener noreferrer">
                         <Download className="mr-2 h-4 w-4" />
                         {t('dl.excelDlBtn')}
                       </a>

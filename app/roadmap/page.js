@@ -10,24 +10,24 @@ import {
 
 // title/description/category hold i18n keys resolved via t() at render time.
 const features = [
-  { title: 'road.f1t', description: 'road.f1d', icon: Monitor, category: 'road.catPlatform', priority: "top" },
-  { title: 'road.f2t', description: 'road.f2d', icon: LayoutDashboard, category: 'road.catPlatform' },
-  { title: 'road.f3t', description: 'road.f3d', icon: Smartphone, category: 'road.catPlatform' },
+  { title: 'road.f1t', description: 'road.f1d', icon: Monitor, category: 'road.catPlatform', priority: "top", shipped: true },
+  { title: 'road.f2t', description: 'road.f2d', icon: LayoutDashboard, category: 'road.catPlatform', shipped: true },
+  { title: 'road.f3t', description: 'road.f3d', icon: Smartphone, category: 'road.catPlatform', shipped: true },
   { title: 'road.f4t', description: 'road.f4d', icon: Shield, category: 'road.catTrading' },
   { title: 'road.f5t', description: 'road.f5d', icon: GitMerge, category: 'road.catTrading' },
   { title: 'road.f6t', description: 'road.f6d', icon: Network, category: 'road.catIntegration' },
-  { title: 'road.f7t', description: 'road.f7d', icon: Zap, category: 'road.catPerformance' },
-  { title: 'road.f8t', description: 'road.f8d', icon: Keyboard, category: 'road.catPerformance' },
+  { title: 'road.f7t', description: 'road.f7d', icon: Zap, category: 'road.catPerformance', shipped: true },
+  { title: 'road.f8t', description: 'road.f8d', icon: Keyboard, category: 'road.catPerformance', shipped: true },
   { title: 'road.f9t', description: 'road.f9d', icon: Workflow, category: 'road.catDevex' },
   { title: 'road.f10t', description: 'road.f10d', icon: FlaskConical, category: 'road.catDevex' },
   { title: 'road.f11t', description: 'road.f11d', icon: Sliders, category: 'road.catTrading' },
   { title: 'road.f12t', description: 'road.f12d', icon: ArrowUpCircle, category: 'road.catDevex' },
-  { title: 'road.f13t', description: 'road.f13d', icon: GraduationCap, category: 'road.catEducation' },
+  { title: 'road.f13t', description: 'road.f13d', icon: GraduationCap, category: 'road.catEducation', shipped: true },
   { title: 'road.f14t', description: 'road.f14d', icon: Globe, category: 'road.catGlobal' },
   { title: 'road.f15t', description: 'road.f15d', icon: Sliders, category: 'road.catTrading' },
-  { title: 'road.f16t', description: 'road.f16d', icon: Bot, category: 'road.catAi' },
+  { title: 'road.f16t', description: 'road.f16d', icon: Bot, category: 'road.catAi', shipped: true },
   { title: 'road.f17t', description: 'road.f17d', icon: Code2, category: 'road.catDevex' },
-  { title: 'road.f18t', description: 'road.f18d', icon: Library, category: 'road.catDevex' }
+  { title: 'road.f18t', description: 'road.f18d', icon: Library, category: 'road.catDevex', shipped: true }
 ]
 
 const categories = [
@@ -80,6 +80,11 @@ export default function RoadmapPage() {
                 <div className={`inline-flex p-2.5 rounded-lg ${category.color} mb-4`}>
                   <Icon className="h-5 w-5" />
                 </div>
+                {feature.shipped && (
+                  <span className="inline-block mb-2 font-label text-label-sm px-2.5 py-1 rounded-full text-tertiary bg-tertiary/10">
+                    {t('road.shipped')}
+                  </span>
+                )}
                 <h3 className="text-base font-semibold mb-2 text-on-surface">{t(feature.title)}</h3>
                 <p className="text-on-surface-variant text-sm leading-relaxed">{t(feature.description)}</p>
                 <div className="absolute top-5 right-5">

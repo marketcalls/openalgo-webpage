@@ -31,6 +31,7 @@ const features = [
   { titleKey: "feat.f13t", descKey: "feat.f13d", icon: PieChart, category: "Options Analytics" },
   { titleKey: "feat.f14t", descKey: "feat.f14d", icon: Wallet, category: "Options Analytics" },
   { titleKey: "feat.f15t", descKey: "feat.f15d", icon: ArrowLeftRight, category: "Options Analytics" },
+  { titleKey: "feat.f82t", descKey: "feat.f82d", icon: Layers, category: "Options Analytics" },
   { titleKey: "feat.f16t", descKey: "feat.f16d", icon: Brain, category: "Order Management" },
   { titleKey: "feat.f17t", descKey: "feat.f17d", icon: Package, category: "Order Management" },
   { titleKey: "feat.f18t", descKey: "feat.f18d", icon: FileJson, category: "Order Management" },
@@ -38,6 +39,10 @@ const features = [
   { titleKey: "feat.f20t", descKey: "feat.f20d", icon: Package, category: "Order Management" },
   { titleKey: "feat.f21t", descKey: "feat.f21d", icon: ShieldCheck, category: "Order Management" },
   { titleKey: "feat.f22t", descKey: "feat.f22d", icon: Wallet, category: "Analytics" },
+  { titleKey: "feat.f83t", descKey: "feat.f83d", icon: History, category: "Analytics" },
+  { titleKey: "feat.f84t", descKey: "feat.f84d", icon: PieChart, category: "Analytics" },
+  { titleKey: "feat.f85t", descKey: "feat.f85d", icon: Gauge, category: "Analytics" },
+  { titleKey: "feat.f86t", descKey: "feat.f86d", icon: ArrowLeftRight, category: "Analytics" },
   { titleKey: "feat.f23t", descKey: "feat.f23d", icon: Search, category: "Testing & Debug" },
   { titleKey: "feat.f24t", descKey: "feat.f24d", icon: GitMerge, category: "Strategy Execution" },
   { titleKey: "feat.f25t", descKey: "feat.f25d", icon: Code2, category: "Strategy Execution" },
@@ -93,6 +98,8 @@ const features = [
   { titleKey: "feat.f75t", descKey: "feat.f75d", icon: Github, category: "Community" },
   { titleKey: "feat.f76t", descKey: "feat.f76d", icon: Layers, category: "Strategy Execution" },
   { titleKey: "feat.f77t", descKey: "feat.f77d", icon: Bot, category: "AI & Skills" },
+  { titleKey: "feat.f88t", descKey: "feat.f88d", icon: Network, category: "AI & Skills" },
+  { titleKey: "feat.f87t", descKey: "feat.f87d", icon: Smartphone, category: "Integration" },
   { titleKey: "feat.f78t", descKey: "feat.f78d", icon: Database, category: "Data Management" }
 ]
 
