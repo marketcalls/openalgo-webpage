@@ -6,8 +6,9 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { execFileSync } from 'node:child_process'
+import { fileURLToPath } from 'node:url'
 
-const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..')
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const SITE = 'https://openalgo.in'
 const file = path.join(root, 'public', 'sitemap.xml')
 
@@ -43,12 +44,23 @@ for (const d of walk(appDir)) {
 }
 for (const loc of [...existing.keys()]) if (EXCLUDE.has(loc.slice(SITE.length))) existing.delete(loc)
 
+// A shallow clone only knows its newest commits, so every git date in it is too
+// recent. There, keep the dates already in the file.
+const shallow = (() => {
+  try {
+    return execFileSync('git', ['rev-parse', '--is-shallow-repository'], { cwd: root, encoding: 'utf8' }).trim() === 'true'
+  } catch {
+    return false
+  }
+})()
+
 const today = new Date().toISOString().slice(0, 10)
 function lastmod(loc) {
   // The script library's own generator owns these dates (git date of each
   // study's source); keep what it wrote.
   if (loc.startsWith(SITE + '/script/library') && existing.get(loc)?.lastmod) return existing.get(loc).lastmod
   const rel = loc === SITE ? 'app/page.js' : 'app' + loc.slice(SITE.length)
+  if (shallow && existing.get(loc)?.lastmod) return existing.get(loc).lastmod
   if (!fs.existsSync(path.join(root, rel))) return today
   try {
     const d = execFileSync('git', ['log', '-1', '--format=%cs', '--', rel], { cwd: root, encoding: 'utf8' }).trim()

@@ -539,6 +539,9 @@ if (existsSync(SITEMAP)) {
   // sitemap, and a brand new one gets today's.
   const gitDates = new Map()
   try {
+    // A shallow clone only knows its newest commits, so its git dates are too
+    // recent: use the dates already in the file there.
+    if (execFileSync("git", ["rev-parse", "--is-shallow-repository"], { cwd: ROOT, encoding: "utf8" }).trim() === "true") throw new Error("shallow")
     const log = execFileSync("git", ["log", "--format=@%cs", "--name-only", "--", "public/script/library/src"], { cwd: ROOT, encoding: "utf8", maxBuffer: 64 * 1024 * 1024 })
     let day = ""
     for (const line of log.split(/\r?\n/)) {
