@@ -1,0 +1,39 @@
+# OpenAlgo
+
+> OpenAlgo is a free, open-source (AGPL-3.0), self-hosted algorithmic trading platform for Indian markets. It gives one REST and WebSocket API across 38+ brokers, a Python strategy host, a no-code Flow builder, an options and portfolio analytics suite, an AI agent that pauses every order for approval, and an MCP server. Latest release: 2.0.4.1 (7 December 2026). Requires Python 3.12 or newer.
+
+## Install
+
+- [Getting started](https://openalgo.in/getting-started): what OpenAlgo is and how to set it up
+- [Download](https://openalgo.in/download): installers, desktop app, Excel add-in, SDKs
+- Windows (PowerShell): `irm https://openalgo.in/install.ps1 | iex`
+- macOS and Linux: `curl -fsSL https://openalgo.in/install.sh | bash`
+- Server with a custom domain: `curl -fsSL https://openalgo.in/server.sh | sudo bash`
+- [Static IP and server hosting](https://openalgo.in/static-ip): SEBI retail algo rules and deployment
+
+## Product
+
+- [Features](https://openalgo.in/features)
+- [FAQ](https://openalgo.in/faq)
+- [MCP server](https://openalgo.in/mcp)
+- [AI skills](https://openalgo.in/skills)
+- [Roadmap](https://openalgo.in/roadmap)
+- [OpenScript language](https://openalgo.in/script)
+- [OpenAlgo Charts](https://openalgo.in/charts)
+
+## Learn (Open Varsity)
+
+- [All courses](https://openalgo.in/learn)
+- [Python for traders](https://openalgo.in/python)
+- [Quant](https://openalgo.in/quant)
+- [Futures](https://openalgo.in/futures)
+- [Options basics](https://openalgo.in/options-basics)
+- [Options strategies](https://openalgo.in/options-strategies)
+- [Taxation](https://openalgo.in/taxation)
+
+## Source and docs
+
+- [OpenAlgo on GitHub](https://github.com/marketcalls/openalgo)
+- [Documentation](https://docs.openalgo.in)
+- [Python SDK on PyPI](https://pypi.org/project/openalgo/)
+- [This website's source](https://github.com/marketcalls/openalgo-webpage)

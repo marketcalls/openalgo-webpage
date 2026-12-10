@@ -1,0 +1,54 @@
+// Regenerates public/sitemap.xml.
+// Keeps every URL already listed (with its priority and changefreq), adds any
+// static route under app/ that is missing, and sets each <lastmod> to the date
+// of the last git commit that touched the route's folder.
+// Run with: npm run gen:sitemap
+import fs from 'node:fs'
+import path from 'node:path'
+import { execFileSync } from 'node:child_process'
+
+const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..')
+const SITE = 'https://openalgo.in'
+const file = path.join(root, 'public', 'sitemap.xml')
+
+const existing = new Map()
+const xml = fs.readFileSync(file, 'utf8')
+for (const m of xml.matchAll(/<url>([\s\S]*?)<\/url>/g)) {
+  const get = (tag) => (m[1].match(new RegExp(`<${tag}>([^<]*)</${tag}>`)) || [])[1]
+  const loc = get('loc')
+  if (loc) existing.set(loc.replace(/\/$/, '') || SITE, { changefreq: get('changefreq') || 'weekly', priority: get('priority') || '0.6' })
+}
+
+function walk(dir, out = []) {
+  for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+    if (!e.isDirectory()) continue
+    if (e.name.startsWith('[') || e.name.startsWith('(') || e.name.startsWith('_') || e.name === 'api') continue
+    const full = path.join(dir, e.name)
+    if (fs.existsSync(path.join(full, 'page.js')) || fs.existsSync(path.join(full, 'page.jsx'))) out.push(full)
+    walk(full, out)
+  }
+  return out
+}
+const appDir = path.join(root, 'app')
+for (const d of walk(appDir)) {
+  const loc = SITE + '/' + path.relative(appDir, d).split(path.sep).join('/')
+  if (!existing.has(loc)) existing.set(loc, { changefreq: 'weekly', priority: '0.6' })
+}
+
+const today = new Date().toISOString().slice(0, 10)
+function lastmod(loc) {
+  const rel = loc === SITE ? 'app/page.js' : 'app' + loc.slice(SITE.length)
+  if (!fs.existsSync(path.join(root, rel))) return today
+  try {
+    const d = execFileSync('git', ['log', '-1', '--format=%cs', '--', rel], { cwd: root, encoding: 'utf8' }).trim()
+    return d || today
+  } catch {
+    return today
+  }
+}
+
+const body = [...existing.entries()]
+  .map(([loc, v]) => `  <url>\n    <loc>${loc}</loc>\n    <lastmod>${lastmod(loc)}</lastmod>\n    <changefreq>${v.changefreq}</changefreq>\n    <priority>${v.priority}</priority>\n  </url>`)
+  .join('\n')
+fs.writeFileSync(file, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${body}\n</urlset>\n`)
+console.log(`sitemap.xml: ${existing.size} URLs`)

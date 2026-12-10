@@ -20,10 +20,52 @@ export const metadata = {
   }
 }
 
+// Structured data for search engines: who publishes the site and what OpenAlgo is.
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Organization',
+      '@id': 'https://openalgo.in/#organization',
+      name: 'OpenAlgo',
+      url: 'https://openalgo.in',
+      logo: 'https://openalgo.in/assets/images/android-chrome-512x512.png',
+      sameAs: [
+        'https://github.com/marketcalls/openalgo',
+        'https://x.com/openalgoHQ',
+        'https://www.youtube.com/@openalgo',
+      ],
+    },
+    {
+      '@type': 'WebSite',
+      '@id': 'https://openalgo.in/#website',
+      name: 'OpenAlgo',
+      url: 'https://openalgo.in',
+      publisher: { '@id': 'https://openalgo.in/#organization' },
+    },
+    {
+      '@type': 'SoftwareApplication',
+      name: 'OpenAlgo',
+      applicationCategory: 'FinanceApplication',
+      operatingSystem: 'Windows, macOS, Linux',
+      softwareVersion: '2.0.4.1',
+      license: 'https://github.com/marketcalls/openalgo/blob/main/License.md',
+      url: 'https://openalgo.in',
+      downloadUrl: 'https://github.com/marketcalls/openalgo',
+      offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR' },
+      publisher: { '@id': 'https://openalgo.in/#organization' },
+    },
+  ],
+}
+
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${manrope.variable} ${ibmPlexMono.variable}`}>
       <body className="font-sans antialiased">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+        />
         <LanguageProvider>
           <div className="flex min-h-screen flex-col surface-lowest">
             <Navbar />
