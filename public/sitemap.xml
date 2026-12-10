@@ -2646,6 +2646,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
+  <!-- script-library:start (written by scripts/script-library/gen-library.mjs) -->
   <url>
     <loc>https://openalgo.in/script/library</loc>
     <lastmod>2026-11-30</lastmod>
@@ -5670,6 +5671,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
+  <!-- script-library:end -->
   <url>
     <loc>https://openalgo.in/script/reference/v1</loc>
     <lastmod>2026-11-30</lastmod>

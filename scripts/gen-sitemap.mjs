@@ -18,6 +18,10 @@ for (const m of xml.matchAll(/<url>([\s\S]*?)<\/url>/g)) {
   const loc = get('loc')
   if (loc) existing.set(loc.replace(/\/$/, '') || SITE, { changefreq: get('changefreq') || 'weekly', priority: get('priority') || '0.6' })
 }
+// The script-library generator owns a marked block in the sitemap. Keep its
+// markers, otherwise it inserts the whole library block again on the next run.
+const LIB_START = '  <!-- script-library:start (written by scripts/script-library/gen-library.mjs) -->'
+const LIB_END = '  <!-- script-library:end -->'
 
 function walk(dir, out = []) {
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -49,6 +53,14 @@ function lastmod(loc) {
 
 const body = [...existing.entries()]
   .map(([loc, v]) => `  <url>\n    <loc>${loc}</loc>\n    <lastmod>${lastmod(loc)}</lastmod>\n    <changefreq>${v.changefreq}</changefreq>\n    <priority>${v.priority}</priority>\n  </url>`)
+  .map((u, i, all) => {
+    const isLib = (s) => s.includes('<loc>https://openalgo.in/script/library')
+    const out = []
+    if (isLib(u) && (i === 0 || !isLib(all[i - 1])) && xml.includes(LIB_START)) out.push(LIB_START)
+    out.push(u)
+    if (isLib(u) && (i === all.length - 1 || !isLib(all[i + 1])) && xml.includes(LIB_START)) out.push(LIB_END)
+    return out.join('\n')
+  })
   .join('\n')
 fs.writeFileSync(file, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${body}\n</urlset>\n`)
 console.log(`sitemap.xml: ${existing.size} URLs`)
