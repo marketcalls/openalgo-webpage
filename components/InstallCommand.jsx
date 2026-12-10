@@ -94,9 +94,10 @@ export default function InstallCommand({ className = "" }) {
   }
 
   return (
-    // 52rem keeps every command on one line on desktop; narrower screens
-    // scroll it inside the bar.
-    <div className={`mx-auto w-full max-w-[52rem] ${className}`}>
+    // 44rem lines the bar up with the stats row above it and still holds the
+    // longest command (the Server one, about 29rem with the prompt and Copy
+    // button) on one line; narrower screens scroll it inside the bar.
+    <div className={`mx-auto w-full max-w-[44rem] ${className}`}>
       <div
         role="group"
         aria-label={t("hero.installOs")}
