@@ -11,12 +11,15 @@ const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..')
 const SITE = 'https://openalgo.in'
 const file = path.join(root, 'public', 'sitemap.xml')
 
+// Pages that only redirect elsewhere are not pages to index.
+const EXCLUDE = new Set(['/discord'])
+
 const existing = new Map()
 const xml = fs.readFileSync(file, 'utf8')
 for (const m of xml.matchAll(/<url>([\s\S]*?)<\/url>/g)) {
   const get = (tag) => (m[1].match(new RegExp(`<${tag}>([^<]*)</${tag}>`)) || [])[1]
   const loc = get('loc')
-  if (loc) existing.set(loc.replace(/\/$/, '') || SITE, { changefreq: get('changefreq') || 'weekly', priority: get('priority') || '0.6' })
+  if (loc) existing.set(loc.replace(/\/$/, '') || SITE, { changefreq: get('changefreq') || 'weekly', priority: get('priority') || '0.6', lastmod: get('lastmod') })
 }
 // The script-library generator owns a marked block in the sitemap. Keep its
 // markers, otherwise it inserts the whole library block again on the next run.
@@ -38,9 +41,13 @@ for (const d of walk(appDir)) {
   const loc = SITE + '/' + path.relative(appDir, d).split(path.sep).join('/')
   if (!existing.has(loc)) existing.set(loc, { changefreq: 'weekly', priority: '0.6' })
 }
+for (const loc of [...existing.keys()]) if (EXCLUDE.has(loc.slice(SITE.length))) existing.delete(loc)
 
 const today = new Date().toISOString().slice(0, 10)
 function lastmod(loc) {
+  // The script library's own generator owns these dates (git date of each
+  // study's source); keep what it wrote.
+  if (loc.startsWith(SITE + '/script/library') && existing.get(loc)?.lastmod) return existing.get(loc).lastmod
   const rel = loc === SITE ? 'app/page.js' : 'app' + loc.slice(SITE.length)
   if (!fs.existsSync(path.join(root, rel))) return today
   try {

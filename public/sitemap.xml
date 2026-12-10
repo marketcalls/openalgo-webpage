@@ -91,12 +91,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://openalgo.in/discord</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://openalgo.in/privacy-policy</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>yearly</changefreq>
@@ -2655,3019 +2649,3019 @@
   </url>
   <url>
     <loc>https://openalgo.in/script/library/aberration-abber</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/accelerator-oscillator-ac</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/acceleration-bands-accbands</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/acceleration-slope-of-slope-accel</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/accumulation-distribution-line-adl</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/chaikin-a-d-oscillator-adosc</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/average-daily-range-adr</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/average-directional-movement-index-adx</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/average-directional-movement-index-rating-adxr</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/adx-variable-moving-average-adxvma</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/autoregressive-fir-moving-average-afirma</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ehlers-automatic-gain-control-agc</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ahrens-moving-average-ahrens</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ehlers-adaptive-laguerre-filter-alaguerre</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/williams-alligator</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/arnaud-legoux-moving-average-alma</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/archer-moving-averages-trends-amat</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/awesome-oscillator-ao</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/aobv-archer-on-balance-volume-aobv</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/andrews-pitchfork-ap</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/absolute-price-oscillator-apo</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/adaptive-price-zone</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/aroon-aroon</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/aroon-oscillator</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/accumulation-swing-index-asi</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/two-argument-arctangent-atan2</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/average-true-range-atr</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/atr-bands-atrbands</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/average-true-range-normalized-atrn</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/average-true-range-percent-atrp</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/avgprice-average-price</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/baxter-king-band-pass-filter-baxterking</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/bollinger-bands-bbands</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/bollinger-b</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/bulls-bears-index-bbi</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/bollinger-band-squeeze-bbs</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/bollinger-band-width-bbw</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/bollinger-band-width-normalized-bbwn</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/bollinger-band-width-percentile-bbwp</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/bessel-2nd-order-filter-bessel</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/beta-distribution-cdf-betadist</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/bias-bias</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/bilateral-filter-bilateral</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/binomial-distribution-cdf-binomdist</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/blackman-moving-average-blma</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/balance-of-power-bop</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/bandpass-filter-bpf</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/bull-bear-power-ratio-brar</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/butterworth-2nd-order-filter-butter</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ehlers-2-pole-butterworth-filter-butter2</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ehlers-3-pole-butterworth-filter-butter3</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/bessel-weighted-moving-average-bwma</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/commodity-channel-index-cci</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ehlers-correlation-cycle-ccor</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/close-to-close-volatility-ccv</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ehlers-cyber-cycle-ccyc</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/composite-fractal-behavior-cfb</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/christiano-fitzgerald-band-pass-filter-cfitz</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/chande-forecast-oscillator</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/center-of-gravity-cg</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/percentage-change-change</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/chebyshev-type-i-filter-cheby1</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/chebyshev-type-ii-filter-cheby2</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/choppiness-index</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/cumulative-moving-average</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/chaikin-money-flow-cmf</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/chande-momentum-oscillator-cmo</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/cointegration-cointegration</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/convolution-moving-average-conv</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/coppock-curve-coppock</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/coral-filter-coral</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/pearson-s-correlation-correlation</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/covariance-covariance</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/cubic-regression-moving-average-crma</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/connors-rsi-crsi</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/correlation-trend-indicator-cti</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/cumulative-mean-cummean</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/conditional-volatility-cv</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/chaikin-s-volatility-cvi</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/continuous-wavelet-transform-cwt</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/donchian-channels-dchannel</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/decay-min-max-channel-decaychannel</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ehlers-decycler-oscillator-deco</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ehlers-decycler-decycler</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/demarker-oscillator-dem</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/double-exponential-moving-average-dema</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/dirty-data-injection-dirty</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/jurik-directional-movement-index-dmx</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/derivative-oscillator-dosc</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/detrended-price-oscillator-dpo</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/deviation-scaled-moving-average-dsma</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/detrended-synthetic-price-dsp</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/double-weighted-moving-average-dwma</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/discrete-wavelet-transform-dwt</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/directional-movement-index-dx</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/dynamic-momentum-index-dymoi</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/eacp-ehlers-autocorrelation-periodogram</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ehlers-even-better-sinewave-ebsw</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/edcf-ehlers-distance-coefficient-filter</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/elder-s-force-index-efi</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/elliptic-2nd-order-filter-elliptic</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/exponential-moving-average-ema</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/entropy-entropy</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ease-of-movement-eom</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/endpoint-moving-average-epma</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/efficiency-ratio-er</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/elder-ray-index-eri</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/elder-s-thermometer-etherm</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/elastic-volume-weighted-moving-average-evwma</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/exponential-weighted-ma-volatility</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/exponential-distribution-cdf-expdist</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/fractal-chaos-bands-fcb</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/f-distribution-cdf-fdist</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/fft-dominant-cycle-radix-2-fft</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/force-index-fi</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/fisher-transform</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/fisher04-ehlers-2004-cybernetic-analysis</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/williams-fractals</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/fractal-adaptive-moving-average-frama</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/fibonacci-weighted-moving-average-fwma</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/gamma-distribution-cdf-gammadist</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/williams-gator-oscillator</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/gaussian-filter-gauss</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/generalized-double-exponential-moving-average-gdema</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/geometric-mean-geomean</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/gann-high-low-activator</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/garman-klass-volatility-gkv</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/granger-causality-test-granger</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/gaussian-weighted-moving-average-gwma</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ha-heikin-ashi</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/hamming-moving-average-hamma</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/hanning-moving-average-hanma</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/hann-fir-filter-hann</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/harmonic-mean-harmean</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/hull-exponential-moving-average-hema</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/henderson-moving-average-hend</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/highest-value-highest</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/midprice-hl2</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/typical-price-hlc3</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/weighted-close-hlcc4</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/high-low-volatility-hlv</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/hull-moving-average-hma</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/holt-exponential-moving-average-holt</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/homod-homodyne-discriminator-dominant-cycle</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/hodrick-prescott-filter-hp</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/highpass-filter-2-pole-hpf</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ht-dcperiod-hilbert-transform-dominant-cycle-period</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ht-dcphase-hilbert-transform-dominant-cycle-phase</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ht-phasor-hilbert-transform-phasor-components</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ht-sine-hilbert-transform-sinewave</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ht-trendmode-hilbert-transform-trend-mode</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/hilbert-trendline-htit</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/huber-loss-huber</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/hurst-exponent-hurst</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/historical-volatility-hv</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/holt-winters-moving-average-hwma</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ichimoku-cloud</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/inverse-fast-fourier-transform-ifft</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/intraday-intensity-index-iii</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/integral-of-linear-regression-slope-ilrs</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/intraday-momentum-index-imi</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/inertia</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/interquartile-range-iqr</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/jarque-bera-test-jb</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/jurik-volatility-bands-jbands</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/acceleration-slope-of-slope-jerk</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/jurik-moving-average-jma</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/acceleration-slope-of-slope-jolt</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/jurik-volatility-jvolty</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/normalized-jurik-volatility-jvoltyn</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/kaiser-window-moving-average-kaiser</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/kalman-filter-kalman</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/kaufman-s-adaptive-moving-average-kama</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/keltner-channel-kchannel</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/kdj</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/kendall-rank-correlation-kendall</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/kalman-filter-kf</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/kairi-relative-index-kri</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/kst-oscillator-kst</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/kurtosis-tailedness-kurtosis</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/klinger-volume-oscillator-kvo</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ehlers-laguerre-filter-laguerre</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/lanczos-sinc-window-moving-average-lanczos</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/leader-ema-lema</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/linear-transformation-linear</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/linear-regression-linreg</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/least-mean-squares-adaptive-filter-lms</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/loess-filter</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/logarithmic-transformation-log</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/log-cosh-loss</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/log-normal-distribution-cdf-lognormdist</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/lowest-value-lowest</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/lrsi-laguerre-rsi</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/least-squares-moving-average-lsma</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/linear-time-moving-average-ltma</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/lunar-phase-lunar</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/mean-arctangent-absolute-percentage-error</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/moving-average-convergence-divergence-macd</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/mean-absolute-error-mae</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ma-envelope-mae</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/mesa-adaptive-moving-average-mama</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/mean-absolute-deviation-mapd</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/mean-absolute-error-mape</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/marketfi-market-facilitation-index</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/mean-absolute-scaled-error-mase</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/mass-index-massi</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/moving-average-variable-period-mavp</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/mcnma-mcnicholl-ema</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/median-absolute-error</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/median-absolute-percentage-error</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/mean-error-me</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/mean-deviation-meandev</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/median</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/medprice-median-price</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/money-flow-index-mfi</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/mcginley-dynamic-indicator-mgdi</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/midpoint-midpoint</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/midprice-midpoint-price-over-period</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/multilayer-perceptron-predictor</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/modified-moving-average-mma</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/min-max-channel-mmchannel</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/modular-filter-modf</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/momentum-mom</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/mean-error-mpe</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/mean-relative-absolute-error</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/mean-squared-error-mse</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/mean-squared-logarithmic-error-msle</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ehlers-mesa-stochastic-mstoch</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/normalized-average-true-range</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/non-lag-moving-average-nlma</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/nma-natural-moving-average</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/min-max-normalization-normalize</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/normal-distribution-cdf-normdist</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/notch-filter-notch</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/negative-volume-index-nvi</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/nw-nadaraya-watson-kernel-regression</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/nyquist-moving-average-nyqma</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/on-balance-volume-obv</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/open-close-midpoint-oc2</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/open-high-low-average-ohl3</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ohlc-average-ohlc4</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/one-euro-filter-oneeuro</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/parzen-window-moving-average-parzen</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/price-channel-pchannel</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/percentile</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/pfe-polarized-fractal-efficiency</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/pretty-good-oscillator</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ehlers-phasor-analysis-phasor</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/pivot-points-classic</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/pivot-points-camarilla</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/pivot-points-demark</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/pivot-points-extended</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/pivot-points-fibonacci</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/pivot-points-woodie</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ehlers-predictive-moving-average-pma</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/price-momentum-oscillator-pmo</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/poisson-distribution-cdf-poissondist</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/polynomial-fitting-polyfit</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/percentage-price-oscillator-ppo</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/parabolic-sar</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/pseudo-huber-loss</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/psychological-line-psl</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/parkinson-volatility-pv</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/price-volume-divergence-pvd</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/positive-volume-index-pvi</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/percentage-volume-oscillator-pvo</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/price-volume-rank-pvr</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/price-volume-trend-pvt</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/pascal-weighted-moving-average-pwma</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/quadruple-ema-qema</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/quantitative-qualitative-estimation-qqe</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/quadratic-regression-moving-average-qrma</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/qstick-indicator</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/quantile-quantile</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/quantile-loss-pinball-loss</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/relative-absolute-error-rae</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/rainbow-moving-average-rain</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ravi-chande-range-action-verification-index</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ehlers-reflex-indicator-reflex</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/regression-channels-regchannel</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/rectified-linear-unit-relu</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/regularized-ema-rema</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ehlers-reverse-ema-reverseema</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/recursive-gaussian-moving-average-rgma</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/recursive-least-squares-adaptive-filter-rls</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/wilder-s-moving-average-rma</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ehlers-recursive-median-filter-rmed</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/root-mean-squared-error-rmse</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/root-mean-squared-logarithmic-error-rmsle</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/rate-of-change-roc</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/rate-of-change-percentage-rocp</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/rate-of-change-ratio-rocr</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ehlers-roofing-filter-roofing</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/relative-squared-error-rse</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/relative-strength-index-rsi</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/r-coefficient-of-determination-rsquared</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/rogers-satchell-volatility-rsv</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/relative-strength-xtra-rsx</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/realized-volatility-rv</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/relative-vigor-index-rvgi</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/relative-volatility-index-rvi</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/rwma-range-weighted-moving-average</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/sak-swiss-army-knife-indicator</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/sam-smoothed-adaptive-momentum</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/standard-deviation-channel-sdchannel</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/savitzky-golay-filter-sgf</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/savitzky-golay-moving-average-sgma</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ehlers-sine-wave-sine</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/sine-weighted-moving-average-sinema</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/skewness-skew</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/slope-linear-regression-slope</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/simple-moving-average-sma</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/symmetric-mean-absolute-error-smape</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/stochastic-momentum-index-smi</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/solar-cycle-solar</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/sp15-spencer-15-point-moving-average</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ehlers-super-passband-filter-spbf</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/spearman-rank-correlation-spearman</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/square-root-transformation-sqrt</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/squeeze-momentum-squeeze</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/supersmooth-filter-ssf</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ehlers-2-pole-super-smoother-filter-ssf2</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ehlers-3-pole-super-smoother-filter-ssf3</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ssf-based-detrended-synthetic-price</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/standardization-z-score</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/stoller-average-range-channel-starchannel</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/super-trend-bands-stbands</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/schaff-trend-cycle-stc</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/standard-deviation-stddev</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/standard-error-of-regression-stderr</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/stochastic-oscillator-stoch</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/stochastic-fast-stochf</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/stochastic-rsi-stochrsi</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/rolling-sum</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/supertrend</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/swing-high-low-detection</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/swma-symmetric-weighted-moving-average</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/tillson-t3-moving-average-t3</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/td-sequential-td-seq</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/student-s-t-distribution-cdf-tdist</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/triple-exponential-moving-average-tema</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/theil-index-theil</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/theil-s-u-statistic-theilu</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/true-range</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/trama-trend-regularity-adaptive-moving-average</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ehlers-trendflex-indicator-trendflex</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/trim-trimmed-mean-moving-average</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/triangular-moving-average-trima</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/trix</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/time-series-forecast</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/true-strength-index-tsi</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ttm-trend</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ttm-scalper-alert</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/tukey-w-tukey-tapered-cosine-window-ma</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/tukey-s-biweight-loss-tukeybiweight</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/trade-volume-index-tvi</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/time-weighted-average-price-twap</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/typprice-typical-price</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ehlers-ultimate-bands-ubands</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ultimate-channel-uchannel</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ulcer-index-ui</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ultimate-oscillator-ultosc</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ultrasmooth-filter-usf</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/volume-accumulation-va</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/volatility-adjusted-moving-average-vama</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/variance-dispersion-or-spread-variance</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/velocity-vel</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/volume-force-vf</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/vhf-vertical-horizontal-filter</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/variable-index-dynamic-average-vidya</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/volume-oscillator-vo</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/vortex-indicator</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ehlers-voss-predictive-filter-voss</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/volatility-of-volatility-vov</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/volatility-ratio-vr</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/volume-rate-of-change-vroc</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/volume-weighted-accumulation-distribution-vwad</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/volume-weighted-average-price-vwap</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/vwap-bands-vwapbands</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/vwap-with-standard-deviation-bands</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/volume-weighted-moving-average-vwma</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/williams-accumulation-distribution-wad</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/wavelet-denoising-filter-wavelet</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/weighted-average-wavg</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/wclprice-weighted-close-price</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/weibull-distribution-cdf-weibulldist</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/wiener-filter-wiener</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/williams-r-willr</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/wins-winsorized-mean-moving-average</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/weighted-moving-average-wma</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/weighted-mean-absolute-percentage-error</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/weighted-root-mean-squared-error</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/yang-zhang-volatility-yzv</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/yang-zhang-volatility-adjusted-moving-average-yzvama</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/zero-lag-double-ema-zldema</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/zero-lag-ema-zlema</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/zero-lag-triple-ema-zltema</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/z-score-zscore</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/one-sample-t-test-ztest</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/displacement-candles-scanner</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/displacement-candles-indicator</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/equal-highs-and-lows</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/equal-highs-and-lows-with-screener</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/external-range-liquidity-static-multi-timeframe-swing-high-and-low</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/fair-value-gap-fvg-scanner-v2</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/liquidity-sweep-pattern-scanner</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/liquidity-void-fill-scanner</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/liquidity-void-fill</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/liquidity-void-multi-timeframe</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/liquidity-void-screener</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/market-structure-shift-mss-screener</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/market-structure-shift-mss</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/mitigation-block-scanner</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/retracement-to-order-block-with-screener</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/smart-money-radar</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/magnetic-zones-multi-timeframe</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/futures-context</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/futures-levels</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/futures-profile</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/futures-setups-research</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/futures-setups</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/options-context</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/options-levels</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/momentum-investing-setup-with-scanner</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/momentum-investing-setup</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/rsi-directional-momentum-scanner</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/rsi-directional-momentum</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/option-buying-scalping-setup-scanner</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/option-buying-scalping-setup</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/sideways-market-skipper-scanner</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/sideways-market-skipper</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/range-filter</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/alphatrend</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ut-bot</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ssl-hybrid</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/candlestick-patterns</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/smc-structures-and-fvg</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/volume-price-analysis-vpa</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/elliott-wave-oscillator</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ehlers-ultimate-smoother</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ehlers-ultimate-strength-index</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ehlers-ultimate-oscillator</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ehlers-cybernetic-oscillator</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ehlers-truncated-bandpass-filter</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ehlers-fisherized-deviation-scaled-oscillator</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ehlers-elegant-oscillator</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/inverse-fisher-transform-rsi</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ehlers-rocket-rsi</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ehlers-myrsi</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ehlers-noise-elimination-technology</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ehlers-directional-movement-hann</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/ehlers-continuation-index</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/volume-flow-indicator</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/volume-zone-oscillator</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/price-zone-oscillator</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/trend-thrust-indicator</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/volume-weighted-macd</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/volume-price-confirmation-indicator</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/relative-momentum-index</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/random-walk-index</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/trend-intensity-index</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/directional-trend-index</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/smi-ergodic-indicator</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/double-smoothed-stochastic</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/elder-impulse-system</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/elder-safezone-stop</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/chandelier-exit</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/williams-vix-fix</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/gopalakrishnan-range-index</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/disparity-index</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/twiggs-money-flow</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/projection-bands</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/projection-oscillator</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/trend-detection-index</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/chande-kroll-stop</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/fractal-dimension-index</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/guppy-multiple-moving-average</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/wilder-volatility-stop</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/three-ten-oscillator</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/relative-volume</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/tirone-levels</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/zig-zag</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/standard-error-bands</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/commodity-selection-index</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/sentiment-zone-oscillator</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/darvas-box</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/value-chart</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/rsi-bands</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/trend-trigger-factor</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/rsi-divergence</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/absolute-strength-histogram</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/rainbow-oscillator</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/smoothed-heikin-ashi</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/zero-lag-heikin-ashi</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/dynamic-zone-rsi</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/momentum-pinball</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/chande-trend-score</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/stiffness-indicator</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/finite-volume-elements</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/trend-continuation-factor</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/smoothed-rate-of-change</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/elder-autoenvelope</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://openalgo.in/script/library/laguerre-filter</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

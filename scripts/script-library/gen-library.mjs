@@ -23,6 +23,7 @@
 import { createHash } from "node:crypto"
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs"
 import { join } from "node:path"
+import { execFileSync } from "node:child_process"
 
 import { Marked } from "marked"
 import { load } from "openalgo-script"
@@ -532,10 +533,32 @@ const SITEMAP = join(ROOT, "public", "sitemap.xml")
 if (existsSync(SITEMAP)) {
   const START = "  <!-- script-library:start (written by scripts/script-library/gen-library.mjs) -->"
   const END = "  <!-- script-library:end -->"
-  const url = (path, priority) =>
-    `  <url>\n    <loc>https://openalgo.in${path}</loc>\n    <changefreq>monthly</changefreq>\n    <priority>${priority}</priority>\n  </url>`
-  const block = [START, url("/script/library", "0.8"), ...index.map((e) => url(`/script/library/${e.slug}`, "0.6")), END].join("\n")
-  let xml = readFileSync(SITEMAP, "utf8")
+  // <lastmod> is the date of the last git commit that touched the study's
+  // source file, so it only moves when the study does and a second run writes
+  // the same file. A study not committed yet keeps the date already in the
+  // sitemap, and a brand new one gets today's.
+  const gitDates = new Map()
+  try {
+    const log = execFileSync("git", ["log", "--format=@%cs", "--name-only", "--", "public/script/library/src"], { cwd: ROOT, encoding: "utf8", maxBuffer: 64 * 1024 * 1024 })
+    let day = ""
+    for (const line of log.split(/\r?\n/)) {
+      if (line.startsWith("@")) day = line.slice(1)
+      else if (line && day && !gitDates.has(line)) gitDates.set(line, day)
+    }
+  } catch {
+    // No git (a source tarball): fall back to the dates already in the file.
+  }
+  const previous = readFileSync(SITEMAP, "utf8")
+  const before = new Map()
+  for (const m of previous.matchAll(/<loc>https:\/\/openalgo\.in(\/script\/library[^<]*)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/g)) before.set(m[1], m[2])
+  const today = new Date().toISOString().slice(0, 10)
+  const studyDate = (e) => gitDates.get(`public/script/library/src/${e.slug}.oscript`) || before.get(`/script/library/${e.slug}`) || today
+  const dated = index.map((e) => ({ ...e, lastmod: studyDate(e) }))
+  const newest = dated.reduce((a, e) => (e.lastmod > a ? e.lastmod : a), "")
+  const url = (path, priority, lastmod) =>
+    `  <url>\n    <loc>https://openalgo.in${path}</loc>\n    <lastmod>${lastmod}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${priority}</priority>\n  </url>`
+  const block = [START, url("/script/library", "0.8", newest || today), ...dated.map((e) => url(`/script/library/${e.slug}`, "0.6", e.lastmod)), END].join("\n")
+  let xml = previous
   const at = xml.indexOf(START)
   if (at >= 0) xml = xml.slice(0, at) + block + xml.slice(xml.indexOf(END) + END.length)
   else {
