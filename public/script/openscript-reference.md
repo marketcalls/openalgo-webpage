@@ -23787,7 +23787,7 @@ True when the chart's bars are being replayed one at a time rather than loaded w
 
 Source: https://openalgo.in/script/reference/session
 
-A trading session is what an exchange opens and closes: 09:15 to 15:30 IST for NSE and BSE equities and for NFO futures and options, longer hours for MCX. The `session` namespace tells a script where each bar sits in that session, so an opening range, a daily reset or a square-off before the close follows the exchange's hours rather than the calendar.
+A trading session is what an exchange opens and closes: 09:15 to 15:30 IST for NSE and BSE equities, 09:15 to 15:45 IST for NFO equity futures and options since 7 December 2026 (an index contract expiring that day stops at 15:30; the close was 15:40 until 4 December), longer hours for MCX. The session hours a script sees are the ones the host states, so check them on your chart. The `session` namespace tells a script where each bar sits in that session, so an opening range, a daily reset or a square-off before the close follows the exchange's hours rather than the calendar.
 
 Three members work today, and they get their answers from two different places. The host in the table is the application that runs the script, such as the /trading page.
 
@@ -37660,7 +37660,7 @@ A backtest that could spend money it does not have would report returns nobody c
 
 Fix: Guard entries with session.isOpen, and set closeOnSessionEnd = true to flatten at the close.
 
-An exchange works orders only during its session, 09:15 to 15:30 IST for NSE equities and NFO contracts. This code is planned to refuse an order placed outside the session, rather than hold it until the open and fill it at a price the script never saw.
+An exchange works orders only during its session, 09:15 to 15:30 IST for NSE equities and 09:15 to 15:45 IST for NFO equity futures and options (since 7 December 2026; an index contract expiring that day stops at 15:30). This code is planned to refuse an order placed outside the session, rather than hold it until the open and fill it at a price the script never saw.
 
 **Not raised yet.** In version 0.8.1 nothing checks the session before an order is sent. Guard entries yourself with `session.isIn()`, as the example below does, and name the zone, as in `session.isIn("0915-1530", "Asia/Kolkata")`, so the window means IST wherever the script runs and whatever timezone a chart is set to. `session.isOpen`, which the fix line names, is planned and does not compile in this release. The declaration's `closeOnSessionEnd = true` is accepted but not yet acted on either, so close an intraday position yourself before 15:30, as [Exiting on the clock](/script/strategies/exits-and-brackets#exiting-on-the-clock) shows. See [Sessions and time](/script/data/sessions-and-time).
 
@@ -41625,7 +41625,7 @@ plot(move, "Change from the previous close")
 
 **Interval.** The chart's bar length, read as `chart.interval` as a timeframe string such as `"1D"`, and as `chart.intervalMinutes` in minutes, which is absent on a daily, weekly or monthly chart. See [Timeframes](/script/data/timeframes).
 
-**IST.** India Standard Time, five and a half hours ahead of UTC. NSE and BSE equity and derivative sessions run from 09:15 to 15:30 IST. A bar's `time` is stored in UTC, and the calendar and session calls read it in the chart's timezone.
+**IST.** India Standard Time, five and a half hours ahead of UTC. NSE and BSE equity sessions run from 09:15 to 15:30 IST, and equity derivative sessions to 15:45 IST since 7 December 2026. A bar's `time` is stored in UTC, and the calendar and session calls read it in the chart's timezone.
 
 ## L
 
@@ -41749,7 +41749,7 @@ background(noPrev ? fade(gray, 90) : none)
 
 **Series.** The per-bar history of a value, written `series number`, `series bool` and so on. Reading it bare gives this bar's value and `[n]` gives the value `n` bars back. See [Types and values](/script/language/types-and-values).
 
-**Session.** The instrument's trading hours as the host defines them, such as 09:15 to 15:30 IST for NSE equities and derivatives. The `session` namespace reports the first bar, the last bar and whether a bar falls in a window you state. The first and last bar need the host to supply the hours, and are absent where it has not. On /trading the hours come from the market calendar. See [Sessions and time](/script/data/sessions-and-time).
+**Session.** The instrument's trading hours as the host defines them, such as 09:15 to 15:30 IST for NSE equities, and 09:15 to 15:45 IST for NSE equity derivatives since 7 December 2026. The `session` namespace reports the first bar, the last bar and whether a bar falls in a window you state. The first and last bar need the host to supply the hours, and are absent where it has not. On /trading the hours come from the market calendar. See [Sessions and time](/script/data/sessions-and-time).
 
 **Settings dialog.** The panel of one row per `input()`, plus the style rows the host adds for every plot. It is built once, before the first bar, which is why inputs must be at the top level. See [Settings and style](/script/inputs/settings-and-style).
 

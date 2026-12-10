@@ -3,7 +3,7 @@ title: session.*
 description: The session namespace, the first and last bar of each trading session, windows you name such as 09:15 to 15:30, and the session facts that are planned.
 ---
 
-A trading session is what an exchange opens and closes: 09:15 to 15:30 IST for NSE and BSE equities and for NFO futures and options, longer hours for MCX. The `session` namespace tells a script where each bar sits in that session, so an opening range, a daily reset or a square-off before the close follows the exchange's hours rather than the calendar.
+A trading session is what an exchange opens and closes: 09:15 to 15:30 IST for NSE and BSE equities, 09:15 to 15:45 IST for NFO equity futures and options since 7 December 2026 (an index contract expiring that day stops at 15:30; the close was 15:40 until 4 December), longer hours for MCX. The session hours a script sees are the ones the host states, so check them on your chart. The `session` namespace tells a script where each bar sits in that session, so an opening range, a daily reset or a square-off before the close follows the exchange's hours rather than the calendar.
 
 Three members work today, and they get their answers from two different places. The host in the table is the application that runs the script, such as the /trading page.
 

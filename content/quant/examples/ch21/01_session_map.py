@@ -30,6 +30,8 @@ print(f"\nDay open {first['open']:,.2f}  high {day['high'].max():,.2f}  "
 print("\nThe Indian equity day, mapped:")
 for win, label in [("09:00-09:15", "pre-open call auction (order collection + price discovery)"),
                    ("09:15-15:30", "continuous trading (price-time matching)"),
-                   ("15:30-15:40", "buffer before the closing session"),
-                   ("15:40-16:00", "post-close / closing-price session")]:
+                   ("15:30-15:40", "closing auction (CAS) for stocks with derivatives"),
+                   ("15:40-15:50", "auction matching, then transition to post-close"),
+                   ("15:50-16:00", "post-close session at the official close")]:
     print(f"  {win}  {label}")
+print("\n(Schedule in force from 7 Dec 2026; equity derivatives trade to 15:45.)")

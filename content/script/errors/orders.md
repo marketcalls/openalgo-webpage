@@ -125,7 +125,7 @@ A backtest that could spend money it does not have would report returns nobody c
 
 {{error: OS7012}}
 
-An exchange works orders only during its session, 09:15 to 15:30 IST for NSE equities and NFO contracts. This code is planned to refuse an order placed outside the session, rather than hold it until the open and fill it at a price the script never saw.
+An exchange works orders only during its session, 09:15 to 15:30 IST for NSE equities and 09:15 to 15:45 IST for NFO equity futures and options (since 7 December 2026; an index contract expiring that day stops at 15:30). This code is planned to refuse an order placed outside the session, rather than hold it until the open and fill it at a price the script never saw.
 
 **Not raised yet.** In version 0.8.1 nothing checks the session before an order is sent. Guard entries yourself with [[session.isIn()]], as the example below does, and name the zone, as in `session.isIn("0915-1530", "Asia/Kolkata")`, so the window means IST wherever the script runs and whatever timezone a chart is set to. [[session.isOpen]], which the fix line names, is planned and does not compile in this release. The declaration's `closeOnSessionEnd = true` is accepted but not yet acted on either, so close an intraday position yourself before 15:30, as [Exiting on the clock](/script/strategies/exits-and-brackets#exiting-on-the-clock) shows. See [Sessions and time](/script/data/sessions-and-time).
 

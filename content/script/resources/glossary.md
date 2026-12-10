@@ -214,7 +214,7 @@ plot(move, "Change from the previous close")
 
 **Interval.** The chart's bar length, read as [[chart.interval]] as a timeframe string such as `"1D"`, and as [[chart.intervalMinutes]] in minutes, which is absent on a daily, weekly or monthly chart. See [Timeframes](/script/data/timeframes).
 
-**IST.** India Standard Time, five and a half hours ahead of UTC. NSE and BSE equity and derivative sessions run from 09:15 to 15:30 IST. A bar's [[time]] is stored in UTC, and the calendar and session calls read it in the chart's timezone.
+**IST.** India Standard Time, five and a half hours ahead of UTC. NSE and BSE equity sessions run from 09:15 to 15:30 IST, and equity derivative sessions to 15:45 IST since 7 December 2026. A bar's [[time]] is stored in UTC, and the calendar and session calls read it in the chart's timezone.
 
 ## L
 
@@ -338,7 +338,7 @@ background(noPrev ? fade(gray, 90) : none)
 
 **Series.** The per-bar history of a value, written `series number`, `series bool` and so on. Reading it bare gives this bar's value and `[n]` gives the value `n` bars back. See [Types and values](/script/language/types-and-values).
 
-**Session.** The instrument's trading hours as the host defines them, such as 09:15 to 15:30 IST for NSE equities and derivatives. The `session` namespace reports the first bar, the last bar and whether a bar falls in a window you state. The first and last bar need the host to supply the hours, and are absent where it has not. On /trading the hours come from the market calendar. See [Sessions and time](/script/data/sessions-and-time).
+**Session.** The instrument's trading hours as the host defines them, such as 09:15 to 15:30 IST for NSE equities, and 09:15 to 15:45 IST for NSE equity derivatives since 7 December 2026. The `session` namespace reports the first bar, the last bar and whether a bar falls in a window you state. The first and last bar need the host to supply the hours, and are absent where it has not. On /trading the hours come from the market calendar. See [Sessions and time](/script/data/sessions-and-time).
 
 **Settings dialog.** The panel of one row per [[input()]], plus the style rows the host adds for every plot. It is built once, before the first bar, which is why inputs must be at the top level. See [Settings and style](/script/inputs/settings-and-style).
 
