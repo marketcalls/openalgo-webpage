@@ -1,6 +1,6 @@
 {
   "name": "openalgo-webpage",
-  "version": "2.0.1.4",
+  "version": "2.0.4.1",
   "private": true,
   "scripts": {
     "gen:python": "node scripts/gen-python-content.mjs",
@@ -29,6 +29,7 @@
     "gen:stats-arb": "node scripts/gen-stats-arb-content.mjs",
     "gen:risk": "node scripts/gen-risk-content.mjs",
     "gen:psychology": "node scripts/gen-psychology-content.mjs",
+    "gen:sitemap": "node scripts/gen-sitemap.mjs",
     "check:learn-i18n": "node scripts/check-learn-i18n.mjs",
     "translate:learn": "node scripts/translate-learn-content.mjs",
     "translate:learn-metadata": "node scripts/translate-learn-metadata.mjs",
@@ -50,9 +51,9 @@
     "lucide-react": "^0.475.0",
     "marked": "^18.1.1",
     "marked-highlight": "^2.2.4",
-    "next": "^16.4.5",
+    "next": "^16.5.1",
     "openalgo-charts": "^2.7.3",
-    "openalgo-script": "^0.8.1",
+    "openalgo-script": "^0.9.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "tailwind-merge": "^3.7.0",
@@ -60,21 +61,22 @@
     "three": "^0.182.0"
   },
   "devDependencies": {
-    "@opennextjs/cloudflare": "^1.20.13",
+    "@opennextjs/cloudflare": "^1.20.20",
     "@tailwindcss/postcss": "^4.3.1",
     "@types/node": "^20.11.24",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "eslint": "^9.39.5",
-    "eslint-config-next": "16.4.5",
+    "eslint-config-next": "16.5.1",
     "postcss": "^8.5.30",
     "tailwindcss": "^4.3.1",
     "typescript": "^5.3.3",
-    "wrangler": "^4.148.0"
+    "wrangler": "^4.172.1"
   },
   "overrides": {
     "postcss": "^8.5.30",
-    "dompurify": "^3.4.17",
+    "dompurify": "^3.5.1",
+    "cross-spawn": "^7.1.1",
     "glob": "^10.5.0"
   },
   "browserslist": [

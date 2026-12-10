@@ -1,4 +1,4 @@
-# OpenScript 0.8.1 complete reference
+# OpenScript 0.9.0 complete reference
 
 OpenScript (also called OpenAlgo Script) is an open trading language for studies and strategies. This file holds the whole documentation at https://openalgo.in/script as plain markdown.
 
@@ -16266,7 +16266,7 @@ The declaration sets the default size and the unit it is counted in. An order th
 A backtest fills in units and keeps no running equity to size against, so it cannot convert cash or a percentage of equity, and says so with OS6021 before any bar runs rather than filling the number as written. The runner behind the Strategies panel sends only a quantity the script states in units.
 
 > **Lots and closing orders in the backtest**
-Under `qtyType = "lots"` the orders you size are converted correctly, but a close whose size the engine works out for you is not. A bare `close()`, a tagged `close(tag = ...)` and `order.reverse()` all work their size out in units, and the backtest in version 0.8.1 converts that size from lots a second time. With a lot size of 50, closing a two-lot position (100 units) sells 100 lots, 5,000 units, and leaves the strategy short 4,900.
+Under `qtyType = "lots"` the orders you size are converted correctly, but a close whose size the engine works out for you is not. A bare `close()`, a tagged `close(tag = ...)` and `order.reverse()` all work their size out in units, and the backtest in version 0.8.1 converts that size from lots a second time. With a lot size of 50 (an illustrative figure), closing a two-lot position (100 units) sells 100 lots, 5,000 units, and leaves the strategy short 4,900.
 
 Count in units and compute the size from `chart.lotSize`, as the complete example does: that is also the only unit a deployment accepts. If you keep `qtyType = "lots"` for a backtest, flatten with a close that states its size in lots, such as `close(qty = lots)`. Do not flatten with `sell(qty = lots)`: under lots that opens a separate short beside the long, and the trade list then shows both as open trades that never close.
 
@@ -17245,7 +17245,7 @@ Under the settings, a line headed **Order size** says where the size comes from:
 | Writes a number other than 1, such as `qty = 5` | The script sets the size and it cannot be changed here |
 | Says nothing about size, or writes `qty = 1` | It trades 1 unit, which is also the default, and the line `qty = input(1, "Quantity", min = 1)` would hand the choice to you |
 
-State quantities in units. A strategy sized with `qtyType = "cash"` or `"equityPercent"` is refused by the backtest before its first bar, with OS6021, and the OpenAlgo strategy runner sends only quantities stated in units. On an NFO future or option, a quantity in units is the number of units, so one lot of a contract whose lot size is 75 is `qty = 75`. [Position and sizing](/script/strategies/position-and-sizing) covers sizing from `chart.lotSize`.
+State quantities in units. A strategy sized with `qtyType = "cash"` or `"equityPercent"` is refused by the backtest before its first bar, with OS6021, and the OpenAlgo strategy runner sends only quantities stated in units. On an NFO future or option, a quantity in units is the number of units, so one lot of a contract whose lot size is 75 (an illustrative figure) is `qty = 75`. [Position and sizing](/script/strategies/position-and-sizing) covers sizing from `chart.lotSize`.
 
 ### The instrument's own facts
 
@@ -37217,7 +37217,7 @@ One case catches people out on /trading. The chart's daily interval is named `D`
 
 The chart is {chart} and the request asks for {requested}.
 
-Fix: Request {chart} or higher, or change the chart's interval to the lower one and fold upwards instead.
+Fix: Request {chart} or higher, run the study on a host that serves bars for other intervals, or change the chart's interval to the lower one and fold upwards instead.
 
 Folding bars upward works: twelve 5 minute bars make an hour. Folding downward cannot, because the chart was never given the prices inside its own bars, and a study that invented them would repaint. So a request for an interval finer than the chart's, such as `"5"` on a 60 minute chart, is refused when the study loads, naming both intervals. If you need 5 minute detail, put the chart on 5 minutes and read the coarser interval from there.
 
@@ -37225,7 +37225,7 @@ Folding bars upward works: twelve 5 minute bars make an hour. Folding downward c
 
 {requested} is not a whole multiple of {chart}.
 
-Fix: Request a multiple of {chart}, for example {suggestion}.
+Fix: Request a multiple of {chart}, for example {suggestion}, or run the study on a host that serves bars for other intervals.
 
 An intraday request is built by counting chart bars into groups, so its interval must be a whole multiple of the chart's. On a 5 minute chart, `"15"` and `"60"` fold cleanly; on a 30 minute chart, `"45"` does not, because 45 minutes is one and a half chart bars. Day, week and month requests are built from the calendar instead, keyed by the civil date in the instrument's timezone, so they are exempt. The study is refused when it loads, and the fix names an interval that works.
 
@@ -37600,7 +37600,7 @@ Fix: Size in lots: declare qtyType = "lots" and pass the lot count, or round a c
 
 NFO futures and options, and MCX contracts, trade in lots: an order must be a whole multiple of the contract's lot size, and the exchange rejects anything else. This code is planned to refuse such a quantity in the engine too, so a backtest never reports a trade that could not have happened.
 
-**Not raised yet.** In version 0.8.1 nothing compares an order's quantity with the lot size, so `buy(qty = 100)` on a contract whose lot is 75 units is sent as written. Size in lots yourself: declare `qtyType = "lots"` and pass a number of lots, as the fix below does (with a lot of 75, `buy(qty = 2)` is 150 units). The fix line also names `order.roundToLot()`, which is planned and does not compile in this release; until it arrives, round a computed quantity down to whole lots with `floor(qty / lot) * lot`.
+**Not raised yet.** In version 0.8.1 nothing compares an order's quantity with the lot size, so `buy(qty = 100)` on a contract whose lot is 75 units (an illustrative lot size) is sent as written. Size in lots yourself: declare `qtyType = "lots"` and pass a number of lots, as the fix below does (with a lot of 75, `buy(qty = 2)` is 150 units). The fix line also names `order.roundToLot()`, which is planned and does not compile in this release; until it arrives, round a computed quantity down to whole lots with `floor(qty / lot) * lot`.
 
 ### OS7006 Price is not on a tick
 
@@ -39533,7 +39533,7 @@ The contract is the instrument the money is priced under, and the one part of th
 | `pointValue` | Money per point of price per unit. `1` for an equity; set it for a contract whose point is worth more |
 | `digits` | Decimal places a fill's charges are rounded to, half to even, once per fill |
 
-On an NFO future or option a quantity is stated in units, so one lot of a contract whose lot size is 75 is `qty = 75` in the script. [Position and sizing](/script/strategies/position-and-sizing) covers sizing from `chart.lotSize`.
+On an NFO future or option a quantity is stated in units, so one lot of a contract whose lot size is 75 (an illustrative figure) is `qty = 75` in the script. [Position and sizing](/script/strategies/position-and-sizing) covers sizing from `chart.lotSize`.
 
 ### Settings
 
@@ -40877,7 +40877,7 @@ An **order intent**, at the end of a confirmed bar, through your route. It is no
 Four things hosts get wrong:
 
 - **Translate `product` yourself.** A product name is a venue's own word, and only you know the venue. Report what you actually sent in the frame, so both are on the record when they differ.
-- **Never multiply a quantity by a lot size the engine did not state.** On NFO, one lot of a contract whose lot size is 75 is a quantity of 75 units; the engine passes the unit it was given, and converting is yours.
+- **Never multiply a quantity by a lot size the engine did not state.** On NFO, one lot of a contract whose lot size is 75 (an illustrative figure) is a quantity of 75 units; the engine passes the unit it was given, and converting is yours.
 - **A bracket is an instruction, not an implementation.** Rest orders at the destination or watch the market yourself; the engine learns what happened only from frames. A trailing stop is never part of a bracket: when one is hit, you receive an ordinary exit order.
 - **A distance stays a distance.** On the bar that places an entry and its bracket together nothing has filled yet, so a `profit` or `loss` is measured from the entry's fill, which you see first.
 
