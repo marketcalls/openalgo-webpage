@@ -5,7 +5,7 @@ import LocalizedCourseHome from "@/components/course/LocalizedCourseHome";
 import { CHAPTERS, PARTS, TAG_CLASS } from "@/lib/openscriptCurriculum";
 
 const OG_IMAGE = "https://openalgo.in/assets/images/og-image.png";
-const LANDING_DESC = `A free, hands-on OpenScript programming course in ${CHAPTERS.length} short chapters across seven modules: script structure, variables, operators and absent values; study settings and inputs; price, bar, calendar and NSE session data; colours, plot styles, fills, bar colouring and markers; labels, trend lines, boxes and dashboards; multi-timeframe reads, arrays and alerts; complete example indicators and the errors and pitfalls to avoid. Every example compiles on openalgo-script 0.9.0 and runs on NIFTY 50 daily bars.`;
+const LANDING_DESC = `A free, hands-on OpenScript programming course in ${CHAPTERS.length} short chapters across seven modules: script structure, variables, operators and absent values; study settings and inputs; price, bar, calendar and NSE session data; colours, plot styles, fills, bar colouring and markers; labels, trend lines, boxes and dashboards; multi-timeframe reads, arrays and alerts; complete example indicators and the errors and pitfalls to avoid. Every example compiles and runs on openalgo-script 0.9.0.`;
 const TITLE = "OpenScript Programming - A Free, Hands-On Course | OpenAlgo";
 
 export const metadata = {
@@ -13,7 +13,7 @@ export const metadata = {
   description: LANDING_DESC,
   keywords: [
     "openscript", "openscript course", "openscript tutorial", "openalgo script", "learn openscript",
-    "indicator programming", "trading indicator code", "openalgo charts", "nifty 50 indicator", "openalgo",
+    "indicator programming", "trading indicator code", "openalgo charts", "openalgo",
   ],
   alternates: { canonical: "/learn/openscript" },
   openGraph: {
@@ -69,7 +69,7 @@ export default function OpenScriptCourseHome() {
           </h1>
           <p className="reveal reveal-3 mt-5 max-w-2xl text-lg text-on-surface-variant">
             Learn to write your own studies for OpenAlgo charts, one short lesson at a time. Each chapter explains one
-            idea and gives you complete scripts to paste into the Scripts panel, all compiled and run on NIFTY 50 daily bars.
+            idea and gives you complete, tested scripts to paste into the Scripts panel.
           </p>
           <div className="reveal reveal-4 mt-8 flex flex-wrap gap-3">
             <Link href="/learn/openscript/how-openscript-runs" className="inline-flex items-center gap-2 rounded-xl gradient-cta px-6 py-3 font-medium text-primary-foreground hover-lift">

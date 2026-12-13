@@ -779,7 +779,7 @@ const dict = {
   'course.psych.p2': "La couverture faite honnêtement",
   'course.psych.p3': "Un plan de risque pour chaque trader",
   'course.openscript.title': "Programmer en OpenScript",
-  'course.openscript.blurb': "Apprenez à écrire vos propres études de graphique en OpenScript, une courte leçon à la fois : le langage, les paramètres, les données de prix, de temps et de séances NSE, les couleurs, les tracés, les dessins, les tableaux, les lectures multi-unités de temps, les tableaux de valeurs et les alertes. Chaque exemple a été compilé et exécuté sur les barres journalières du NIFTY 50.",
+  'course.openscript.blurb': "Apprenez à écrire vos propres études de graphique en OpenScript, une courte leçon à la fois : le langage, les paramètres, les données de prix, de temps et de séances NSE, les couleurs, les tracés, les dessins, les tableaux, les lectures multi-unités de temps, les tableaux de valeurs et les alertes.",
   'course.openscript.p1': "Leçons courtes, code exécutable",
   'course.openscript.p2': "Tracés, dessins et tableaux de bord",
   'course.openscript.p3': "Chaque exemple compilé en 0.9.0",

@@ -16,11 +16,11 @@ export function chapterMeta(slug) {
   if (!ch) return {};
   const url = `https://openalgo.in/learn/openscript/${ch.slug}`;
   const title = `${ch.title} - OpenScript Programming | OpenAlgo`;
-  const description = `${ch.summary} A short lesson of OpenAlgo's free OpenScript Programming course, with code compiled on openalgo-script 0.9.0 and run on NIFTY 50 daily bars.`;
+  const description = `${ch.summary} A short lesson of OpenAlgo's free OpenScript Programming course, with code compiled and run on openalgo-script 0.9.0.`;
   const keywords = [
     ch.title.toLowerCase(),
     ...ch.learn.map((l) => l.toLowerCase()),
-    "openscript", "openscript tutorial", "openalgo script", "indicator programming", "trading indicator coding", "openalgo charts", "nifty 50", "openalgo",
+    "openscript", "openscript tutorial", "openalgo script", "indicator programming", "trading indicator coding", "openalgo charts", "openalgo",
   ];
   return {
     title: { absolute: title },

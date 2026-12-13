@@ -784,7 +784,7 @@ const dict = {
   'course.psych.p2': "Hedge feito com honestidade",
   'course.psych.p3': "Um plano de risco para cada trader",
   'course.openscript.title': "Programação em OpenScript",
-  'course.openscript.blurb': "Aprenda a escrever seus próprios estudos de gráfico em OpenScript, uma lição curta de cada vez: a linguagem, entradas, dados de preço, tempo e sessões da NSE, cores, plots, desenhos, tabelas, leituras multi-timeframe, arrays e alertas. Cada exemplo foi compilado e executado em barras diárias do NIFTY 50.",
+  'course.openscript.blurb': "Aprenda a escrever seus próprios estudos de gráfico em OpenScript, uma lição curta de cada vez: a linguagem, entradas, dados de preço, tempo e sessões da NSE, cores, plots, desenhos, tabelas, leituras multi-timeframe, arrays e alertas.",
   'course.openscript.p1': "Lições curtas, código executável",
   'course.openscript.p2': "Plots, desenhos e painéis",
   'course.openscript.p3': "Cada exemplo compilado na 0.9.0",
