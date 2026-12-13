@@ -1,0 +1,12 @@
+version 1
+study("20-day breakout", overlay = true, precision = 2)
+
+priorHigh = highest(high, 20)[1]
+priorLow = lowest(low, 20)[1]
+var allTimeHigh = high
+allTimeHigh = max(allTimeHigh, high)
+
+plot(priorHigh, "Prior 20-day high", #12b886, width = 2, style = "step")
+plot(priorLow, "Prior 20-day low", #fa5252, width = 2, style = "step")
+plot(allTimeHigh, "Highest high on chart", #fab005, width = 1, style = "step")
+barColor(close > priorHigh ? #38d9a9 : close < priorLow ? #ff8787 : none)

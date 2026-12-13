@@ -671,7 +671,7 @@ const en = {
   // Open Varsity hub (/learn)
   'learn.title': "Open Varsity",
   'learn.badgeOpenSource': "Open source",
-  'learn.badgeCourses': "Thirteen free courses",
+  'learn.badgeCourses': "Fourteen free courses",
   'learn.chaptersCount': "{n} chapters",
   'learn.desc': "An open source learning portal for markets, trading, investing and quantitative finance. Practical, structured and honest, refreshed every three months with recent examples, and free of ads, gatekeeping and hype.",
   'learn.ourMission': "Our mission",
@@ -756,6 +756,11 @@ const en = {
   'course.psych.p1': "Discipline as a system",
   'course.psych.p2': "Hedging done honestly",
   'course.psych.p3': "A risk plan for every trader",
+  'course.openscript.title': "OpenScript Programming",
+  'course.openscript.blurb': "Write your own chart studies in OpenScript, one short lesson at a time: the language, inputs, price, time and NSE session data, colours, plots, drawings, tables, multi-timeframe reads, arrays and alerts, with every example compiled and run on NIFTY 50 daily bars.",
+  'course.openscript.p1': "Short lessons, runnable code",
+  'course.openscript.p2': "Plots, drawings and dashboards",
+  'course.openscript.p3': "Every example compiled on 0.9.0",
 
   // Open Varsity mission page
   'mission.h1': "Why {v} exists",

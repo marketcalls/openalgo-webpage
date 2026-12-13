@@ -1,0 +1,15 @@
+version 1
+study("Two z-scores", precision = 2)
+
+fn zScore(src, len) =>
+    mean = sma(src, len)
+    dev = stdev(src, len)
+    dev > 0 ? (src - mean) / dev : none
+
+shortZ = zScore(close, 20)
+longZ = zScore(close, 100)
+
+plot(shortZ, "Z 20", #22b8cf, width = 2)
+plot(longZ, "Z 100", #f06595, width = 2)
+level(2, "+2", #adb5bd)
+level(-2, "-2", #adb5bd)

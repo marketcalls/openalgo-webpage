@@ -1,0 +1,14 @@
+version 1
+study("Readings", overlay = true, precision = 2)
+
+r14 = rsi(close, 14)
+atr14 = atr(14)
+panel = table("Readings", 3, 2, position = "topRight", textColor = white, bgColor = fade(black, 25), borderWidth = 1)
+
+if bar.isLast
+    cell(panel, 0, 0, "Close")
+    cell(panel, 0, 1, text(close, 1), textColor = #ffd43b)
+    cell(panel, 1, 0, "RSI 14")
+    cell(panel, 1, 1, text(r14, 1), textColor = #74c0fc)
+    cell(panel, 2, 0, "ATR 14")
+    cell(panel, 2, 1, text(atr14, 1), textColor = #ff8787)

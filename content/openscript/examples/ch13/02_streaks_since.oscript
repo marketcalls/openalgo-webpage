@@ -1,0 +1,11 @@
+version 1
+study("Streaks and since", precision = 0)
+
+var upStreak = 0
+upStreak = close > close[1] ? upStreak + 1 : 0
+
+newHigh = high >= highest(high, 250)
+sinceHigh = barsSince(newHigh)
+
+plot(upStreak, "Up-close streak", #4dabf7, width = 2, style = "column")
+plot(min(sinceHigh, 60), "Bars since 52-week high (capped 60)", #f783ac, width = 2)

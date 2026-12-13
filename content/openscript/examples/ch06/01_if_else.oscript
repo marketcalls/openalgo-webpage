@@ -1,0 +1,12 @@
+version 1
+study("Day classifier", overlay = true)
+
+dayTint = #868e96
+if close > open and close > close[1]
+    dayTint = #2f9e44
+else if close < open and close < close[1]
+    dayTint = #c92a2a
+else
+    dayTint = #f59f00
+
+barColor(dayTint)

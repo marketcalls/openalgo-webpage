@@ -1,0 +1,10 @@
+version 1
+study("Close caption", overlay = true)
+
+pct = (close - close[1]) / close[1] * 100
+caption = "NIFTY " + text(close, 1) + " (" + (pct >= 0 ? "+" : "") + text(pct, 2) + "%)"
+
+if bar.isLast
+    draw.label(time, high, caption, color = #1c7ed6, textColor = white)
+
+plot(ema(close, 10), "EMA 10", #74c0fc, width = 2)

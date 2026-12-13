@@ -1,0 +1,566 @@
+{
+  "course": "openscript",
+  "locale": "pt",
+  "parts": [
+    {
+      "id": "A",
+      "name": "Fundamentos e Operadores",
+      "desc": "Como um script é executado uma vez por barra e os blocos de construção dos quais cada script é feito.",
+      "chapters": [
+        {
+          "n": 1,
+          "slug": "how-openscript-runs",
+          "title": "Seu primeiro script e o Bar Loop",
+          "summary": "Um script é um arquivo que o mecanismo executa uma vez por barra, o mais antigo primeiro. Escreva e leia seu primeiro estudo em cinco linhas.",
+          "learn": [
+            "A linha da versão e a declaração",
+            "O modelo de execução uma vez por barra",
+            "Traçando sua primeira linha",
+            "Onde os scripts são executados em OpenAlgo"
+          ],
+          "tags": [
+            "Noções básicas"
+          ]
+        },
+        {
+          "n": 2,
+          "slug": "variables-and-types",
+          "title": "Variáveis, tipos e var",
+          "summary": "Nomes, os tipos de valor e var: a palavra-chave que mantém um valor de uma barra para a outra.",
+          "learn": [
+            "Atribuição e reatribuição",
+            "número, bool, string e cor",
+            "Série versus valores fixos",
+            "Persistindo valores com var"
+          ],
+          "tags": [
+            "Noções básicas"
+          ]
+        },
+        {
+          "n": 3,
+          "slug": "operators",
+          "title": "Operadores: Aritmética, Comparação, Lógica e ?:",
+          "summary": "Cada operador que o OpenScript possui, sua precedência e a lógica de três valores que mantém seguros os valores ausentes.",
+          "learn": [
+            "Aritmética e junção de strings",
+            "Comparação e igualdade",
+            "e, ou, não",
+            "O operador condicional ? :"
+          ],
+          "tags": [
+            "Noções básicas"
+          ]
+        },
+        {
+          "n": 4,
+          "slug": "history-operator",
+          "title": "O operador histórico e a série",
+          "summary": "Leia qualquer valor como estava há n barras com [n] e aprenda o que as primeiras barras retornam quando não há passado.",
+          "learn": [
+            "fechar[1] e src[n]",
+            "História de seus próprios nomes",
+            "history() como a forma explícita",
+            "O que os primeiros compassos retornam"
+          ],
+          "tags": [
+            "Noções básicas"
+          ]
+        },
+        {
+          "n": 5,
+          "slug": "absent-values",
+          "title": "Valores Ausentes: nenhum, isNone e orElse",
+          "summary": "nenhum não é zero. De onde vêm os valores ausentes, como eles se propagam e como preenchê-los ou carregá-los com segurança.",
+          "learn": [
+            "De onde ninguém vem",
+            "Como a ausência se propaga",
+            "isNone() e orElse()",
+            "Carregando o último valor válido"
+          ],
+          "tags": [
+            "Noções básicas"
+          ]
+        },
+        {
+          "n": 6,
+          "slug": "control-flow",
+          "title": "Se, Switch e Loops",
+          "summary": "if/else, switch, for e while: controla o fluxo que corre dentro de uma única barra.",
+          "learn": [
+            "Ramificando com if, else if e else",
+            "Mudança de valor e condição",
+            "para intervalos e for-in",
+            "enquanto, quebre e continue"
+          ],
+          "tags": [
+            "Noções básicas"
+          ]
+        },
+        {
+          "n": 7,
+          "slug": "user-functions",
+          "title": "Escrevendo suas próprias funções",
+          "summary": "fn declara uma função em uma linha ou como um bloco, com padrões e seu próprio estado por chamada.",
+          "learn": [
+            "Funções unifilares e de bloco",
+            "Parâmetros e padrões",
+            "Retornando vários valores",
+            "Estado dentro de uma função"
+          ],
+          "tags": [
+            "Noções básicas"
+          ]
+        },
+        {
+          "n": 8,
+          "slug": "strings",
+          "title": "Strings e formatação de texto",
+          "summary": "Crie texto legível para rótulos, tabelas e alertas com text(), join e o namespace str.",
+          "learn": [
+            "text() com decimais",
+            "Unindo strings com +",
+            "contém, startsWith, endsWith",
+            "Caso, preenchimento e repetição"
+          ],
+          "tags": [
+            "Noções básicas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Configurações e entradas de estudo",
+      "desc": "As opções de declaração e a caixa de diálogo de configurações que um trader vê.",
+      "chapters": [
+        {
+          "n": 9,
+          "slug": "study-settings",
+          "title": "Configurações de estudo: sobreposição, precisão, formato e intervalo",
+          "summary": "Tudo study() controla: onde um estudo desenha, como seus números são lidos e uma escala fixa.",
+          "learn": [
+            "sobreposição no preço ou em seu próprio painel",
+            "precisão e formato",
+            "Uma faixa fixa para osciladores",
+            "Títulos curtos"
+          ],
+          "tags": [
+            "Configurações"
+          ]
+        },
+        {
+          "n": 10,
+          "slug": "number-and-switch-inputs",
+          "title": "Entradas numéricas e de comutação",
+          "summary": "Transforme números codificados em configurações com os interruptores input(): mínimo, máximo, passo e verdadeiro/false.",
+          "learn": [
+            "Números inteiros e fracionários",
+            "mínimo, máximo e passo",
+            "Interruptores Ligados/off",
+            "Entradas nas opções de declaração"
+          ],
+          "tags": [
+            "Entradas"
+          ]
+        },
+        {
+          "n": 11,
+          "slug": "menu-colour-source-inputs",
+          "title": "Menus, cores, fontes, prazos, grupos e dicas de ferramentas",
+          "summary": "Todos os outros tipos de entrada e como organizar uma caixa de diálogo de configurações com grupos, linhas embutidas e dicas de ferramentas.",
+          "learn": [
+            "Menus com opções",
+            "Entradas de cores",
+            "Insumos de origem de preços",
+            "Prazo e entradas de tempo",
+            "grupo, in-line e dica de ferramenta"
+          ],
+          "tags": [
+            "Entradas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Dados de barra, preço, tempo e sessão",
+      "desc": "Leitura de preços, estado da barra, horário do calendário e sessões NSE.",
+      "chapters": [
+        {
+          "n": 12,
+          "slug": "price-and-bar-data",
+          "title": "Preço, volume e estado da barra",
+          "summary": "OHLCV, os preços derivados hl2, hlc3, ohlc4 e hlcc4, e o namespace da barra.",
+          "learn": [
+            "aberto, alto, baixo, fechado, volume",
+            "Preços derivados",
+            "Posição da barra: bar.index, bar.isFirst e bar.isLast",
+            "Barras confirmadas versus barras em formação"
+          ],
+          "tags": [
+            "Dados"
+          ]
+        },
+        {
+          "n": 13,
+          "slug": "highs-lows-and-streaks",
+          "title": "Altos, baixos, sequências e condições desde",
+          "summary": "Máximos e mínimos recentes e históricos, contadores de sequência, barsSince e valueWhen.",
+          "learn": [
+            "highest() e lowest(), e o trap [1]",
+            "Máximos e mínimos históricos com var",
+            "Contando sequências",
+            "barsSince() e valueWhen()"
+          ],
+          "tags": [
+            "Dados"
+          ]
+        },
+        {
+          "n": 14,
+          "slug": "time-and-calendar",
+          "title": "O tempo e o calendário",
+          "summary": "Barra de tempo em milissegundos, o namespace da data e detecção de novas semanas, meses e anos.",
+          "learn": [
+            "hora e gráfico.fuso horário",
+            "data.dayOfWeek, mês, ano",
+            "Barras de nova semana e novo mês",
+            "Destacando um período"
+          ],
+          "tags": [
+            "Tempo"
+          ]
+        },
+        {
+          "n": 15,
+          "slug": "sessions-and-nse-timings",
+          "title": "Sessões e timings de mercado NSE",
+          "summary": "Janelas de sessão com session.isIn, a primeira barra de uma sessão e os tempos atuais de NSE.",
+          "learn": [
+            "NSE horários em dinheiro e F&O",
+            "session.isIn strings de janela",
+            "A primeira barra de uma sessão com session.isFirstBar",
+            "Gráficos intradiários versus diários"
+          ],
+          "tags": [
+            "Tempo"
+          ]
+        },
+        {
+          "n": 16,
+          "slug": "volume-and-price-action",
+          "title": "Condições de ação de volume e preço",
+          "summary": "Expresse formas de velas, lacunas e picos de volume como condições que você pode colorir, contar e marcar.",
+          "learn": [
+            "Barras para cima, para baixo e internas",
+            "Lacunas para cima e para baixo",
+            "Picos de volume com relativeVolume",
+            "Proporções de corpo e pavio"
+          ],
+          "tags": [
+            "Dados"
+          ]
+        },
+        {
+          "n": 17,
+          "slug": "moving-averages",
+          "title": "Médias móveis no código",
+          "summary": "sma, ema, wma, rma, hma, vwma e ma(): escolha uma média com cardápio e conheça cada aquecimento.",
+          "learn": [
+            "As médias e seus aquecimentos",
+            "Como ema e rma diferem",
+            "ma() com menu",
+            "Fitas de vários comprimentos"
+          ],
+          "tags": [
+            "Indicadores"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Saída Visual",
+      "desc": "Cores, estilos de plotagem, preenchimentos, cores de barras, planos de fundo e marcadores.",
+      "chapters": [
+        {
+          "n": 18,
+          "slug": "colours",
+          "title": "Cores: Nomeadas, Hex, RGB, Fade e Gradientes",
+          "summary": "Os dezenove nomes, hexadecimais com alfa, rgb, fade, withAlpha e mix para cores gradientes.",
+          "learn": [
+            "Cores nomeadas e hexadecimais",
+            "rgb() e rgba()",
+            "fade() e withAlpha()",
+            "Gradientes com mix()"
+          ],
+          "tags": [
+            "Visuais"
+          ]
+        },
+        {
+          "n": 19,
+          "slug": "plot-styles",
+          "title": "Estilos de plotagem, largura, deslocamento e níveis",
+          "summary": "Os seis estilos de plotagem, larguras de linha legíveis, deslocamentos e níveis de referência fixos.",
+          "learn": [
+            "linha, passo, área, histograma, coluna",
+            "largura e deslocamento",
+            "Cor do gráfico condicional",
+            "linhas de referência level()"
+          ],
+          "tags": [
+            "Visuais"
+          ]
+        },
+        {
+          "n": 20,
+          "slug": "fills-and-bands",
+          "title": "Preenchimentos entre parcelas",
+          "summary": "Faixas de sombra com fill(): alças de plotagem, opacidade e cores que mudam com as linhas.",
+          "learn": [
+            "Alças de plotagem",
+            "Opacidade",
+            "colorUp e colorDown",
+            "Escondendo um preenchimento sem nenhum"
+          ],
+          "tags": [
+            "Visuais"
+          ]
+        },
+        {
+          "n": 21,
+          "slug": "bar-colours-and-backgrounds",
+          "title": "Coloração de barras e sombreamento de fundo",
+          "summary": "Recolorir velas com barColor e colunas de sombra com fundo: condições, gradientes e mapas de calor.",
+          "learn": [
+            "barColor() por barra",
+            "Cor da barra gradiente",
+            "Planos de fundo condicionais",
+            "Planos de fundo do mapa de calor"
+          ],
+          "tags": [
+            "Visuais"
+          ]
+        },
+        {
+          "n": 22,
+          "slug": "markers-and-candles",
+          "title": "Marcadores e velas personalizadas",
+          "summary": "signal() marcadores com dez formas e plotCandles para velas que você mesmo calcula.",
+          "learn": [
+            "signal() formas e laterais",
+            "Texto marcador",
+            "Velas personalizadas com plotCandles()",
+            "Colorir velas personalizadas"
+          ],
+          "tags": [
+            "Visuais"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "name": "Desenhos e Tabelas",
+      "desc": "Etiquetas, linhas de tendência, caixas, polilinhas e painéis dinâmicos.",
+      "chapters": [
+        {
+          "n": 23,
+          "slug": "labels",
+          "title": "Etiquetas",
+          "summary": "draw.label por hora e preço, atualizando-o e mantendo uma lista limitada de rótulos.",
+          "learn": [
+            "coordenadas draw.label",
+            "Uma etiqueta movida com setAt",
+            "Listas de rótulos limitadas",
+            "Dicas de ferramentas e alinhamento"
+          ],
+          "tags": [
+            "Desenhos"
+          ]
+        },
+        {
+          "n": 24,
+          "slug": "trend-lines",
+          "title": "Linhas de tendência e polilinhas",
+          "summary": "draw.line entre dois pontos, estendendo-o, movendo suas extremidades e desenhando caminhos com draw.polyline.",
+          "learn": [
+            "âncoras draw.line",
+            "Estendendo uma linha",
+            "setFrom e setTo",
+            "caminhos draw.polyline"
+          ],
+          "tags": [
+            "Desenhos"
+          ]
+        },
+        {
+          "n": 25,
+          "slug": "boxes",
+          "title": "Caixas e Zonas",
+          "summary": "draw.box para intervalos e zonas, com preenchimentos, legendas e bordas que você atualiza conforme o preço se move.",
+          "learn": [
+            "draw.box âncoras e preenchimento",
+            "Cultivando uma caixa",
+            "Legendas da caixa",
+            "Caixas de intervalo"
+          ],
+          "tags": [
+            "Desenhos"
+          ]
+        },
+        {
+          "n": 26,
+          "slug": "tables-and-dashboards",
+          "title": "Tabelas e painéis dinâmicos",
+          "summary": "table() e cell(): painéis métricos multicélulas fixados no canto do gráfico.",
+          "learn": [
+            "Declarando uma grade",
+            "Escrevendo células na última barra",
+            "Células coloridas",
+            "Um painel multimétrico"
+          ],
+          "tags": [
+            "Tabelas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "name": "Multi-prazo, matrizes e alertas",
+      "desc": "Lendo outros prazos, trabalhando com arrays e gerando alertas.",
+      "chapters": [
+        {
+          "n": 27,
+          "slug": "higher-timeframes",
+          "title": "Leituras de vários prazos com req.timeframe",
+          "summary": "Leia os valores semanais e mensais em um gráfico diário, coloque o cálculo dentro da leitura e evite antecipar.",
+          "learn": [
+            "Noções básicas de req.timeframe",
+            "O cálculo vai para dentro",
+            "confirmado versus em desenvolvimento",
+            "Entradas de prazo"
+          ],
+          "tags": [
+            "Prazos"
+          ]
+        },
+        {
+          "n": 28,
+          "slug": "arrays",
+          "title": "Matrizes e cálculos contínuos",
+          "summary": "Literais de array, push, shift, elemento e estatísticas de array para janelas rolantes que você controla.",
+          "learn": [
+            "Literais e indexação",
+            "empurrar, mudar e dimensionar",
+            "avg, stdev, max, min em matrizes",
+            "Uma janela rolante com var"
+          ],
+          "tags": [
+            "Matrizes"
+          ]
+        },
+        {
+          "n": 29,
+          "slug": "alerts-and-logging",
+          "title": "Alertas e registros",
+          "summary": "alert() com ID e título estáveis, um alerta por evento e print() para depuração.",
+          "learn": [
+            "Argumentos alert()",
+            "IDs estáveis",
+            "Disparando uma vez por evento",
+            "print() para o registro"
+          ],
+          "tags": [
+            "Alertas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "name": "Indicadores práticos e erros comuns",
+      "desc": "Exemplos completos de indicadores, os erros que você encontrará e as armadilhas que você compila.",
+      "chapters": [
+        {
+          "n": 30,
+          "slug": "example-gap-tracker",
+          "title": "Exemplo: Abrindo Gap Tracker",
+          "summary": "Um estudo completo que encontra lacunas abertas, enquadra-as, rastreia se foram preenchidas e relata uma taxa de preenchimento.",
+          "learn": [
+            "Detectando lacunas",
+            "Caixas que param quando cheias",
+            "Contando a taxa de preenchimento",
+            "Uma tabela de resumo"
+          ],
+          "tags": [
+            "Exemplo"
+          ]
+        },
+        {
+          "n": 31,
+          "slug": "example-trend-dashboard",
+          "title": "Exemplo: Painel do Regime de Tendências",
+          "summary": "Combine médias, uma faixa de gradiente e um painel que avalia tendência, impulso e volatilidade.",
+          "learn": [
+            "Uma pontuação de regime",
+            "Preenchimento de fita gradiente",
+            "Coloração de barras por regime",
+            "Um painel graduado"
+          ],
+          "tags": [
+            "Exemplo"
+          ]
+        },
+        {
+          "n": 32,
+          "slug": "example-weekly-levels",
+          "title": "Exemplo: níveis da semana e do mês anteriores",
+          "summary": "Desenhe a máxima, a mínima e o fechamento da semana e do mês anterior em um gráfico diário, com rótulos nas bordas.",
+          "learn": [
+            "Leituras semanais e mensais",
+            "Gráficos de etapas para níveis",
+            "Etiquetas de borda",
+            "Distância em porcentagem"
+          ],
+          "tags": [
+            "Exemplo"
+          ]
+        },
+        {
+          "n": 33,
+          "slug": "common-errors",
+          "title": "Erros e correções comuns do compilador",
+          "summary": "Os códigos OS que os iniciantes mais encontram, incluindo OS2020, cada um com a linha errada e a correção.",
+          "learn": [
+            "Lendo um diagnóstico",
+            "Erros de nome e tipo",
+            "Chamadas somente de nível superior",
+            "OS2020"
+          ],
+          "tags": [
+            "Erros"
+          ]
+        },
+        {
+          "n": 34,
+          "slug": "pitfalls-and-repainting",
+          "title": "Armadilhas que compilam: aquecimento, ausência e repintura",
+          "summary": "Erros que o compilador não consegue detectar: ​​aquecimento preenchido com números, armadilha highest(), chamadas stateful em ramificações e repintura.",
+          "learn": [
+            "Aquecimento feito errado",
+            "Chamadas com estado em filiais",
+            "Lookahead e repintura",
+            "Uma lista de verificação de pré-publicação"
+          ],
+          "tags": [
+            "Erros"
+          ]
+        }
+      ]
+    }
+  ]
+}

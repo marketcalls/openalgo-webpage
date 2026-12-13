@@ -1,0 +1,7 @@
+version 1
+study("Distance from 200-day high", format = "percent", precision = 1)
+
+drawdown = (close / highest(high, 200) - 1) * 100
+
+plot(drawdown, "From 200-day high", #e8590c, width = 2, style = "area")
+level(-10, "Correction", #fab005, style = "dashed")

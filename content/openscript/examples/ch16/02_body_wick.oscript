@@ -1,0 +1,12 @@
+version 1
+study("Long lower wicks", overlay = true)
+
+barRange = high - low
+lowerWick = min(open, close) - low
+wickShare = barRange > 0 ? lowerWick / barRange : none
+hammerLike = wickShare > 0.6
+
+if hammerLike
+    signal("W", color = #20c997, at = "below", shape = "triangleUp")
+
+plot(sma(close, 50), "SMA 50", #748ffc, width = 2)

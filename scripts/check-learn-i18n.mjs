@@ -75,6 +75,12 @@ const COURSES = [
     source: 'trading-psychology',
     curriculum: 'psychologyCurriculum.js',
   },
+  {
+    course: 'openscript',
+    source: 'openscript',
+    curriculum: 'openscriptCurriculum.js',
+    appDir: 'learn/openscript',
+  },
 ]
 
 function selectedValues(flag, allowed) {
@@ -787,8 +793,8 @@ function checkCurriculumRoutes(course, expectedChapterCount, source) {
   }
 
   const missingRoutes = slugs.filter((slug) => {
-    const route = path.join(ROOT, 'app', course.course, slug, 'page.jsx')
-    const alternateRoute = path.join(ROOT, 'app', course.course, slug, 'page.js')
+    const route = path.join(ROOT, 'app', course.appDir || course.course, slug, 'page.jsx')
+    const alternateRoute = path.join(ROOT, 'app', course.appDir || course.course, slug, 'page.js')
     return !fs.existsSync(route) && !fs.existsSync(alternateRoute)
   })
 

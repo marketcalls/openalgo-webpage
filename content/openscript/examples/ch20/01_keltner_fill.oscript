@@ -1,0 +1,10 @@
+version 1
+study("ATR envelope", overlay = true, precision = 2)
+
+mid = ema(close, 20)
+span = atr(10) * 2
+
+top = plot(mid + span, "Upper", #9775fa, width = 2)
+bottom = plot(mid - span, "Lower", #9775fa, width = 2)
+plot(mid, "Mid", #ffd43b, width = 2)
+fill(top, bottom, color = #9775fa, opacity = 0.12)

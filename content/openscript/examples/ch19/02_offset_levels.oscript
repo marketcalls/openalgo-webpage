@@ -1,0 +1,7 @@
+version 1
+study("Displaced average", overlay = true, precision = 2)
+
+plot(sma(close, 20), "SMA 20 shifted 10", #e64980, width = 2, offset = 10)
+plot(sma(close, 20), "SMA 20", fade(#e64980, 50), width = 1)
+level(26000, "26,000", #15aabf, style = "dashed", width = 2)
+level(24000, "24,000", #fab005, style = "dotted", width = 2)

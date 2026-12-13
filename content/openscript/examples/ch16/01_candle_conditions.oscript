@@ -1,0 +1,10 @@
+version 1
+study("Candle conditions", overlay = true)
+
+insideBar = high < high[1] and low > low[1]
+outsideBar = high > high[1] and low < low[1]
+gapUp = low > high[1]
+gapDown = high < low[1]
+
+barColor(insideBar ? #fab005 : outsideBar ? #ae3ec9 : none)
+background(gapUp ? fade(#40c057, 80) : gapDown ? fade(#fa5252, 80) : none)

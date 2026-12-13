@@ -1,0 +1,22 @@
+version 1
+study("Swing-low line", overlay = true, precision = 2)
+
+pl = pivotLow(low, 5, 5)
+var t1: number = none
+var p1: number = none
+var t2: number = none
+var p2: number = none
+var trendLine: line = none
+
+if not isNone(pl)
+    t1 = t2
+    p1 = p2
+    t2 = time[5]
+    p2 = pl
+    if not isNone(t1)
+        if isNone(trendLine)
+            trendLine = draw.line(t1, p1, t2, p2, color = #15aabf, width = 2, extendRight = true)
+        else
+            draw.setBounds(trendLine, t1, p1, t2, p2)
+
+plot(sma(close, 20), "SMA 20", #f06595, width = 2)

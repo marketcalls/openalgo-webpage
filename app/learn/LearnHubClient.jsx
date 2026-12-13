@@ -15,6 +15,7 @@ const COURSES = [
   { id: "algoPy", n: 3, route: "/python", level: "intermediate", color: "text-secondary", ring: "hsl(220 100% 84% / 0.5)", grad: "from-secondary via-primary to-tertiary" },
   { id: "quant", n: 4, route: "/quant", level: "expert", color: "text-tertiary", ring: "hsl(140 72% 53% / 0.5)", grad: "from-tertiary via-secondary to-primary" },
   { id: "statsArb", n: 11, route: "/stats-arb", level: "expert", color: "text-secondary", ring: "hsl(190 85% 55% / 0.5)", grad: "from-secondary via-tertiary to-primary" },
+  { id: "openscript", n: 14, route: "/learn/openscript", level: "intermediate", color: "text-secondary", ring: "hsl(190 85% 62% / 0.5)", grad: "from-secondary via-tertiary to-primary" },
   { id: "ami", n: 5, route: "/amibroker", level: "beginner", color: "text-secondary", ring: "hsl(190 85% 62% / 0.5)", grad: "from-secondary via-primary to-tertiary" },
   { id: "tax", n: 9, route: "/taxation", level: "beginner", color: "text-tertiary", ring: "hsl(140 72% 53% / 0.5)", grad: "from-tertiary via-secondary to-primary" },
   { id: "risk", n: 12, route: "/risk-management", level: "beginner", color: "text-tertiary", ring: "hsl(140 72% 53% / 0.5)", grad: "from-tertiary via-secondary to-primary" },

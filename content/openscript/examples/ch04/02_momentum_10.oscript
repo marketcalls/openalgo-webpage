@@ -1,0 +1,7 @@
+version 1
+study("10-day momentum", precision = 2)
+
+move10 = close - close[10]
+
+plot(move10, "Momentum 10", move10 >= 0 ? #94d82d : #fa5252, width = 2, style = "area")
+level(0, "Zero", #868e96)

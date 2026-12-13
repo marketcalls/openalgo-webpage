@@ -1,0 +1,19 @@
+version 1
+study("Rolling returns", precision = 2)
+
+len = input(20, "Window", min = 5, max = 250)
+
+ret = (close / close[1] - 1) * 100
+var window: array<number> = []
+if not isNone(ret)
+    push(window, ret)
+    if size(window) > len
+        shift(window)
+
+full = size(window) == len
+meanRet = full ? avg(window) : none
+devRet = full ? stdev(window) : none
+
+plot(meanRet, "Mean daily return %", #12b886, width = 2)
+plot(devRet, "Return deviation %", #fd7e14, width = 2)
+level(0, "Zero", #868e96)

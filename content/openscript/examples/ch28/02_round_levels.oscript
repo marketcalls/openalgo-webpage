@@ -1,0 +1,10 @@
+version 1
+study("Round levels below", precision = 0)
+
+levels = [22000.0, 23000.0, 24000.0, 25000.0, 26000.0, 27000.0]
+below = 0
+for lvl in levels
+    if close > lvl
+        below += 1
+
+plot(below, "Round levels below close", #be4bdb, width = 2, style = "step")

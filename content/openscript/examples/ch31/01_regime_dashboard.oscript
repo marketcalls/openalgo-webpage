@@ -1,0 +1,29 @@
+version 1
+study("Trend regime dashboard", overlay = true, precision = 2)
+
+e50 = ema(close, 50)
+e200 = ema(close, 200)
+r = rsi(close, 14)
+mo = roc(close, 20)
+
+score = (close > e50 ? 1 : -1) + (e50 > e200 ? 1 : -1) + (r > 50 ? 1 : -1) + (mo > 0 ? 1 : -1)
+weight = (score + 4) / 8
+tint = mix(#e03131, #2f9e44, weight)
+
+fast = plot(e50, "EMA 50", tint, width = 3)
+slow = plot(e200, "EMA 200", #ced4da, width = 2)
+fill(fast, slow, colorUp = #69db7c, colorDown = #ff8787, opacity = 0.15)
+barColor(tint)
+
+grid = table("Regime", 5, 2, position = "bottomRight", textColor = white, bgColor = fade(black, 20))
+if bar.isLast
+    cell(grid, 0, 0, "Score")
+    cell(grid, 0, 1, text(score), bgColor = fade(tint, 30))
+    cell(grid, 1, 0, "Close vs EMA 50")
+    cell(grid, 1, 1, close > e50 ? "Above" : "Below")
+    cell(grid, 2, 0, "EMA 50 vs 200")
+    cell(grid, 2, 1, e50 > e200 ? "Above" : "Below")
+    cell(grid, 3, 0, "RSI 14")
+    cell(grid, 3, 1, text(r, 1))
+    cell(grid, 4, 0, "20-day change")
+    cell(grid, 4, 1, text(mo, 2) + "%")

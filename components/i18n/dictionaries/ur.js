@@ -696,7 +696,7 @@ const dict = {
   // Open Varsity hub (/learn)
   'learn.title': "Open Varsity",
   'learn.badgeOpenSource': "اوپن سورس",
-  'learn.badgeCourses': "تیرہ مفت کورسز",
+  'learn.badgeCourses': "چودہ مفت کورسز",
   'learn.chaptersCount': "{n} ابواب",
   'learn.desc': "مارکیٹس، ٹریڈنگ، سرمایہ کاری اور کوانٹیٹیٹو فنانس کے لیے ایک اوپن سورس لرننگ پورٹل۔ عملی، منظم اور ایماندار، ہر تین ماہ بعد تازہ مثالوں کے ساتھ اپ ڈیٹ کیا جاتا ہے، اور اشتہارات، گیٹ کیپنگ اور ہائپ سے پاک۔",
   'learn.ourMission': "ہمارا مشن",
@@ -781,6 +781,11 @@ const dict = {
   'course.psych.p1': "ایک نظام کے طور پر ڈسپلن",
   'course.psych.p2': "ایمانداری سے ہیجنگ",
   'course.psych.p3': "ہر ٹریڈر کے لیے ایک رسک پلان",
+  'course.openscript.title': "OpenScript پروگرامنگ",
+  'course.openscript.blurb': "OpenScript میں اپنی چارٹ اسٹڈیز خود لکھنا سیکھیں: زبان، ان پٹس، قیمت، وقت اور NSE سیشن ڈیٹا، رنگ، پلاٹس، ڈرائنگز، ٹیبلز، ملٹی ٹائم فریم، ارے اور الرٹس۔ ہر مثال NIFTY 50 کے ڈیلی بارز پر کمپائل اور رن کی گئی ہے۔",
+  'course.openscript.p1': "مختصر اسباق، چلنے والا کوڈ",
+  'course.openscript.p2': "پلاٹس، ڈرائنگز اور ڈیش بورڈز",
+  'course.openscript.p3': "ہر مثال 0.9.0 پر کمپائل",
 
   // Open Varsity mission page
   'mission.h1': "{v} کیوں موجود ہے",

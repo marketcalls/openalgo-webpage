@@ -1,0 +1,9 @@
+version 1
+study("Last swing high", overlay = true, precision = 2)
+
+ph = pivotHigh(high, 5, 5)
+var lastSwing: number = none
+if not isNone(ph)
+    lastSwing = ph
+
+plot(lastSwing, "Last swing high", #f783ac, width = 2, style = "step")

@@ -698,7 +698,7 @@ const dict = {
   // Open Varsity hub (/learn)
   'learn.title': "Open Varsity",
   'learn.badgeOpenSource': "Código aberto",
-  'learn.badgeCourses': "Treze cursos gratuitos",
+  'learn.badgeCourses': "Catorze cursos gratuitos",
   'learn.chaptersCount': "{n} capítulos",
   'learn.desc': "Um portal de aprendizagem de código aberto sobre mercados, trading, investimentos e finanças quantitativas. Prático, estruturado e honesto, atualizado a cada três meses com exemplos recentes, e sem anúncios, restrições de acesso ou exageros.",
   'learn.ourMission': "Nossa missão",
@@ -783,6 +783,11 @@ const dict = {
   'course.psych.p1': "Disciplina como sistema",
   'course.psych.p2': "Hedge feito com honestidade",
   'course.psych.p3': "Um plano de risco para cada trader",
+  'course.openscript.title': "Programação em OpenScript",
+  'course.openscript.blurb': "Aprenda a escrever seus próprios estudos de gráfico em OpenScript, uma lição curta de cada vez: a linguagem, entradas, dados de preço, tempo e sessões da NSE, cores, plots, desenhos, tabelas, leituras multi-timeframe, arrays e alertas. Cada exemplo foi compilado e executado em barras diárias do NIFTY 50.",
+  'course.openscript.p1': "Lições curtas, código executável",
+  'course.openscript.p2': "Plots, desenhos e painéis",
+  'course.openscript.p3': "Cada exemplo compilado na 0.9.0",
 
   // Open Varsity mission page
   'mission.h1': "Por que a {v} existe",

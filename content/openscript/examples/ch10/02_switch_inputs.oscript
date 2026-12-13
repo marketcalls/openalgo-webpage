@@ -1,0 +1,13 @@
+version 1
+study("Optional parts", overlay = true, precision = 2)
+
+showFast = input(true, "Show fast EMA")
+showSlow = input(true, "Show slow EMA")
+showShade = input(false, "Shade when fast is above slow")
+
+fastLine = ema(close, 13)
+slowLine = ema(close, 48)
+
+plot(showFast ? fastLine : none, "EMA 13", #fd7e14, width = 2)
+plot(showSlow ? slowLine : none, "EMA 48", #1098ad, width = 2)
+background(showShade and fastLine > slowLine ? fade(#12b886, 88) : none)

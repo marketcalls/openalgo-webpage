@@ -1,0 +1,8 @@
+version 1
+study("Running high close", overlay = true, precision = 2)
+
+var bestClose = close
+if close > bestClose
+    bestClose = close
+
+plot(bestClose, "Highest close so far", #fcc419, width = 2, style = "step")

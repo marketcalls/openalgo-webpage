@@ -1,0 +1,8 @@
+version 1
+study("Week and month starts", overlay = true)
+
+newWeek = date.weekOfYear(time) != date.weekOfYear(time[1])
+newMonth = date.month(time) != date.month(time[1])
+
+background(newMonth ? fade(#7950f2, 70) : newWeek ? fade(#22b8cf, 85) : none)
+plot(ema(close, 21), "EMA 21", #ff922b, width = 2)

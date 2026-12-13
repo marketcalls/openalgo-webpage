@@ -1,0 +1,9 @@
+version 1
+study("Daily change, percent", precision = 2)
+
+pct = (close - close[1]) / close[1] * 100
+inBand = pct > -0.5 and pct < 0.5
+tint = inBand ? #adb5bd : pct > 0 ? #20c997 : #f03e3e
+
+plot(pct, "Change %", tint, width = 3, style = "histogram")
+level(0, "Zero", #868e96)

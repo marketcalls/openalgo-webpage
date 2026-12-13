@@ -1,0 +1,13 @@
+version 1
+study("Crossing markers", overlay = true, precision = 2)
+
+fastLine = ema(close, 9)
+slowLine = ema(close, 26)
+
+plot(fastLine, "EMA 9", #fd7e14, width = 2)
+plot(slowLine, "EMA 26", #4c6ef5, width = 2)
+
+if crossUp(fastLine, slowLine)
+    signal("UP", color = #37b24d, at = "below", shape = "label")
+if crossDown(fastLine, slowLine)
+    signal("DN", color = #f03e3e, at = "above", shape = "diamond")

@@ -1,0 +1,39 @@
+version 1
+study("Opening gap tracker", overlay = true, precision = 2)
+
+minGap = input(0.3, "Minimum gap %", min = 0.05, max = 5, step = 0.05)
+
+gapUpPct = (open - high[1]) / high[1] * 100
+gapDownPct = (low[1] - open) / low[1] * 100
+isGapUp = gapUpPct >= minGap
+isGapDown = gapDownPct >= minGap
+
+var gapBox: box = none
+var fillLevel: number = none
+var gapIsUp = true
+var gaps = 0
+var fills = 0
+
+if not isNone(gapBox)
+    filled = gapIsUp ? low <= fillLevel : high >= fillLevel
+    if filled
+        fills += 1
+        draw.setFillColor(gapBox, #adb5bd)
+        gapBox = none
+    else
+        draw.setTo(gapBox, time, fillLevel)
+
+if isGapUp or isGapDown
+    gaps += 1
+    gapIsUp = isGapUp
+    fillLevel = close[1]
+    gapBox = draw.box(time, open, time, close[1], color = isGapUp ? #2f9e44 : #c92a2a, fillColor = isGapUp ? #51cf66 : #ff6b6b, opacity = 0.25)
+
+stats = table("Gaps", 3, 2, position = "topRight", textColor = white, bgColor = fade(black, 25))
+if bar.isLast
+    cell(stats, 0, 0, "Gaps")
+    cell(stats, 0, 1, text(gaps), textColor = #ffd43b)
+    cell(stats, 1, 0, "Filled")
+    cell(stats, 1, 1, text(fills), textColor = #74c0fc)
+    cell(stats, 2, 0, "Fill rate")
+    cell(stats, 2, 1, gaps > 0 ? text(fills / gaps * 100, 0) + "%" : "-", textColor = #63e6be)

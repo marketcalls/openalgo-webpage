@@ -1,0 +1,8 @@
+version 1
+study("Debugging with print", precision = 2)
+
+r = rsi(close, 14)
+if bar.isLast
+    print("Last RSI " + text(r, 2))
+
+plot(r, "RSI 14", #3bc9db, width = 2)

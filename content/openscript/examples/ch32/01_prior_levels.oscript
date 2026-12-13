@@ -1,0 +1,22 @@
+version 1
+study("Previous week and month levels", overlay = true, precision = 2)
+
+pwH = req.timeframe("1W", high)
+pwL = req.timeframe("1W", low)
+pwC = req.timeframe("1W", close)
+pmH = req.timeframe("1M", high)
+pmL = req.timeframe("1M", low)
+
+plot(pwH, "Prev week high", #20c997, width = 2, style = "step")
+plot(pwL, "Prev week low", #f06595, width = 2, style = "step")
+plot(pwC, "Prev week close", #fcc419, width = 1, style = "step")
+plot(pmH, "Prev month high", #4c6ef5, width = 3, style = "step")
+plot(pmL, "Prev month low", #fd7e14, width = 3, style = "step")
+
+fn dist(lvl) => text((lvl / close - 1) * 100, 1) + "%"
+
+if bar.isLast
+    draw.label(time, pwH, "PWH " + dist(pwH), color = #20c997, textColor = black, align = "left")
+    draw.label(time, pwL, "PWL " + dist(pwL), color = #f06595, textColor = white, align = "left")
+    draw.label(time, pmH, "PMH " + dist(pmH), color = #4c6ef5, textColor = white, align = "left")
+    draw.label(time, pmL, "PML " + dist(pmL), color = #fd7e14, textColor = black, align = "left")

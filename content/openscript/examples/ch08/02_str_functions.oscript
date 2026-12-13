@@ -1,0 +1,12 @@
+version 1
+study("RSI gauge", overlay = true)
+
+r = rsi(close, 14)
+gauge = table("RSI gauge", 2, 1, position = "topRight", textColor = white, bgColor = fade(black, 30))
+
+if bar.isLast
+    filled = round(r / 10)
+    meter = str.repeat("#", filled) + str.repeat(".", 10 - filled)
+    head = str.upper("rsi 14: ") + str.padLeft(text(r, 1), 6)
+    cell(gauge, 0, 0, head, textColor = #ffd43b)
+    cell(gauge, 1, 0, meter, textColor = r > 50 ? #69db7c : #ff8787)

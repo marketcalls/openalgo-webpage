@@ -1,0 +1,21 @@
+version 1
+study("Anchored average", overlay = true, precision = 2)
+
+anchor = input("2026-04-01", "Anchor date", kind = "time", group = "Anchor", tooltip = "The average restarts on this day")
+fastLen = input(10, "Fast", group = "Lengths", inline = "len")
+slowLen = input(40, "Slow", group = "Lengths", inline = "len")
+
+since = time >= anchor
+var total = 0.0
+var barsIn = 0
+if since and not since[1]
+    total = 0.0
+    barsIn = 0
+if since
+    total = total + close
+    barsIn = barsIn + 1
+anchored = barsIn > 0 ? total / barsIn : none
+
+plot(since ? anchored : none, "Anchored average", #ae3ec9, width = 3)
+plot(ema(close, fastLen), "Fast", #ffa94d, width = 2)
+plot(ema(close, slowLen), "Slow", #4dabf7, width = 2)

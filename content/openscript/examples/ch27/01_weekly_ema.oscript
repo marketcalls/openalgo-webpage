@@ -1,0 +1,8 @@
+version 1
+study("Weekly EMA on daily", overlay = true, precision = 2)
+
+weeklyEma = req.timeframe("1W", ema(close, 10))
+dailyEma = ema(close, 50)
+
+plot(weeklyEma, "EMA 10 weeks", #f59f00, width = 3, style = "step")
+plot(dailyEma, "EMA 50 days", #4dabf7, width = 2)

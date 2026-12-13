@@ -742,7 +742,7 @@ const dict = {
   // Open Varsity hub (/learn)
   'learn.title': 'Open Varsity',
   'learn.badgeOpenSource': 'ওপেন সোর্স',
-  'learn.badgeCourses': 'তেরোটি ফ্রি কোর্স',
+  'learn.badgeCourses': "চোদ্দটি ফ্রি কোর্স",
   'learn.chaptersCount': '{n}টি চ্যাপ্টার',
   'learn.desc': 'মার্কেট, ট্রেডিং, ইনভেস্টিং আর কোয়ান্টিটেটিভ ফাইন্যান্সের জন্য একটি ওপেন সোর্স লার্নিং পোর্টাল। প্র্যাকটিক্যাল, সুসংগঠিত আর সৎ - প্রতি তিন মাসে সাম্প্রতিক উদাহরণ দিয়ে আপডেট হয়, আর বিজ্ঞাপন, গেটকিপিং আর হাইপ থেকে মুক্ত।',
   'learn.ourMission': 'আমাদের মিশন',
@@ -827,6 +827,11 @@ const dict = {
   'course.psych.p1': 'একটি সিস্টেম হিসেবে ডিসিপ্লিন',
   'course.psych.p2': 'সততার সঙ্গে হেজিং',
   'course.psych.p3': 'প্রতিটি ট্রেডারের জন্য একটি রিস্ক প্ল্যান',
+  'course.openscript.title': "OpenScript প্রোগ্রামিং",
+  'course.openscript.blurb': "OpenScript-এ নিজের চার্ট স্টাডি লিখতে শিখুন: ভাষা, ইনপুট, দাম, সময় ও NSE সেশন ডেটা, রং, প্লট, ড্রয়িং, টেবিল, মাল্টি-টাইমফ্রেম, অ্যারে ও অ্যালার্ট। প্রতিটি উদাহরণ NIFTY 50-এর দৈনিক বারে কম্পাইল করে চালানো হয়েছে।",
+  'course.openscript.p1': "ছোট পাঠ, চলমান কোড",
+  'course.openscript.p2': "প্লট, ড্রয়িং ও ড্যাশবোর্ড",
+  'course.openscript.p3': "প্রতিটি উদাহরণ 0.9.0-এ কম্পাইল",
 
   // Open Varsity mission page
   'mission.h1': '{v} কেন আছে',

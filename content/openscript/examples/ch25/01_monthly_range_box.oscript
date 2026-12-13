@@ -1,0 +1,20 @@
+version 1
+study("Monthly range boxes", overlay = true, precision = 2)
+
+newMonth = date.month(time) != date.month(time[1])
+var monthBox: box = none
+var top: number = none
+var bottom: number = none
+var startT: number = none
+
+if newMonth or bar.isFirst
+    top = high
+    bottom = low
+    startT = time
+    monthBox = draw.box(startT, top, time, bottom, color = #7048e8, fillColor = #7048e8, opacity = 0.12)
+else
+    top = max(top, high)
+    bottom = min(bottom, low)
+    draw.setBounds(monthBox, startT, top, time, bottom)
+
+plot(ema(close, 10), "EMA 10", #ffd43b, width = 2)

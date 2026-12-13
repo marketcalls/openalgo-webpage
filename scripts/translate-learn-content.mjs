@@ -20,6 +20,7 @@ const COURSES = Object.freeze({
   taxation: "taxationContentData.json",
   "risk-management": "riskContentData.json",
   "trading-psychology": "psychologyContentData.json",
+  openscript: "openscriptContentData.json",
 });
 
 const LOCALES = Object.freeze([
@@ -45,6 +46,7 @@ const TOKEN_PATTERN = new RegExp(
     "www\\.[^\\s<>\\\"']+",
     "\\/[A-Za-z0-9][A-Za-z0-9_./?=&%#:+~-]*",
     "\\bOpenAlgo\\b",
+    "\\bOpenScript\\b",
     "\\bOPENALGO\\b",
     "--[a-z][a-z0-9-]*",
     "\\b[A-Z][A-Z0-9_]{1,}\\b",
@@ -60,7 +62,7 @@ function usage() {
   return `Usage: node scripts/translate-learn-content.mjs [options]
 
 Options:
-  --course <slug[,slug...]>   Restrict to one or more of the 13 courses
+  --course <slug[,slug...]>   Restrict to one or more of the 14 courses
   --locale <code[,code...]>   Restrict to one or more of the 15 locales
   --dry-run                   Report pending work; do not call Google or write
   --force                     Re-translate chapters already marked complete

@@ -1,0 +1,12 @@
+version 1
+study("Fixed: names and types", overlay = true, precision = 2)
+
+avgClose = sma(close, 20)
+var hits = 0
+if close > avgClose
+    hits = hits + 1
+caption = "Average " + text(avgClose, 1) + ", closes above: " + text(hits)
+
+if bar.isLast
+    draw.label(time, high, caption, color = #e8590c, textColor = white)
+plot(avgClose, "SMA 20", #ffa94d, width = 2)

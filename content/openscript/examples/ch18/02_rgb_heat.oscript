@@ -1,0 +1,8 @@
+version 1
+study("Momentum heat", overlay = true, precision = 2)
+
+mo = roc(close, 10)
+heat = clamp(abs(mo) * 40, 0, 255)
+tint = mo >= 0 ? rgb(0, heat, 200) : rgb(255, 120, 255 - heat)
+
+plot(ema(close, 20), "EMA 20", tint, width = 3)

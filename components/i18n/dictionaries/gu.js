@@ -706,7 +706,7 @@ const dict = {
   // Batch C
   'learn.title': 'Open Varsity',
   'learn.badgeOpenSource': 'ઓપન સોર્સ',
-  'learn.badgeCourses': 'તેર ફ્રી કોર્સ',
+  'learn.badgeCourses': "ચૌદ ફ્રી કોર્સ",
   'learn.chaptersCount': '{n} ચેપ્ટર્સ',
   'learn.desc': 'માર્કેટ્સ, ટ્રેડિંગ, ઇન્વેસ્ટિંગ અને ક્વોન્ટિટેટિવ ફાઇનાન્સ માટેનું ઓપન સોર્સ લર્નિંગ પોર્ટલ. પ્રેક્ટિકલ, સ્ટ્રક્ચર્ડ અને પ્રામાણિક, દર ત્રણ મહિને લેટેસ્ટ ઉદાહરણો સાથે અપડેટ થાય છે, અને જાહેરાતો, ગેટકીપિંગ અને હાઇપ વગરનું.',
   'learn.ourMission': 'અમારું મિશન',
@@ -791,6 +791,11 @@ const dict = {
   'course.psych.p1': 'સિસ્ટમ તરીકે ડિસિપ્લિન',
   'course.psych.p2': 'પ્રામાણિકપણે કરેલું હેજિંગ',
   'course.psych.p3': 'દરેક ટ્રેડર માટે રિસ્ક પ્લાન',
+  'course.openscript.title': "OpenScript પ્રોગ્રામિંગ",
+  'course.openscript.blurb': "OpenScript માં તમારી પોતાની ચાર્ટ સ્ટડી લખતા શીખો: ભાષા, ઇનપુટ, ભાવ, સમય અને NSE સેશન ડેટા, રંગો, પ્લોટ, ડ્રોઇંગ, ટેબલ, મલ્ટી-ટાઇમફ્રેમ, એરે અને અલર્ટ. દરેક ઉદાહરણ NIFTY 50 ના ડેઇલી બાર પર કમ્પાઇલ કરીને ચલાવવામાં આવ્યું છે.",
+  'course.openscript.p1': "નાના પાઠ, ચાલતો કોડ",
+  'course.openscript.p2': "પ્લોટ, ડ્રોઇંગ અને ડેશબોર્ડ",
+  'course.openscript.p3': "દરેક ઉદાહરણ 0.9.0 પર કમ્પાઇલ",
 
   // Open Varsity mission page
   'mission.h1': '{v} શા માટે અસ્તિત્વમાં છે',

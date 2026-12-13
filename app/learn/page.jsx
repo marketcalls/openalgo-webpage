@@ -11,12 +11,13 @@ import { CHAPTERS as SARB } from "@/lib/statsArbCurriculum";
 import { CHAPTERS as STOCKS } from "@/lib/stocksCurriculum";
 import { CHAPTERS as TAX } from "@/lib/taxationCurriculum";
 import { CHAPTERS as TECH } from "@/lib/technicalsCurriculum";
+import { CHAPTERS as OSCRIPT } from "@/lib/openscriptCurriculum";
 
 import LearnHubClient from "./LearnHubClient";
 
 const OG_IMAGE = "https://openalgo.in/assets/og/learn.png";
 const DESC =
-  "Open Varsity is OpenAlgo's free learning academy. Thirteen free, hands-on courses that take you from understanding your very first share to a real quantitative edge - Stock Market Basics (a no-jargon beginner intro to the Indian market), Technical Analysis (reading real NSE charts), Futures Trading, Options Basics and Options Strategies (derivatives from zero, with real payoff charts), Taxation for Traders and Investors (plain-English tax on shares, F&O, US stocks and crypto), Python for Traders (beginner), Algo Trading with Python (intermediate), Quantitative Trading and Statistical Arbitrage (expert), AmiBroker AFL (chart-based system building, no Python needed), and Risk Management (the one skill that keeps you in the game) and Trading Psychology & Risk Playbooks (mastering your mind, hedging, and ready-to-use risk plans) - all in plain English with real market examples.";
+  "Open Varsity is OpenAlgo's free learning academy. Fourteen free, hands-on courses that take you from understanding your very first share to a real quantitative edge - Stock Market Basics (a no-jargon beginner intro to the Indian market), Technical Analysis (reading real NSE charts), Futures Trading, Options Basics and Options Strategies (derivatives from zero, with real payoff charts), Taxation for Traders and Investors (plain-English tax on shares, F&O, US stocks and crypto), Python for Traders (beginner), Algo Trading with Python (intermediate), Quantitative Trading and Statistical Arbitrage (expert), AmiBroker AFL (chart-based system building, no Python needed), OpenScript Programming (write your own chart studies for OpenAlgo), and Risk Management (the one skill that keeps you in the game) and Trading Psychology & Risk Playbooks (mastering your mind, hedging, and ready-to-use risk plans) - all in plain English with real market examples.";
 
 export const metadata = {
   title: { absolute: "Open Varsity - Free Stock Market, Python, Algo, Quant & AFL Courses | OpenAlgo" },
@@ -25,7 +26,7 @@ export const metadata = {
     "learn python trading", "algo trading course", "quant trading course", "python for traders",
     "free trading courses", "algorithmic trading python", "quantitative trading", "openalgo",
     "learn to code trading", "indian stock market python", "stock market basics course", "amibroker afl course",
-    "technical analysis course",
+    "technical analysis course", "openscript course",
   ],
   alternates: { canonical: "/learn" },
   openGraph: {
@@ -109,6 +110,12 @@ const COURSES_LD = [
       "For traders and investors who prefer charts to Python. Learn AmiBroker's AFL language from scratch - build indicators, scan the whole market, and turn ideas into backtested systems and live automation, on one of the fastest engines a retail user can own.",
   },
   {
+    route: "/learn/openscript",
+    title: "OpenScript Programming",
+    blurb:
+      "Write your own chart studies in OpenScript, one short lesson at a time: the language, inputs, price, time and NSE session data, colours, plots, drawings, tables, multi-timeframe reads, arrays and alerts, with every example compiled and run on NIFTY 50 daily bars.",
+  },
+  {
     route: "/taxation",
     title: "Taxation for Traders and Investors",
     blurb:
@@ -161,6 +168,7 @@ const COUNTS = {
   tax: TAX.length,
   risk: RISK.length,
   psych: PSYCH.length,
+  openscript: OSCRIPT.length,
 };
 
 const TOTAL = Object.values(COUNTS).reduce((a, b) => a + b, 0);

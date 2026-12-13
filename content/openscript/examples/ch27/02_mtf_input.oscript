@@ -1,0 +1,10 @@
+version 1
+study("Higher timeframe range", overlay = true, precision = 2)
+
+tf = input("1W", "Timeframe", kind = "interval")
+
+prevHigh = req.timeframe(tf, high)
+prevLow = req.timeframe(tf, low)
+
+plot(prevHigh, "Previous high", #37b24d, width = 2, style = "step")
+plot(prevLow, "Previous low", #f03e3e, width = 2, style = "step")

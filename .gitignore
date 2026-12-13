@@ -74,3 +74,6 @@ content/quant/AGENT_BRIEF_CHAPTERS.md
 
 # Local market-data cache for Technical Analysis course research (gitignored, not deployed)
 /data/
+
+# OpenScript course harness output
+/content/openscript/check-report.json

@@ -1,0 +1,13 @@
+version 1
+study("Close path", overlay = true, precision = 2)
+
+var times: array<number> = []
+var prices: array<number> = []
+
+if bar.isLast
+    for i = 29 to 0 step -1
+        push(times, time[i])
+        push(prices, close[i])
+    draw.polyline(times, prices, color = #fcc419, width = 3)
+
+plot(ema(close, 30), "EMA 30", #845ef7, width = 2)

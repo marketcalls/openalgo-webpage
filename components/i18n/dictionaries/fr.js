@@ -693,7 +693,7 @@ const dict = {
   // Batch C
   'learn.title': "Open Varsity",
   'learn.badgeOpenSource': "Open source",
-  'learn.badgeCourses': "Treize cours gratuits",
+  'learn.badgeCourses': "Quatorze cours gratuits",
   'learn.chaptersCount': "{n} chapitres",
   'learn.desc': "Un portail d'apprentissage open source sur les marchés, le trading, l'investissement et la finance quantitative. Pratique, structuré et honnête, actualisé tous les trois mois avec des exemples récents, sans publicité, sans barrière d'accès et sans battage médiatique.",
   'learn.ourMission': "Notre mission",
@@ -778,6 +778,11 @@ const dict = {
   'course.psych.p1': "La discipline comme système",
   'course.psych.p2': "La couverture faite honnêtement",
   'course.psych.p3': "Un plan de risque pour chaque trader",
+  'course.openscript.title': "Programmer en OpenScript",
+  'course.openscript.blurb': "Apprenez à écrire vos propres études de graphique en OpenScript, une courte leçon à la fois : le langage, les paramètres, les données de prix, de temps et de séances NSE, les couleurs, les tracés, les dessins, les tableaux, les lectures multi-unités de temps, les tableaux de valeurs et les alertes. Chaque exemple a été compilé et exécuté sur les barres journalières du NIFTY 50.",
+  'course.openscript.p1': "Leçons courtes, code exécutable",
+  'course.openscript.p2': "Tracés, dessins et tableaux de bord",
+  'course.openscript.p3': "Chaque exemple compilé en 0.9.0",
 
   'mission.h1': "Pourquoi {v} existe",
   'mission.heroDesc': "Un portail d'apprentissage open source sur les marchés, le trading, l'investissement et la finance quantitative. Une alternative moderne, transparente et régulièrement mise à jour à l'éducation financière traditionnelle.",

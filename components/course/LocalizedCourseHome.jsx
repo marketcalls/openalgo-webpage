@@ -20,6 +20,7 @@ const COURSE_KEYS = {
   taxation: "tax",
   "risk-management": "risk",
   "trading-psychology": "psych",
+  openscript: "openscript",
 }
 
 const LABELS = {
@@ -78,6 +79,7 @@ export default function LocalizedCourseHome({
   parts,
   tagClass,
   children,
+  basePath,
 }) {
   const { lang, t } = useI18n()
   const { parts: localizedParts, loading } = useLocalizedCourseMetadata(course, parts)
@@ -103,6 +105,7 @@ export default function LocalizedCourseHome({
     disclaimer: tr("courseHome.disclaimer", fallback.disclaimer || t("learn.edNote") || "For education only — not investment advice."),
   }
   const courseKey = COURSE_KEYS[course]
+  const base = basePath || `/${course}`
   const chapters = localizedParts.flatMap((part) => part.chapters || [])
   const firstChapter = chapters[0]
   const title = t(`course.${courseKey}.title`)
@@ -137,7 +140,7 @@ export default function LocalizedCourseHome({
           <div className="reveal reveal-4 mt-8 flex flex-wrap gap-3">
             {firstChapter && (
               <Link
-                href={`/${course}/${firstChapter.slug}`}
+                href={`${base}/${firstChapter.slug}`}
                 className="inline-flex items-center gap-2 rounded-xl gradient-cta px-6 py-3 font-medium text-primary-foreground hover-lift"
               >
                 {labels.start} <ArrowRight className="h-4 w-4" />
@@ -187,7 +190,7 @@ export default function LocalizedCourseHome({
                 {part.chapters.map((chapter) => (
                   <Link
                     key={chapter.n}
-                    href={`/${course}/${chapter.slug}`}
+                    href={`${base}/${chapter.slug}`}
                     prefetch={false}
                     className="group obsidian-card hover-lift ghost-border rounded-2xl p-5"
                   >

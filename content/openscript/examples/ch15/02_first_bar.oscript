@@ -1,0 +1,9 @@
+version 1
+study("Session open", overlay = true, precision = 2)
+
+newDay = not date.isSameDay(time, time[1])
+var sessionOpen: number = none
+if session.isFirstBar or newDay
+    sessionOpen = open
+
+plot(sessionOpen, "Session open", #e599f7, width = 2, style = "step")

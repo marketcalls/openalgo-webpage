@@ -1,0 +1,13 @@
+version 1
+study("Tight ranges", overlay = true, precision = 2)
+
+len = input(10, "Window", min = 3, max = 50)
+maxWidth = input(3.0, "Max width %", min = 0.5, max = 10)
+
+hi = highest(high, len)
+lo = lowest(low, len)
+widthPct = (hi - lo) / lo * 100
+tight = widthPct < maxWidth and not (widthPct[1] < maxWidth)
+
+if tight
+    draw.box(time[len - 1], hi, time, lo, color = #0b7285, fillColor = #22b8cf, opacity = 0.15, text = text(widthPct, 1) + "%", textColor = #c5f6fa)

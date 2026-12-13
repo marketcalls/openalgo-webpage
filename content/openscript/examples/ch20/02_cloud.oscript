@@ -1,0 +1,6 @@
+version 1
+study("Average cloud", overlay = true, precision = 2)
+
+fastLine = plot(ema(close, 12), "EMA 12", #0ca678, width = 2)
+slowLine = plot(ema(close, 40), "EMA 40", #e03131, width = 2)
+fill(fastLine, slowLine, colorUp = #38d9a9, colorDown = #ff6b6b, opacity = 0.2)

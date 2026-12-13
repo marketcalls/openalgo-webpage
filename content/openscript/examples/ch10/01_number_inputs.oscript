@@ -1,0 +1,14 @@
+version 1
+study("ATR channel", overlay = true, precision = 2)
+
+len = input(20, "Average length", min = 2, max = 200)
+atrLen = input(14, "ATR length", min = 1, max = 100)
+mult = input(1.5, "ATR multiplier", min = 0.1, max = 5, step = 0.1)
+lineW = input(2, "Line width", min = 1, max = 4)
+
+mid = ema(close, len)
+span = atr(atrLen) * mult
+
+plot(mid, "Mid", #be4bdb, width = lineW)
+plot(mid + span, "Upper", #3bc9db, width = lineW)
+plot(mid - span, "Lower", #3bc9db, width = lineW)

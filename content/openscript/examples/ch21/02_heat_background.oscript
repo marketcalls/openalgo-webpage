@@ -1,0 +1,9 @@
+version 1
+study("Volatility heat", overlay = true)
+
+vol = natr(14)
+rank = percentRank(vol, 120)
+tint = rank > 80 ? fade(#ff6b6b, 70) : rank > 60 ? fade(#ffa94d, 80) : rank < 20 ? fade(#4dabf7, 80) : none
+
+background(tint)
+plot(ema(close, 30), "EMA 30", #f8f9fa, width = 2)

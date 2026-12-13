@@ -1,0 +1,9 @@
+version 1
+study("Configurable average", overlay = true, precision = 2)
+
+src = input(close, "Source")
+kindOf = input("ema", "Average type", options = ["sma", "ema", "wma", "rma", "hma", "vwma"])
+len = input(34, "Length", min = 2, max = 300)
+lineCol = input(#f76707, "Line colour")
+
+plot(ma(src, len, kindOf), "Average", lineCol, width = 2)

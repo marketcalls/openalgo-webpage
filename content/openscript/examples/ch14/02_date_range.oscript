@@ -1,0 +1,11 @@
+version 1
+study("Date range", overlay = true)
+
+fromDate = input("2026-01-01", "From", kind = "time")
+toDate = input("2026-06-30", "To", kind = "time")
+
+inRange = time >= fromDate and time <= toDate
+isFriday = date.dayOfWeek(time) == 5
+
+background(inRange ? fade(#51cf66, 88) : none)
+barColor(isFriday ? #fcc419 : none)

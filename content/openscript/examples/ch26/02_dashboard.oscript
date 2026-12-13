@@ -1,0 +1,26 @@
+version 1
+study("Market dashboard", overlay = true, precision = 2)
+
+corner = input("topRight", "Corner", options = ["topLeft", "topRight", "bottomLeft", "bottomRight"])
+board = table("Dashboard", 5, 2, position = corner, textColor = white, bgColor = fade(black, 20), borderWidth = 1)
+
+e50 = ema(close, 50)
+e200 = ema(close, 200)
+r = rsi(close, 14)
+volRank = percentRank(natr(14), 250)
+pos52 = (close - lowest(low, 250)) / (highest(high, 250) - lowest(low, 250)) * 100
+
+if bar.isLast
+    cell(board, 0, 0, "Metric", textColor = #adb5bd)
+    cell(board, 0, 1, "Reading", textColor = #adb5bd)
+    cell(board, 1, 0, "Trend")
+    cell(board, 1, 1, e50 > e200 ? "Up" : "Down", bgColor = e50 > e200 ? fade(#2f9e44, 30) : fade(#c92a2a, 30))
+    cell(board, 2, 0, "RSI 14")
+    cell(board, 2, 1, text(r, 1), bgColor = r > 60 ? fade(#2f9e44, 30) : r < 40 ? fade(#c92a2a, 30) : fade(#495057, 30))
+    cell(board, 3, 0, "Volatility rank")
+    cell(board, 3, 1, text(volRank, 0) + "%", bgColor = fade(#e8590c, 40))
+    cell(board, 4, 0, "52-week position")
+    cell(board, 4, 1, text(pos52, 0) + "%", bgColor = fade(#1971c2, 40))
+
+plot(e50, "EMA 50", #63e6be, width = 2)
+plot(e200, "EMA 200", #f783ac, width = 2)

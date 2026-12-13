@@ -1,0 +1,14 @@
+version 1
+study("Pitfalls fixed", overlay = true, precision = 2)
+
+trendLine = sma(close, 50)
+upOnly = close > open ? trendLine : none
+isAbove = close > trendLine
+turnedUp = not bar.isFirst and isAbove and not isAbove[1]
+weekHigh = req.timeframe("1W", high)
+
+plot(trendLine, "SMA 50", #339af0, width = 2)
+plot(upOnly, "SMA 50 on up days", #ffd43b, width = 3, style = "lineWithMarkers")
+plot(weekHigh, "Last closed week high", #e64980, width = 2, style = "step")
+if turnedUp
+    signal("UP", color = #40c057, at = "below", shape = "triangleUp")

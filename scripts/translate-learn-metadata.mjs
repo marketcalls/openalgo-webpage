@@ -20,6 +20,7 @@ const COURSES = Object.freeze({
   taxation: "taxationCurriculum.js",
   "risk-management": "riskCurriculum.js",
   "trading-psychology": "psychologyCurriculum.js",
+  openscript: "openscriptCurriculum.js",
 });
 
 const LOCALES = Object.freeze([
@@ -57,7 +58,7 @@ function usage() {
   return `Usage: node scripts/translate-learn-metadata.mjs [options]
 
 Options:
-  --course <slug[,slug...]>  Restrict to one or more of the 13 courses
+  --course <slug[,slug...]>  Restrict to one or more of the 14 courses
   --locale <code[,code...]>  Restrict to one or more of the 15 locales
   --dry-run                  Report pending targets; do not call Google or write
   --force                    Replace complete or partial target files

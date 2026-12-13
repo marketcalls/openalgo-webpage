@@ -1,0 +1,8 @@
+version 1
+study("Typed names", precision = 2)
+
+body = close - open
+isUp = close > open
+tint = isUp ? #51cf66 : #ff6b6b
+
+plot(body, "Body", tint, width = 2, style = "histogram")

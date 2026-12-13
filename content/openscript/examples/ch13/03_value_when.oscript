@@ -1,0 +1,8 @@
+version 1
+study("Close at the last 52-week high", overlay = true, precision = 2)
+
+newHigh = high >= highest(high, 250)
+closeAtHigh = valueWhen(newHigh, close, 0)
+
+plot(closeAtHigh, "Close at last 52-week high", #ff922b, width = 2, style = "step")
+plot(ema(close, 20), "EMA 20", #66d9e8, width = 2)
