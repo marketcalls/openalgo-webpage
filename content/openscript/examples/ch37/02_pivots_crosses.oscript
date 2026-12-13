@@ -1,0 +1,22 @@
+version 1
+study("Swing pivots and average crossings", overlay = true, precision = 2)
+
+side = input(5, "Pivot bars each side", min = 2, max = 20)
+emaLen = input(50, "Average length", min = 5, max = 250)
+
+e = ema(close, emaLen)
+ph = pivotHigh(high, side, side)
+pl = pivotLow(low, side, side)
+
+// The last confirmed swing levels, carried until the next pivot.
+lastHigh = valueWhen(not isNone(ph), ph, 0)
+lastLow = valueWhen(not isNone(pl), pl, 0)
+
+plot(e, "EMA", aqua, width = 2)
+plot(lastHigh, "Last swing high", orange, style = "step")
+plot(lastLow, "Last swing low", teal, style = "step")
+
+signal(isNone(ph) ? none : "PH", color = orange, at = "above", shape = "arrowDown")
+signal(isNone(pl) ? none : "PL", color = teal, at = "below", shape = "arrowUp")
+signal(crossUp(close, e) ? "X up" : none, color = lime, at = "below", shape = "label")
+signal(crossDown(close, e) ? "X dn" : none, color = red, at = "above", shape = "label")

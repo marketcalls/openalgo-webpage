@@ -774,10 +774,10 @@ const dict = {
   'course.psych.p2': "Cobertura hecha con honestidad",
   'course.psych.p3': "Un plan de riesgo para cada trader",
   'course.openscript.title': "Programación en OpenScript",
-  'course.openscript.blurb': "Aprende a escribir tus propios estudios de gráfico en OpenScript, una lección corta a la vez: el lenguaje, entradas, datos de precio, tiempo y sesiones de NSE, colores, plots, dibujos, tablas, lecturas multi-temporalidad, arrays y alertas.",
+  'course.openscript.blurb': "Escriba sus propios estudios de gráficos y estrategias en OpenScript, una breve lección a la vez: el lenguaje, las entradas, el precio, el tiempo y los datos de la sesión NSE, los colores, los gráficos, los dibujos, las tablas, las lecturas de múltiples períodos de tiempo, las matrices y las alertas, la biblioteca de indicadores y matemáticas integrada, otros instrumentos y estrategias respaldadas.",
   'course.openscript.p1': "Lecciones cortas, código ejecutable",
-  'course.openscript.p2': "Plots, dibujos y paneles",
-  'course.openscript.p3': "Cada ejemplo compilado en 0.9.0",
+  'course.openscript.p2': "Estudios, indicadores y estrategias retrotestadas",
+  'course.openscript.p3': "46 capítulos, cada ejemplo compilado en 0.9.0",
 
   // Open Varsity mission page
   'mission.h1': "Por qué existe {v}",

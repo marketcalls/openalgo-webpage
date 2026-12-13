@@ -1,0 +1,17 @@
+version 1
+study("Supertrend with Donchian rails", overlay = true, precision = 2)
+
+factor = input(3.0, "Supertrend factor", min = 0.5, max = 10)
+atrLen = input(10, "ATR length", min = 1, max = 100)
+chLen = input(55, "Channel length", min = 5, max = 250)
+
+st = supertrend(factor, atrLen)
+line = st[0]
+isUp = st[1] < 0
+
+dc = donchian(chLen)
+
+plot(line, "Supertrend", isUp ? lime : red, width = 2, style = "step")
+plot(dc[0], "Channel high", teal, style = "step")
+plot(dc[2], "Channel low", fuchsia, style = "step")
+plot(natr(14), "ATR %", yellow, overlay = false)

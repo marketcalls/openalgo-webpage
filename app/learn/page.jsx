@@ -113,7 +113,7 @@ const COURSES_LD = [
     route: "/learn/openscript",
     title: "OpenScript Programming",
     blurb:
-      "Write your own chart studies in OpenScript, one short lesson at a time: the language, inputs, price, time and NSE session data, colours, plots, drawings, tables, multi-timeframe reads, arrays and alerts.",
+      "Write your own chart studies and strategies in OpenScript, one short lesson at a time: the language, inputs, price, time and NSE session data, colours, plots, drawings, tables, multi-timeframe reads, arrays and alerts, the built-in indicator and maths library, other instruments, and backtested strategies.",
   },
   {
     route: "/taxation",

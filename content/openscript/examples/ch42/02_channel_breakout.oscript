@@ -1,0 +1,22 @@
+version 1
+strategy("Channel breakout, long only", overlay = true, precision = 2,
+         capital = 500000, qty = 1, slippage = 1,
+         commissionType = "perTrade", commission = 20)
+
+entryLen = input(40, "Entry channel", min = 5, max = 250)
+exitLen = input(20, "Exit channel", min = 2, max = 250)
+
+upper = highest(high, entryLen)
+lower = lowest(low, exitLen)
+
+// Compare with the previous bar's channel, or the high can never exceed a window that includes it.
+breakout = close > upper[1]
+breakdown = close < lower[1]
+
+if breakout and pos.isFlat
+    buy(tag = "Break")
+else if breakdown and pos.isLong
+    close(tag = "Break")
+
+plot(upper, "Entry channel", lime, style = "step")
+plot(lower, "Exit channel", red, style = "step")

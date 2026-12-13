@@ -1,0 +1,22 @@
+version 1
+study("RSI with divergence flags", overlay = false, precision = 2)
+
+len = input(14, "RSI length", min = 2, max = 100)
+side = input(5, "Pivot bars each side", min = 2, max = 20)
+
+r = rsi(close, len)
+
+// A pivot low is confirmed side bars after it formed, so read RSI that many bars back.
+pl = pivotLow(low, side, side)
+found = not isNone(pl)
+rsiAtPivot = r[side]
+prevLow = valueWhen(found, pl, 1)
+prevRsi = valueWhen(found, rsiAtPivot, 1)
+
+// Bullish divergence: price makes a lower low while RSI makes a higher low.
+bullDiv = toBool(found and pl < prevLow and rsiAtPivot > prevRsi)
+
+plot(r, "RSI", aqua, width = 2)
+level(70, "Overbought", red)
+level(30, "Oversold", lime)
+signal(bullDiv ? "Bull div" : none, color = lime, at = "below", shape = "arrowUp")

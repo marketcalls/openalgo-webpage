@@ -1,0 +1,13 @@
+version 1
+study("OBV trend with volume spikes", overlay = false, precision = 0)
+
+sigLen = input(20, "OBV average", min = 2, max = 200)
+spike = input(2.0, "Spike, times average volume", min = 1.2, max = 10)
+
+o = obv()
+oAvg = ema(o, sigLen)
+rv = relativeVolume(20)
+
+plot(o, "OBV", o > oAvg ? lime : red, width = 2)
+plot(oAvg, "OBV average", yellow)
+signal(rv > spike ? "Spike" : none, color = fuchsia, at = "above", shape = "circle")

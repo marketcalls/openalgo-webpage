@@ -1,0 +1,18 @@
+version 1
+study("Price and open interest build-up", overlay = false, precision = 0)
+
+// oi is absent where the host supplies none, so every reading below is absent too.
+oiChange = change(oi)
+priceUp = close > close[1]
+oiUp = oiChange > 0
+
+longBuild = priceUp and oiUp
+shortBuild = not priceUp and oiUp
+shortCover = priceUp and not oiUp
+longUnwind = not priceUp and not oiUp
+
+tint = longBuild ? lime : shortBuild ? red : shortCover ? aqua : longUnwind ? orange : none
+
+plot(oiChange, "OI change", tint, style = "histogram")
+oiAvg = sma(oiChange, 10)
+plot(chart.hasOpenInterest ? oiAvg : none, "OI change average", yellow)

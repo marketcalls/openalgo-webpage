@@ -1,0 +1,16 @@
+version 1
+study("Tick rounded ATR levels", overlay = true, precision = 2)
+
+mult = input(2.0, "ATR multiple", min = 0.5, max = 6)
+
+span = atr(14)
+rawStop = close - mult * span
+rawTarget = close + mult * 1.5 * span
+
+// roundToTick is absent when the host states no tick size, so a level never looks rounded when it is not.
+stopLevel = roundToTick(rawStop)
+targetLevel = roundToTick(rawTarget)
+
+plot(stopLevel, "Stop, on a tick", red, style = "step")
+plot(targetLevel, "Target, on a tick", lime, style = "step")
+plot(roundToStep(close, 50), "Nearest 50", silver, style = "step")

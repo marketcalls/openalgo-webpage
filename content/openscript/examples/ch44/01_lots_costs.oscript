@@ -1,0 +1,23 @@
+version 1
+strategy("Lot sized trend follower", overlay = true, precision = 2,
+         capital = 1000000, qtyType = "units",
+         fillOn = "nextOpen", slippage = 2,
+         commissionType = "perTrade", commission = 20)
+
+lots = input(2, "Lots per trade", min = 1, max = 50)
+
+// chart.lotSize is absent, not 1, when the host states none.
+lotUnits = max(orElse(chart.lotSize, 1), 1)
+orderQty = lots * lotUnits
+
+st = supertrend(3, 10)
+isUp = st[1] < 0
+turnedUp = not bar.isFirst and isUp and not isUp[1]
+turnedDown = not bar.isFirst and not isUp and isUp[1]
+
+if turnedUp and pos.isFlat
+    buy(qty = orderQty, tag = "Lots")
+else if turnedDown and pos.isLong
+    close(tag = "Lots")
+
+plot(bar.isFirst ? none : st[0], "Supertrend", isUp ? lime : red, width = 2, style = "step")

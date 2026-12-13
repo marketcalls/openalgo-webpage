@@ -1,0 +1,22 @@
+version 1
+strategy("Pyramid on new highs", overlay = true, precision = 2,
+         capital = 1000000, qty = 1, pyramiding = 3, slippage = 1,
+         commissionType = "perTrade", commission = 20)
+
+trendAvg = ema(close, 50)
+newHigh = close > highest(high, 20)[1]
+trendBreak = crossDown(close, trendAvg)
+
+// pos.entries is planned, so the script counts its own adds.
+var adds: number = 0
+if pos.isFlat
+    adds = 0
+
+if newHigh and close > trendAvg and adds < 3
+    buy(qty = 1, tag = "Add")
+    adds = adds + 1
+else if trendBreak and pos.isLong
+    close(tag = "Add")
+
+plot(trendAvg, "EMA 50", aqua, width = 2)
+plot(pos.isFlat ? none : pos.avgPrice, "Average entry", yellow, style = "step")

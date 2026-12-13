@@ -1,0 +1,24 @@
+version 1
+study("MACD histogram turns", overlay = false, precision = 2)
+
+fastLen = input(12, "Fast", min = 1, max = 100)
+slowLen = input(26, "Slow", min = 2, max = 200)
+sigLen = input(9, "Signal", min = 1, max = 50)
+
+m = macd(close, fastLen, slowLen, sigLen)
+line = m[0]
+sig = m[1]
+hist = m[2]
+
+histUp = hist > hist[1]
+histColor = hist >= 0 ? (histUp ? lime : fade(lime, 50)) : (histUp ? fade(red, 50) : red)
+
+plot(hist, "Histogram", histColor, style = "histogram")
+plot(line, "MACD", aqua, width = 2)
+plot(sig, "Signal", orange, width = 2)
+level(0, "Zero", silver)
+
+turnUp = crossUp(line, sig)
+turnDown = crossDown(line, sig)
+signal(turnUp ? "Up" : none, color = lime, at = "below", shape = "arrowUp")
+signal(turnDown ? "Down" : none, color = red, at = "above", shape = "arrowDown")

@@ -1,0 +1,17 @@
+version 1
+study("Combined CE and PE premium", overlay = false, precision = 2)
+
+ceName = input("NIFTY29DEC2626000CE", "Call symbol")
+peName = input("NIFTY29DEC2626000PE", "Put symbol")
+legExchange = input("NFO", "Options exchange")
+
+ce = req.symbol(ceName, chart.interval, close, exchange = legExchange, mode = "developing")
+pe = req.symbol(peName, chart.interval, close, exchange = legExchange, mode = "developing")
+
+// Absence carries through the sum: a missing leg is a gap, never half a premium.
+premium = ce + pe
+
+plot(premium, "CE + PE", yellow, width = 2)
+plot(ce, "Call", lime)
+plot(pe, "Put", red)
+plot(sma(premium, 10), "Premium average", aqua)

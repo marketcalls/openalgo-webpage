@@ -5,7 +5,7 @@ import LocalizedCourseHome from "@/components/course/LocalizedCourseHome";
 import { CHAPTERS, PARTS, TAG_CLASS } from "@/lib/openscriptCurriculum";
 
 const OG_IMAGE = "https://openalgo.in/assets/images/og-image.png";
-const LANDING_DESC = `A free, hands-on OpenScript programming course in ${CHAPTERS.length} short chapters across seven modules: script structure, variables, operators and absent values; study settings and inputs; price, bar, calendar and NSE session data; colours, plot styles, fills, bar colouring and markers; labels, trend lines, boxes and dashboards; multi-timeframe reads, arrays and alerts; complete example indicators and the errors and pitfalls to avoid. Every example compiles and runs on openalgo-script 0.9.0.`;
+const LANDING_DESC = `A free, hands-on OpenScript programming course in ${CHAPTERS.length} short chapters across ten modules: script structure, variables, operators and absent values; study settings and inputs; price, bar, calendar and NSE session data; colours, plot styles, fills, bar colouring and markers; labels, trend lines, boxes and dashboards; multi-timeframe reads, arrays and alerts; complete example indicators and the errors and pitfalls to avoid; the built-in indicator and maths library; other instruments and instrument facts; and strategies, from the first backtest to sandbox and live. Every example compiles and runs on openalgo-script 0.9.0.`;
 const TITLE = "OpenScript Programming - A Free, Hands-On Course | OpenAlgo";
 
 export const metadata = {
@@ -68,7 +68,7 @@ export default function OpenScriptCourseHome() {
             OpenScript Programming
           </h1>
           <p className="reveal reveal-3 mt-5 max-w-2xl text-lg text-on-surface-variant">
-            Learn to write your own studies for OpenAlgo charts, one short lesson at a time. Each chapter explains one
+            Learn to write your own studies and strategies for OpenAlgo charts, one short lesson at a time. Each chapter explains one
             idea and gives you complete, tested scripts to paste into the Scripts panel.
           </p>
           <div className="reveal reveal-4 mt-8 flex flex-wrap gap-3">

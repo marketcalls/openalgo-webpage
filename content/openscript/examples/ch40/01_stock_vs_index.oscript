@@ -1,0 +1,21 @@
+version 1
+study("Stock to index ratio line", overlay = false, precision = 4)
+
+benchName = input("NIFTY", "Benchmark symbol")
+benchExchange = input("NSE_INDEX", "Benchmark exchange")
+smoothLen = input(20, "Smoothing", min = 1, max = 200)
+
+// "developing" pairs each bar with the benchmark bar at the same time.
+bench = req.symbol(benchName, "1D", close, exchange = benchExchange, mode = "developing")
+ratio = close / bench
+ratioAvg = sma(ratio, smoothLen)
+
+plot(ratio, "Ratio", ratio > ratioAvg ? lime : red, width = 2)
+plot(ratioAvg, "Ratio average", yellow)
+
+status = table("Request", 2, 2, position = "topRight", textColor = white, bgColor = fade(black, 25))
+if bar.isLast
+    cell(status, 0, 0, "Benchmark")
+    cell(status, 0, 1, req.isReady(bench) ? "ready" : "waiting", textColor = req.isReady(bench) ? lime : orange)
+    cell(status, 1, 0, "Error")
+    cell(status, 1, 1, req.error(bench) == "" ? "none" : req.error(bench), textColor = silver)

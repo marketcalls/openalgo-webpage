@@ -1,0 +1,32 @@
+version 1
+strategy("Strategy state and own equity", overlay = true, precision = 2,
+         capital = 500000, qty = 10, slippage = 0,
+         commissionType = "perTrade", commission = 0)
+
+fast = ema(close, 20)
+slow = ema(close, 50)
+goLong = crossUp(fast, slow)
+goFlat = crossDown(fast, slow)
+
+if goLong and pos.isFlat
+    buy(tag = "Long")
+else if goFlat and pos.isLong
+    close(tag = "Long")
+
+// pos.equity and pos.maxDrawdown are planned, so fold them from facts that run.
+// A market exit fills at this bar's open (fillOn = "nextOpen").
+var realised: number = 0
+justClosed = pos.isFlat and pos.size[1] > 0
+if justClosed
+    realised = realised + (open - pos.avgPrice[1]) * pos.size[1]
+
+openResult = pos.isFlat ? 0 : (close - pos.avgPrice) * pos.size
+equity = 500000 + realised + openResult
+var peak: number = 500000
+peak = max(peak, equity)
+drawdown = equity - peak
+
+plot(fast, "Fast", aqua)
+plot(slow, "Slow", orange)
+plot(equity, "Own equity", lime, overlay = false)
+plot(drawdown, "Drawdown", red, style = "histogram", overlay = false)

@@ -1,0 +1,18 @@
+version 1
+study("ADX trend strength gauge", overlay = false, precision = 1)
+
+diLen = input(14, "DI length", min = 2, max = 100)
+adxLen = input(14, "ADX smoothing", min = 2, max = 100)
+strong = input(25, "Trending above", min = 10, max = 50)
+
+d = adx(diLen, adxLen)
+adxLine = d[0]
+plusDI = d[1]
+minusDI = d[2]
+
+trending = adxLine > strong
+plot(adxLine, "ADX", trending ? yellow : silver, width = 2)
+plot(plusDI, "+DI", lime)
+plot(minusDI, "-DI", red)
+level(strong, "Trend threshold", orange)
+background(trending ? (plusDI > minusDI ? fade(lime, 90) : fade(red, 90)) : none)

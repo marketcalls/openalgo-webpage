@@ -1,0 +1,17 @@
+version 1
+strategy("Supertrend flip, both sides", overlay = true, precision = 2,
+         capital = 500000, qty = 1, slippage = 1,
+         commissionType = "perTrade", commission = 20)
+
+st = supertrend(3, 10)
+isUp = st[1] < 0
+turnedUp = not bar.isFirst and isUp and not isUp[1]
+turnedDown = not bar.isFirst and not isUp and isUp[1]
+
+// One order turns the position: the new size is 1 whichever side it was on.
+if turnedUp
+    buy(qty = 1 + abs(pos.size), tag = "Up")
+else if turnedDown
+    sell(qty = 1 + abs(pos.size), tag = "Down")
+
+plot(bar.isFirst ? none : st[0], "Supertrend", isUp ? lime : red, width = 2, style = "step")

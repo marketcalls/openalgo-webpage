@@ -1,0 +1,22 @@
+version 1
+study("Instrument facts card", overlay = true, precision = 2)
+
+lotUnits = orElse(chart.lotSize, 1)
+notional = close * lotUnits
+
+card = table("Instrument", 6, 2, position = "topRight", textColor = white, bgColor = fade(black, 25))
+if bar.isLast
+    cell(card, 0, 0, "Symbol")
+    cell(card, 0, 1, chart.symbol == "" ? "unnamed" : chart.symbol, textColor = yellow)
+    cell(card, 1, 0, "Exchange")
+    cell(card, 1, 1, chart.exchange, textColor = aqua)
+    cell(card, 2, 0, "Type")
+    cell(card, 2, 1, chart.instrumentType, textColor = aqua)
+    cell(card, 3, 0, "Lot size")
+    cell(card, 3, 1, isNone(chart.lotSize) ? "not stated" : text(chart.lotSize, 0), textColor = lime)
+    cell(card, 4, 0, "Tick size")
+    cell(card, 4, 1, isNone(chart.tickSize) ? "not stated" : text(chart.tickSize, 2), textColor = lime)
+    cell(card, 5, 0, "Value of one lot")
+    cell(card, 5, 1, text(notional, 0), textColor = orange)
+
+plot(ema(close, 20), "EMA 20", aqua)

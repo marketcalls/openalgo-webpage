@@ -1,0 +1,12 @@
+version 1
+study("Week and month anchored VWAP", overlay = true, precision = 2)
+
+newWeek = bar.isFirst or date.weekOfYear(time) != date.weekOfYear(time[1])
+newMonth = bar.isFirst or date.month(time) != date.month(time[1])
+
+weekVwap = vwapAnchor(hlc3, newWeek)
+monthVwap = vwapAnchor(hlc3, newMonth)
+
+plot(weekVwap, "Week VWAP", aqua, width = 2, style = "step")
+plot(monthVwap, "Month VWAP", orange, width = 2, style = "step")
+barColor(close > monthVwap ? lime : red)

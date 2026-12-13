@@ -1,0 +1,27 @@
+version 1
+strategy("Time stop from entry", overlay = true, precision = 2,
+         capital = 500000, qty = 1, slippage = 1,
+         commissionType = "perTrade", commission = 20)
+
+maxBars = input(15, "Exit after bars", min = 1, max = 200)
+stopPct = input(4.0, "Stop below entry, %", min = 0.5, max = 20)
+
+r = rsi(close, 14)
+entrySignal = crossUp(r, 40)
+
+// pos.barsHeld is planned: count bars while a position is open.
+var held: number = 0
+held = pos.isFlat ? 0 : held + 1
+
+stopLevel = pos.avgPrice * (1 - stopPct / 100)
+timeUp = pos.isLong and held >= maxBars
+stopHit = pos.isLong and close <= stopLevel
+
+if entrySignal and pos.isFlat
+    buy(tag = "Dip")
+else if timeUp or stopHit
+    close(tag = "Dip")
+
+plot(stopLevel, "Stop", red, style = "step")
+plot(pos.isFlat ? none : pos.avgPrice, "Entry", yellow, style = "step")
+plot(held, "Bars held", silver, overlay = false)

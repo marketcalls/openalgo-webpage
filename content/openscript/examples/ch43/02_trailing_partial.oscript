@@ -1,0 +1,36 @@
+version 1
+strategy("ATR trail with a partial exit", overlay = true, precision = 2,
+         capital = 500000, qty = 2, slippage = 1,
+         commissionType = "perTrade", commission = 20)
+
+trailMult = input(3.0, "Trail, ATRs", min = 0.5, max = 10)
+
+span = atr(14)
+e = ema(close, 50)
+entrySignal = crossUp(close, e)
+
+// The trail is a rule evaluated every bar: it only ratchets up while long.
+var trail: number = none
+var tookPartial: bool = false
+candidate = close - span * trailMult
+if pos.isLong
+    trail = isNone(trail) ? candidate : max(trail, candidate)
+else
+    trail = none
+    tookPartial = false
+
+firstTarget = pos.avgPrice + span * 2
+hitTarget = pos.isLong and not tookPartial and close >= firstTarget
+stopped = pos.isLong and close < trail
+
+if entrySignal and pos.isFlat
+    buy(qty = 2, tag = "Trend")
+else if stopped
+    close(tag = "Trend")
+else if hitTarget
+    close(tag = "Trend", qty = 1)
+    tookPartial = true
+
+plot(e, "EMA 50", aqua)
+plot(trail, "Trailing stop", red, width = 2, style = "step")
+plot(pos.isLong and not tookPartial ? firstTarget : none, "First target", lime, style = "step")

@@ -1,0 +1,19 @@
+version 1
+study("Bollinger inside Keltner squeeze", overlay = true, precision = 2)
+
+len = input(20, "Length", min = 5, max = 100)
+bbMult = input(2.0, "Bollinger width", min = 0.5, max = 4)
+kcMult = input(1.5, "Keltner width", min = 0.5, max = 4)
+
+bb = bollinger(close, len, bbMult)
+kc = keltner(len, kcMult, 10)
+
+// Squeeze: both Bollinger bands sit inside the Keltner channel.
+squeeze = bb[1] < kc[1] and bb[2] > kc[2]
+
+plot(bb[1], "BB upper", aqua)
+plot(bb[2], "BB lower", aqua)
+plot(kc[1], "KC upper", orange, style = "step")
+plot(kc[2], "KC lower", orange, style = "step")
+plot(bb[0], "Basis", silver)
+background(squeeze ? fade(yellow, 85) : none)

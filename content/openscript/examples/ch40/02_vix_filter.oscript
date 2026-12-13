@@ -1,0 +1,15 @@
+version 1
+study("Volatility index regime filter", overlay = true, precision = 2)
+
+vixName = input("INDIAVIX", "Volatility index symbol")
+calm = input(15.0, "Calm below", min = 5, max = 40)
+stress = input(22.0, "Stress above", min = 10, max = 80)
+
+vix = req.symbol(vixName, "1D", close, exchange = "NSE_INDEX", mode = "developing")
+e = ema(close, 20)
+
+regime = vix < calm ? "calm" : vix > stress ? "stress" : "normal"
+plot(e, "EMA 20", aqua, width = 2)
+background(vix > stress ? fade(red, 85) : vix < calm ? fade(lime, 90) : none)
+signal(crossUp(close, e) and vix < stress ? "Ok" : none, color = lime, at = "below", shape = "arrowUp")
+print(regime)

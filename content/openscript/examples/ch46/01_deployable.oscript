@@ -1,0 +1,25 @@
+version 1
+// Inside the runner's subset: units, a market entry, and the stop written as a rule.
+strategy("Runner ready EMA trend", overlay = true, precision = 2,
+         capital = 500000, qty = input(1, "Quantity, units", min = 1),
+         product = "overnight", fillOn = "nextOpen", slippage = 1,
+         commissionType = "percent", commission = 0.03)
+
+maxLoss = input(3.0, "Stop below entry, %", min = 0.2, max = 20)
+
+fast = ema(close, 20)
+slow = ema(close, 50)
+goLong = crossUp(fast, slow)
+goFlat = crossDown(fast, slow)
+
+stopLevel = pos.avgPrice * (1 - maxLoss / 100)
+tooFar = close <= stopLevel
+
+if goLong and pos.isFlat
+    buy(tag = "Trend")
+else if pos.isLong and (goFlat or tooFar)
+    close(tag = "Trend")
+
+plot(fast, "Fast", aqua, width = 2)
+plot(slow, "Slow", orange, width = 2)
+plot(stopLevel, "Stop", red, style = "step")

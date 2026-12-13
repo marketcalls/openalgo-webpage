@@ -1,0 +1,35 @@
+version 1
+strategy("ATR stop and target on pullbacks", overlay = true, precision = 2,
+         capital = 500000, qty = 1, slippage = 1,
+         commissionType = "perTrade", commission = 20)
+
+stopMult = input(2.0, "Stop, ATRs", min = 0.5, max = 10)
+targetMult = input(3.0, "Target, ATRs", min = 0.5, max = 20)
+
+trendAvg = ema(close, 100)
+fastAvg = ema(close, 10)
+span = atr(14)
+reclaimed = crossUp(close, fastAvg)
+pullbackEnds = reclaimed and close > trendAvg
+
+// Freeze the distances on the entry bar so the levels do not drift with ATR.
+var stopDist: number = none
+var targetDist: number = none
+if pullbackEnds and pos.isFlat
+    stopDist = roundToTick(span * stopMult)
+    targetDist = roundToTick(span * targetMult)
+
+stopLevel = pos.avgPrice - stopDist
+targetLevel = pos.avgPrice + targetDist
+stopHit = pos.isLong and low <= stopLevel
+targetHit = pos.isLong and high >= targetLevel
+
+if pullbackEnds and pos.isFlat
+    buy(tag = "Pull")
+else if stopHit or targetHit
+    close(tag = "Pull")
+
+plot(trendAvg, "Trend", orange, width = 2)
+plot(fastAvg, "Fast", aqua)
+plot(stopLevel, "Stop", red, style = "step")
+plot(targetLevel, "Target", lime, style = "step")

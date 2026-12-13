@@ -561,6 +561,207 @@
           ]
         }
       ]
+    },
+    {
+      "id": "H",
+      "name": "Bibliothèque d'indicateurs et de mathématiques",
+      "desc": "Les oscillateurs intégrés, les bandes, les outils de tendance, les lectures de volume et d'intérêt ouvert, ainsi que les aides mathématiques.",
+      "chapters": [
+        {
+          "n": 35,
+          "slug": "oscillators-and-momentum",
+          "title": "Oscillateurs et élan",
+          "summary": "rsi, macd, stoch, cci et roc : ce que chacun renvoie, comment indexer les résultats du tableau et un indicateur de divergence RSI.",
+          "learn": [
+            "Valeurs uniques et résultats de tableau",
+            "Divergence RSI aux plus bas swing",
+            "L'histogramme MACD tourne",
+            "Échauffement de chaque oscillateur"
+          ],
+          "tags": [
+            "Indicateurs"
+          ]
+        },
+        {
+          "n": 36,
+          "slug": "volatility-bands-and-supertrend",
+          "title": "Volatilité, bandes et supertendance",
+          "summary": "atr, Bollinger, Keltner, Donchian et supertrend, avec un détecteur de compression et des rails de canal.",
+          "learn": [
+            "ATR et pourcentage ATR",
+            "Ordre des bandes dans chaque appel",
+            "Un Bollinger à l’intérieur de Keltner",
+            "Direction de la supertendance"
+          ],
+          "tags": [
+            "Indicateurs"
+          ]
+        },
+        {
+          "n": 37,
+          "slug": "trend-crossings-and-pivots",
+          "title": "Tendance, croisements et pivots",
+          "summary": "adx avec ses lignes directionnelles, crossUp et crossDown, et ses pivots swing confirmés reportés sous forme de niveaux.",
+          "learn": [
+            "ADX, +DI et -DI",
+            "crossUp, crossDown et croix",
+            "Pivots confirmés tardivement",
+            "Porter le dernier niveau de swing"
+          ],
+          "tags": [
+            "Indicateurs"
+          ]
+        },
+        {
+          "n": 38,
+          "slug": "volume-vwap-and-open-interest",
+          "title": "Volume, VWAP et intérêt ouvert",
+          "summary": "Session et VWAP ancré, volume en solde, volume relatif et accumulation d'intérêts ouverts sur les contrats à terme.",
+          "learn": [
+            "vwap contre vwapAnchor",
+            "Volume équilibré",
+            "Pics de volume relatifs",
+            "États de création d’intérêts ouverts"
+          ],
+          "tags": [
+            "Volume"
+          ]
+        },
+        {
+          "n": 39,
+          "slug": "math-and-statistics",
+          "title": "Aides en mathématiques et statistiques",
+          "summary": "Arrondi, serrage, statistiques de fenêtre, régression linéaire et espace de noms mathématique, avec un score z et des niveaux de nombres arrondis.",
+          "learn": [
+            "Noms mathématiques nus et mathématiques.*",
+            "Score Z avec pince",
+            "Pente de régression",
+            "Arrondir à un pas"
+          ],
+          "tags": [
+            "Mathématiques"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "I",
+      "name": "Données multi-symboles et instruments",
+      "desc": "Lire d'autres instruments avec req.symbol et utiliser la taille du lot, la taille du tick et l'échange de l'instrument.",
+      "chapters": [
+        {
+          "n": 40,
+          "slug": "cross-symbol-requests",
+          "title": "Requêtes multi-symboles avec req.symbol",
+          "summary": "Une action par rapport à son indice, un filtre d'indice de volatilité et une prime combinée CE et PE, avec contrôle de l'état des demandes.",
+          "learn": [
+            "arguments et modes req.symbol",
+            "Ratio action/indice",
+            "Un filtre de régime de volatilité",
+            "req.isReady et req.error"
+          ],
+          "tags": [
+            "Multi-symbole"
+          ]
+        },
+        {
+          "n": 41,
+          "slug": "instrument-facts-and-tick-rounding",
+          "title": "Faits sur les instruments et arrondi des ticks",
+          "summary": "chart.lotSize, chart.tickSize, le type d'échange et d'instrument, ainsi que les niveaux arrondis à un prix accepté par l'échange.",
+          "learn": [
+            "Les faits du graphique",
+            "Faits absents et solutions de secours",
+            "roundToTick et roundToStep",
+            "Valeur d'un lot"
+          ],
+          "tags": [
+            "Instruments de marché"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "J",
+      "name": "Stratégies et backtesting",
+      "desc": "D'une étude à une stratégie : les commandes, les sorties, le dimensionnement, les coûts, l'état de la position et le cheminement du backtest au sandbox et au live.",
+      "chapters": [
+        {
+          "n": 42,
+          "slug": "your-first-strategy",
+          "title": "Votre première stratégie",
+          "summary": "Transformez une étude en stratégie : entrées et sorties, remplissages à l'ouverture du prochain bar, coûts et lecture du rapport de backtest.",
+          "learn": [
+            "étude versus stratégie",
+            "acheter, vendre et clôturer",
+            "Remplissages à la barre suivante",
+            "Lecture du rapport"
+          ],
+          "tags": [
+            "Stratégies"
+          ]
+        },
+        {
+          "n": 43,
+          "slug": "stops-targets-and-trailing-stops",
+          "title": "Stops, cibles et trailing stop",
+          "summary": "Supports fixés à l'entrée, arrêts et cibles écrits sous forme de règles, une piste ATR à cliquet et une sortie partielle.",
+          "learn": [
+            "commander.support et quitter",
+            "Arrêts comme règles",
+            "Un stop suiveur à cliquet",
+            "Sorties partielles avec fermeture"
+          ],
+          "tags": [
+            "Stratégies"
+          ]
+        },
+        {
+          "n": 44,
+          "slug": "position-sizing-lots-and-costs",
+          "title": "Dimensionnement des positions, lots et coûts de négociation",
+          "summary": "qty et qtyType, lots entiers de chart.lotSize, glissement, types de commission et pyramidage.",
+          "learn": [
+            "Unités et lots",
+            "Dérapage et commission",
+            "Dimensionnement par risque",
+            "Entrées pyramidales"
+          ],
+          "tags": [
+            "Stratégies"
+          ]
+        },
+        {
+          "n": 45,
+          "slug": "strategy-state-and-equity",
+          "title": "Stratégie État et équité",
+          "summary": "pos.size, pos.avgPrice et le résultat ouvert, avec les capitaux propres, les tirages et les barres maintenues pliées à partir des faits en vigueur aujourd'hui.",
+          "learn": [
+            "Quelles réponses pos.*",
+            "Résultat ouvert en argent",
+            "Fonds propres et prélèvements",
+            "Un arrêt du temps"
+          ],
+          "tags": [
+            "Stratégies"
+          ]
+        },
+        {
+          "n": 46,
+          "slug": "backtest-to-sandbox-and-live",
+          "title": "Du backtest au Sandbox et au Live",
+          "summary": "Où une stratégie s'exécute, ce que le coureur de stratégie refuse, pourquoi les ordres sont refusés et un script prêt à être exécuté.",
+          "learn": [
+            "Backtest, analyseur et live",
+            "Ce que refuse le coureur",
+            "Codes de refus de commande",
+            "Une stratégie prête pour le coureur"
+          ],
+          "tags": [
+            "Stratégies"
+          ]
+        }
+      ]
     }
   ]
 }

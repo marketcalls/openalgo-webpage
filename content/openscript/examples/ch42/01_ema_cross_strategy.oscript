@@ -1,0 +1,22 @@
+version 1
+strategy("Costed EMA cross strategy", overlay = true, precision = 2,
+         capital = 500000, qty = 1,
+         fillOn = "nextOpen", slippage = 1,
+         commissionType = "percent", commission = 0.03)
+
+fastLen = input(20, "Fast", min = 1, max = 200)
+slowLen = input(50, "Slow", min = 2, max = 400)
+
+fast = ema(close, fastLen)
+slow = ema(close, slowLen)
+goLong = crossUp(fast, slow)
+goFlat = crossDown(fast, slow)
+
+if goLong and pos.isFlat
+    buy(tag = "Long")
+else if goFlat and pos.isLong
+    close(tag = "Long")
+
+plot(fast, "Fast", aqua, width = 2)
+plot(slow, "Slow", orange, width = 2)
+plot(pos.isFlat ? none : pos.avgPrice, "Filled at", silver, style = "step")

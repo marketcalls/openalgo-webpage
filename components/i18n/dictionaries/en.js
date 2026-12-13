@@ -757,10 +757,10 @@ const en = {
   'course.psych.p2': "Hedging done honestly",
   'course.psych.p3': "A risk plan for every trader",
   'course.openscript.title': "OpenScript Programming",
-  'course.openscript.blurb': "Write your own chart studies in OpenScript, one short lesson at a time: the language, inputs, price, time and NSE session data, colours, plots, drawings, tables, multi-timeframe reads, arrays and alerts.",
+  'course.openscript.blurb': "Write your own chart studies and strategies in OpenScript, one short lesson at a time: the language, inputs, price, time and NSE session data, colours, plots, drawings, tables, multi-timeframe reads, arrays and alerts, the built-in indicator and maths library, other instruments, and backtested strategies.",
   'course.openscript.p1': "Short lessons, runnable code",
-  'course.openscript.p2': "Plots, drawings and dashboards",
-  'course.openscript.p3': "Every example compiled on 0.9.0",
+  'course.openscript.p2': "Studies, indicators and backtested strategies",
+  'course.openscript.p3': "46 chapters, every example compiled on 0.9.0",
 
   // Open Varsity mission page
   'mission.h1': "Why {v} exists",

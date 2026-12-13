@@ -1,0 +1,16 @@
+version 1
+study("Round number levels and range rank", overlay = true, precision = 0)
+
+spacing = input(100, "Level spacing", min = 1, max = 5000)
+
+nearest = roundToStep(close, spacing)
+above = nearest >= close ? nearest : nearest + spacing
+below = above - spacing
+
+rank = percentRank(close, 100)
+mid = median(close, 50)
+
+plot(above, "Level above", lime, style = "step")
+plot(below, "Level below", red, style = "step")
+plot(mid, "Median 50", yellow, width = 2)
+barColor(rank > 80 ? aqua : rank < 20 ? fuchsia : none)
