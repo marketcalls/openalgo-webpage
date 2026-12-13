@@ -6,4 +6,4 @@ var sessionOpen: number = none
 if session.isFirstBar or newDay
     sessionOpen = open
 
-plot(sessionOpen, "Session open", #e599f7, width = 2, style = "step")
+plot(sessionOpen, "Session open", fuchsia, width = 2, style = "step")

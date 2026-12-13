@@ -8,5 +8,5 @@ if close > avgClose
 caption = "Average " + text(avgClose, 1) + ", closes above: " + text(hits)
 
 if bar.isLast
-    draw.label(time, high, caption, color = #e8590c, textColor = white)
-plot(avgClose, "SMA 20", #ffa94d, width = 2)
+    draw.label(time, high, caption, color = orange, textColor = white)
+plot(avgClose, "SMA 20", yellow, width = 2)

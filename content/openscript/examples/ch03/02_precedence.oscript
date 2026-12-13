@@ -4,6 +4,6 @@ study("Close position in range", precision = 1, range = [0, 100])
 barRange = high - low
 position = barRange > 0 ? (close - low) / barRange * 100 : none
 
-plot(position, "Close position %", #7950f2, width = 2)
-level(80, "Strong close", #37b24d)
-level(20, "Weak close", #e03131)
+plot(position, "Close position %", fuchsia, width = 2)
+level(80, "Strong close", lime)
+level(20, "Weak close", red)

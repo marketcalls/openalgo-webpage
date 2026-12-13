@@ -4,5 +4,5 @@ study("Fixed: conditional plot and gradient", precision = 1)
 r = rsi(close, 14)
 upClose = close > open ? r : none
 
-plot(upClose, "RSI on up closes", #94d82d, width = 2, style = "lineWithMarkers")
-plot(r, "RSI 14", mix(#ff6b6b, #51cf66, clamp((r - 30) / 40, 0, 1)), width = 2)
+plot(upClose, "RSI on up closes", lime, width = 2, style = "lineWithMarkers")
+plot(r, "RSI 14", mix(red, green, clamp((r - 30) / 40, 0, 1)), width = 2)

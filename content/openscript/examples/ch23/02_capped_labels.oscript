@@ -6,8 +6,8 @@ keep = input(8, "Labels to keep", min = 1, max = 50)
 ph = pivotHigh(high, 5, 5)
 var tags: array<label> = []
 if not isNone(ph)
-    push(tags, draw.label(time[5], ph, text(ph, 0), color = #f76707, textColor = white, tooltip = "Swing high"))
+    push(tags, draw.label(time[5], ph, text(ph, 0), color = orange, textColor = white, tooltip = "Swing high"))
     if size(tags) > keep
         draw.delete(shift(tags))
 
-plot(ema(close, 50), "EMA 50", #5c940d, width = 2)
+plot(ema(close, 50), "EMA 50", lime, width = 2)

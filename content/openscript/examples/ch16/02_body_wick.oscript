@@ -7,6 +7,6 @@ wickShare = barRange > 0 ? lowerWick / barRange : none
 hammerLike = wickShare > 0.6
 
 if hammerLike
-    signal("W", color = #20c997, at = "below", shape = "triangleUp")
+    signal("W", color = teal, at = "below", shape = "triangleUp")
 
-plot(sma(close, 50), "SMA 50", #748ffc, width = 2)
+plot(sma(close, 50), "SMA 50", aqua, width = 2)

@@ -3,6 +3,6 @@ study("EMA versus RMA", overlay = true, precision = 2)
 
 len = input(20, "Length", min = 2, max = 200)
 
-plot(ema(close, len), "EMA", #ff6b6b, width = 2)
-plot(rma(close, len), "RMA", #339af0, width = 2)
-plot(sma(close, len), "SMA", #ced4da, width = 1)
+plot(ema(close, len), "EMA", red, width = 2)
+plot(rma(close, len), "RMA", aqua, width = 2)
+plot(sma(close, len), "SMA", silver, width = 1)

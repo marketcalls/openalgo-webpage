@@ -3,8 +3,8 @@ study("Gradient RSI", precision = 1, range = [0, 100])
 
 r = rsi(close, 14)
 weight = clamp((r - 30) / 40, 0, 1)
-tint = mix(#fa5252, #40c057, weight)
+tint = mix(red, lime, weight)
 
 plot(r, "RSI 14", tint, width = 3)
-level(70, "70", fade(#40c057, 40))
-level(30, "30", fade(#fa5252, 40))
+level(70, "70", fade(lime, 40))
+level(30, "30", fade(red, 40))

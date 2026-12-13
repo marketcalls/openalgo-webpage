@@ -4,5 +4,5 @@ study("Distance candles", overlay = true)
 dist = (close - sma(close, 50)) / sma(close, 50) * 100
 weight = clamp((dist + 4) / 8, 0, 1)
 
-barColor(mix(#f03e3e, #2b8a3e, weight))
-plot(sma(close, 50), "SMA 50", #ffec99, width = 2)
+barColor(mix(red, green, weight))
+plot(sma(close, 50), "SMA 50", yellow, width = 2)

@@ -9,6 +9,6 @@ lineW = input(2, "Line width", min = 1, max = 4)
 mid = ema(close, len)
 span = atr(atrLen) * mult
 
-plot(mid, "Mid", #be4bdb, width = lineW)
-plot(mid + span, "Upper", #3bc9db, width = lineW)
-plot(mid - span, "Lower", #3bc9db, width = lineW)
+plot(mid, "Mid", fuchsia, width = lineW)
+plot(mid + span, "Upper", aqua, width = lineW)
+plot(mid - span, "Lower", aqua, width = lineW)

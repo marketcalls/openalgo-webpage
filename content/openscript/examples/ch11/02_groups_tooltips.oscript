@@ -16,6 +16,6 @@ if since
     barsIn = barsIn + 1
 anchored = barsIn > 0 ? total / barsIn : none
 
-plot(since ? anchored : none, "Anchored average", #ae3ec9, width = 3)
-plot(ema(close, fastLen), "Fast", #ffa94d, width = 2)
-plot(ema(close, slowLen), "Slow", #4dabf7, width = 2)
+plot(since ? anchored : none, "Anchored average", fuchsia, width = 3)
+plot(ema(close, fastLen), "Fast", orange, width = 2)
+plot(ema(close, slowLen), "Slow", aqua, width = 2)

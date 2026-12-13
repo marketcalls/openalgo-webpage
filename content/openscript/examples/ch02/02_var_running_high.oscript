@@ -5,4 +5,4 @@ var bestClose = close
 if close > bestClose
     bestClose = close
 
-plot(bestClose, "Highest close so far", #fcc419, width = 2, style = "step")
+plot(bestClose, "Highest close so far", yellow, width = 2, style = "step")

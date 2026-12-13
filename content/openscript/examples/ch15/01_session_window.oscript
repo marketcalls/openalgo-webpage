@@ -4,5 +4,5 @@ study("Opening window", overlay = true)
 windowSpec = input("0915-1000", "Opening window")
 opening = chart.isIntraday and session.isIn(windowSpec)
 
-background(opening ? fade(#ffa94d, 80) : none)
-plot(ema(close, 20), "EMA 20", #3bc9db, width = 2)
+background(opening ? fade(orange, 80) : none)
+plot(ema(close, 20), "EMA 20", aqua, width = 2)

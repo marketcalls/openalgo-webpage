@@ -5,4 +5,4 @@ r = rsi(close, 14)
 if bar.isLast
     print("Last RSI " + text(r, 2))
 
-plot(r, "RSI 14", #3bc9db, width = 2)
+plot(r, "RSI 14", aqua, width = 2)

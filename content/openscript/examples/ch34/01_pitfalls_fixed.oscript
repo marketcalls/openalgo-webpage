@@ -7,8 +7,8 @@ isAbove = close > trendLine
 turnedUp = not bar.isFirst and isAbove and not isAbove[1]
 weekHigh = req.timeframe("1W", high)
 
-plot(trendLine, "SMA 50", #339af0, width = 2)
-plot(upOnly, "SMA 50 on up days", #ffd43b, width = 3, style = "lineWithMarkers")
-plot(weekHigh, "Last closed week high", #e64980, width = 2, style = "step")
+plot(trendLine, "SMA 50", aqua, width = 2)
+plot(upOnly, "SMA 50 on up days", yellow, width = 3, style = "lineWithMarkers")
+plot(weekHigh, "Last closed week high", pink, width = 2, style = "step")
 if turnedUp
-    signal("UP", color = #40c057, at = "below", shape = "triangleUp")
+    signal("UP", color = lime, at = "below", shape = "triangleUp")

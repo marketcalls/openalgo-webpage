@@ -8,11 +8,11 @@ mo = roc(close, 20)
 
 score = (close > e50 ? 1 : -1) + (e50 > e200 ? 1 : -1) + (r > 50 ? 1 : -1) + (mo > 0 ? 1 : -1)
 weight = (score + 4) / 8
-tint = mix(#e03131, #2f9e44, weight)
+tint = mix(red, green, weight)
 
 fast = plot(e50, "EMA 50", tint, width = 3)
-slow = plot(e200, "EMA 200", #ced4da, width = 2)
-fill(fast, slow, colorUp = #69db7c, colorDown = #ff8787, opacity = 0.15)
+slow = plot(e200, "EMA 200", silver, width = 2)
+fill(fast, slow, colorUp = lime, colorDown = pink, opacity = 0.15)
 barColor(tint)
 
 grid = table("Regime", 5, 2, position = "bottomRight", textColor = white, bgColor = fade(black, 20))

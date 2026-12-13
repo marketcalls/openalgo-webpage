@@ -3,8 +3,8 @@ study("Moving label", overlay = true, precision = 2)
 
 var tag: label = none
 if bar.isFirst
-    tag = draw.label(time, close, "", color = #1971c2, textColor = white)
+    tag = draw.label(time, close, "", color = blue, textColor = white)
 
 draw.setAt(tag, time, close)
 draw.setText(tag, "Close " + text(close, 1))
-plot(ema(close, 20), "EMA 20", #ff922b, width = 2)
+plot(ema(close, 20), "EMA 20", orange, width = 2)

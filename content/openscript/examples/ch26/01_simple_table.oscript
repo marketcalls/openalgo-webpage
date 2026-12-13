@@ -7,8 +7,8 @@ panel = table("Readings", 3, 2, position = "topRight", textColor = white, bgColo
 
 if bar.isLast
     cell(panel, 0, 0, "Close")
-    cell(panel, 0, 1, text(close, 1), textColor = #ffd43b)
+    cell(panel, 0, 1, text(close, 1), textColor = yellow)
     cell(panel, 1, 0, "RSI 14")
-    cell(panel, 1, 1, text(r14, 1), textColor = #74c0fc)
+    cell(panel, 1, 1, text(r14, 1), textColor = aqua)
     cell(panel, 2, 0, "ATR 14")
-    cell(panel, 2, 1, text(atr14, 1), textColor = #ff8787)
+    cell(panel, 2, 1, text(atr14, 1), textColor = red)

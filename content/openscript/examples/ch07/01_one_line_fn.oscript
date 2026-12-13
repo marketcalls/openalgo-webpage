@@ -6,5 +6,5 @@ fn limitTo(x, cap = 8.0) => clamp(x, -cap, cap)
 
 dist = limitTo(pctFrom(close, ema(close, 50)))
 
-plot(dist, "Distance %", dist >= 0 ? #0ca678 : #e8590c, width = 2, style = "histogram")
-level(0, "EMA 50", #868e96)
+plot(dist, "Distance %", dist >= 0 ? teal : orange, width = 2, style = "histogram")
+level(0, "EMA 50", gray)

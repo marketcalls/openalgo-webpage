@@ -7,5 +7,5 @@ toDate = input("2026-06-30", "To", kind = "time")
 inRange = time >= fromDate and time <= toDate
 isFriday = date.dayOfWeek(time) == 5
 
-background(inRange ? fade(#51cf66, 88) : none)
-barColor(isFriday ? #fcc419 : none)
+background(inRange ? fade(lime, 88) : none)
+barColor(isFriday ? yellow : none)

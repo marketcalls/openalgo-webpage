@@ -6,4 +6,4 @@ h = ema(high, 3)
 l = ema(low, 3)
 c = ema(close, 3)
 
-plotCandles(o, h, l, c, "Smoothed", colorUp = #20c997, colorDown = #e64980, wickColor = #adb5bd)
+plotCandles(o, h, l, c, "Smoothed", colorUp = teal, colorDown = pink, wickColor = silver)

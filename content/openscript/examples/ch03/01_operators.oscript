@@ -3,7 +3,7 @@ study("Daily change, percent", precision = 2)
 
 pct = (close - close[1]) / close[1] * 100
 inBand = pct > -0.5 and pct < 0.5
-tint = inBand ? #adb5bd : pct > 0 ? #20c997 : #f03e3e
+tint = inBand ? silver : pct > 0 ? teal : red
 
 plot(pct, "Change %", tint, width = 3, style = "histogram")
-level(0, "Zero", #868e96)
+level(0, "Zero", gray)

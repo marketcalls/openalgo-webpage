@@ -14,6 +14,6 @@ full = size(window) == len
 meanRet = full ? avg(window) : none
 devRet = full ? stdev(window) : none
 
-plot(meanRet, "Mean daily return %", #12b886, width = 2)
-plot(devRet, "Return deviation %", #fd7e14, width = 2)
-level(0, "Zero", #868e96)
+plot(meanRet, "Mean daily return %", teal, width = 2)
+plot(devRet, "Return deviation %", orange, width = 2)
+level(0, "Zero", gray)

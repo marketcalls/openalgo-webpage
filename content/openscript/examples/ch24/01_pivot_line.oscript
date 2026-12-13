@@ -15,8 +15,8 @@ if not isNone(pl)
     p2 = pl
     if not isNone(t1)
         if isNone(trendLine)
-            trendLine = draw.line(t1, p1, t2, p2, color = #15aabf, width = 2, extendRight = true)
+            trendLine = draw.line(t1, p1, t2, p2, color = aqua, width = 2, extendRight = true)
         else
             draw.setBounds(trendLine, t1, p1, t2, p2)
 
-plot(sma(close, 20), "SMA 20", #f06595, width = 2)
+plot(sma(close, 20), "SMA 20", pink, width = 2)

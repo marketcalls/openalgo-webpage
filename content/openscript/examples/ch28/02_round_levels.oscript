@@ -7,4 +7,4 @@ for lvl in levels
     if close > lvl
         below += 1
 
-plot(below, "Round levels below close", #be4bdb, width = 2, style = "step")
+plot(below, "Round levels below close", fuchsia, width = 2, style = "step")

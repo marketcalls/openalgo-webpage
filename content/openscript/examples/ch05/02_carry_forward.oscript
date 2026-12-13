@@ -6,4 +6,4 @@ var lastSwing: number = none
 if not isNone(ph)
     lastSwing = ph
 
-plot(lastSwing, "Last swing high", #f783ac, width = 2, style = "step")
+plot(lastSwing, "Last swing high", pink, width = 2, style = "step")

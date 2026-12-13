@@ -8,10 +8,10 @@ breakDown = close < lower and not (close[1] < lower[1])
 
 if breakUp
     alert("NIFTY closed above its 20-day high", id = "break-up", title = "20-day breakout")
-    signal("BO", color = #40c057, at = "below", shape = "arrowUp")
+    signal("BO", color = lime, at = "below", shape = "arrowUp")
 if breakDown
     alert("NIFTY closed below its 20-day low", id = "break-down", title = "20-day breakdown")
-    signal("BD", color = #fa5252, at = "above", shape = "arrowDown")
+    signal("BD", color = red, at = "above", shape = "arrowDown")
 
-plot(upper, "20-day high", #8ce99a, width = 2, style = "step")
-plot(lower, "20-day low", #ffa8a8, width = 2, style = "step")
+plot(upper, "20-day high", green, width = 2, style = "step")
+plot(lower, "20-day low", pink, width = 2, style = "step")

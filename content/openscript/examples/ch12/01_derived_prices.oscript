@@ -1,7 +1,7 @@
 version 1
 study("Derived prices", overlay = true, precision = 2)
 
-plot(ema(hl2, 10), "HL2", #ff8787, width = 2)
-plot(ema(hlc3, 10), "HLC3", #ffd43b, width = 2)
-plot(ema(ohlc4, 10), "OHLC4", #69db7c, width = 2)
-plot(ema(hlcc4, 10), "HLCC4", #748ffc, width = 2)
+plot(ema(hl2, 10), "HL2", red, width = 2)
+plot(ema(hlc3, 10), "HLC3", yellow, width = 2)
+plot(ema(ohlc4, 10), "OHLC4", lime, width = 2)
+plot(ema(hlcc4, 10), "HLCC4", aqua, width = 2)

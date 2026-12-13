@@ -1,4 +1,4 @@
 version 1
 study("NIFTY 20-day EMA", overlay = true, precision = 2)
 
-plot(ema(close, 20), "EMA 20", #ff922b, width = 2)
+plot(ema(close, 20), "EMA 20", orange, width = 2)

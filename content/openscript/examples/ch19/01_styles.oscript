@@ -4,6 +4,6 @@ study("Plot styles", precision = 2)
 m = macd(close)
 hist = m[2]
 
-plot(hist, "Histogram", hist >= 0 ? #63e6be : #ff8787, style = "histogram")
-plot(m[0], "MACD", #4263eb, width = 2)
-plot(m[1], "Signal", #f76707, width = 2, style = "step")
+plot(hist, "Histogram", hist >= 0 ? teal : red, style = "histogram")
+plot(m[0], "MACD", aqua, width = 2)
+plot(m[1], "Signal", orange, width = 2, style = "step")

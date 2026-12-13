@@ -4,7 +4,7 @@ study("Bar state", overlay = true)
 recent = bar.index >= bar.count - 20
 
 if bar.isLast
-    draw.label(time, high, "Bar " + text(bar.index) + ", the newest", color = #5c7cfa, textColor = white)
+    draw.label(time, high, "Bar " + text(bar.index) + ", the newest", color = blue, textColor = white)
 
-plot(sma(close, 20), "SMA 20", #f59f00, width = 2)
-background(recent ? fade(#e64980, 85) : none)
+plot(sma(close, 20), "SMA 20", orange, width = 2)
+background(recent ? fade(pink, 85) : none)

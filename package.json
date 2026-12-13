@@ -1,6 +1,6 @@
 {
   "name": "openalgo-webpage",
-  "version": "2.0.4.1",
+  "version": "2.0.4.2",
   "private": true,
   "scripts": {
     "gen:python": "node scripts/gen-python-content.mjs",

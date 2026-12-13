@@ -4,5 +4,5 @@ study("Bar loop", overlay = true)
 var bars = 0
 bars += 1
 
-plot(sma(close, 50), "SMA 50", #4dabf7, width = 2)
-background(bars % 50 == 0 ? fade(#da77f2, 75) : none)
+plot(sma(close, 50), "SMA 50", aqua, width = 2)
+background(bars % 50 == 0 ? fade(fuchsia, 75) : none)

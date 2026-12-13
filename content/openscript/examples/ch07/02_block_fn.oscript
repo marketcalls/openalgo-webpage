@@ -9,7 +9,7 @@ fn zScore(src, len) =>
 shortZ = zScore(close, 20)
 longZ = zScore(close, 100)
 
-plot(shortZ, "Z 20", #22b8cf, width = 2)
-plot(longZ, "Z 100", #f06595, width = 2)
-level(2, "+2", #adb5bd)
-level(-2, "-2", #adb5bd)
+plot(shortZ, "Z 20", aqua, width = 2)
+plot(longZ, "Z 100", pink, width = 2)
+level(2, "+2", silver)
+level(-2, "-2", silver)

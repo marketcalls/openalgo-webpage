@@ -4,5 +4,5 @@ study("Body versus yesterday", precision = 2)
 body = abs(close - open)
 bigger = body > body[1]
 
-plot(body, "Body", bigger ? #15aabf : fade(#15aabf, 60), width = 2, style = "column")
-plot(body[1], "Yesterday's body", #e64980, width = 2)
+plot(body, "Body", bigger ? aqua : fade(aqua, 60), width = 2, style = "column")
+plot(body[1], "Yesterday's body", pink, width = 2)
