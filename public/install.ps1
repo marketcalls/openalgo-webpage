@@ -6,9 +6,10 @@
 # policy does not block it: iex runs text, and the script itself only runs
 # programs (git, uv, python), never .ps1 files.
 #
-# The first run installs OpenAlgo in the folder you run the command from, and
-# starts it. If that folder is empty, OpenAlgo goes straight into it. If it
-# already has other files, OpenAlgo goes into an openalgo folder inside it.
+# The first run installs OpenAlgo into an openalgo folder inside the folder
+# you run the command from, and starts it. Run the command from inside an
+# existing OpenAlgo install, or from the folder that contains one, to update
+# that install instead.
 # Run the same command again from that folder to update: it backs up your
 # databases, downloads the latest code, updates the Python packages, upgrades
 # the databases and starts OpenAlgo again. Your .env file and your databases
@@ -134,14 +135,6 @@
             (Test-Path -LiteralPath (Join-Path $Path 'upgrade'))
     }
 
-    function Test-OaDirEmpty([string]$Path) {
-        if (-not (Test-Path -LiteralPath $Path)) {
-            return $false
-        }
-        $item = Get-ChildItem -LiteralPath $Path -Force -ErrorAction SilentlyContinue | Select-Object -First 1
-        return -not $item
-    }
-
     function Select-OaMode {
         $here = (Get-Location).ProviderPath
         if ($here.Length -gt 3) {
@@ -154,9 +147,6 @@
             }
             elseif (Test-OaOpenAlgoDir (Join-Path $here 'openalgo')) {
                 $dir = Join-Path $here 'openalgo'
-            }
-            elseif (Test-OaDirEmpty $here) {
-                $dir = $here
             }
             else {
                 $dir = Join-Path $here 'openalgo'
