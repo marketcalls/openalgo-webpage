@@ -35,6 +35,13 @@ export function Footer() {
             {t('footer.privacy')}
           </a>
           <span className="hidden md:inline text-outline-variant">|</span>
+          <a
+            href="/licensing"
+            className="font-medium text-on-surface transition-colors hover:text-on-surface-variant"
+          >
+            {t('footer.licensing')}
+          </a>
+          <span className="hidden md:inline text-outline-variant">|</span>
           <span className="rounded-full border px-3 py-1 font-label text-label-md text-on-surface-variant">
             v2.0.4.2
           </span>

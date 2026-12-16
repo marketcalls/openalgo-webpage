@@ -19,6 +19,7 @@ const dict = {
   // Footer
   'footer.tagline': 'સૌ માટે ઓપન સોર્સ અલ્ગો પ્લેટફોર્મ',
   'footer.privacy': 'પ્રાઇવસી પોલિસી',
+  'footer.licensing': "લાઇસન્સિંગ",
   'footer.copyright': 'કૉપિરાઇટ',
 
   // Hero

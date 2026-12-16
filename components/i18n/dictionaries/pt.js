@@ -17,6 +17,7 @@ const dict = {
 
   'footer.tagline': 'Plataforma de algo trading open source para todos',
   'footer.privacy': 'Política de Privacidade',
+  'footer.licensing': "Licenciamento",
   'footer.copyright': 'Copyright',
 
   'hero.h1a': 'Sua plataforma pessoal',

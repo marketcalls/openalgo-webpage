@@ -17,6 +17,7 @@ const dict = {
 
   'footer.tagline': 'Открытая платформа для алготрейдинга - для всех',
   'footer.privacy': 'Политика конфиденциальности',
+  'footer.licensing': "Лицензирование",
   'footer.copyright': 'Авторские права',
 
   'hero.h1a': 'Ваша личная',

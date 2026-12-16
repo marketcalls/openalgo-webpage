@@ -21,6 +21,7 @@ const en = {
   // Footer
   'footer.tagline': 'Open source algo platform for everyone',
   'footer.privacy': 'Privacy Policy',
+  'footer.licensing': "Licensing",
   'footer.copyright': 'Copyright',
 
   // Hero

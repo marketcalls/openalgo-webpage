@@ -17,6 +17,7 @@ const dict = {
 
   'footer.tagline': 'ସମସ୍ତଙ୍କ ପାଇଁ ଓପନ୍ ସୋର୍ସ ଆଲଗୋ ପ୍ଲାଟଫର୍ମ',
   'footer.privacy': 'ଗୋପନୀୟତା ନୀତି',
+  'footer.licensing': "ଲାଇସେନ୍ସିଂ",
   'footer.copyright': 'କପିରାଇଟ୍',
 
   'hero.h1a': 'ଆପଣଙ୍କ ନିଜସ୍ୱ',

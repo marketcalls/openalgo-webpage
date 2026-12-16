@@ -17,6 +17,7 @@ const dict = {
 
   'footer.tagline': 'منصة تداول خوارزمي مفتوحة المصدر للجميع',
   'footer.privacy': 'سياسة الخصوصية',
+  'footer.licensing': "الترخيص",
   'footer.copyright': 'حقوق النشر',
 
   'hero.h1a': 'منصتك الشخصية',

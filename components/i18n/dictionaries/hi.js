@@ -19,6 +19,7 @@ const dict = {
   // Footer
   'footer.tagline': 'सबके लिए ओपन सोर्स एल्गो प्लेटफ़ॉर्म',
   'footer.privacy': 'प्राइवेसी पॉलिसी',
+  'footer.licensing': "लाइसेंसिंग",
   'footer.copyright': 'कॉपीराइट',
 
   // Hero

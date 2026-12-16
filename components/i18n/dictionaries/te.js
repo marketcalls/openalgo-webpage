@@ -19,6 +19,7 @@ const dict = {
   // Footer
   'footer.tagline': 'అందరి కోసం ఓపెన్ సోర్స్ అల్గో ప్లాట్‌ఫారమ్',
   'footer.privacy': 'ప్రైవసీ పాలసీ',
+  'footer.licensing': "లైసెన్సింగ్",
   'footer.copyright': 'కాపీరైట్',
 
   // Hero

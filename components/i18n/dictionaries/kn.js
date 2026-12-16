@@ -19,6 +19,7 @@ const dict = {
   // Footer
   'footer.tagline': 'ಎಲ್ಲರಿಗಾಗಿ ಇರುವ ಓಪನ್ ಸೋರ್ಸ್ ಅಲ್ಗೋ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್',
   'footer.privacy': 'ಗೌಪ್ಯತಾ ನೀತಿ',
+  'footer.licensing': "ಪರವಾನಗಿ",
   'footer.copyright': 'ಕಾಪಿರೈಟ್',
 
   // Hero

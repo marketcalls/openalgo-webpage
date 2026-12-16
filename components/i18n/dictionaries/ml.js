@@ -19,6 +19,7 @@ const dict = {
   // Footer
   'footer.tagline': 'എല്ലാവർക്കുമുള്ള ഓപ്പൺ സോഴ്സ് അൽഗോ പ്ലാറ്റ്ഫോം',
   'footer.privacy': 'സ്വകാര്യതാ നയം',
+  'footer.licensing': "ലൈസൻസിംഗ്",
   'footer.copyright': 'പകർപ്പവകാശം',
 
   // Hero

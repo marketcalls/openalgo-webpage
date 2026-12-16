@@ -17,6 +17,7 @@ const dict = {
 
   'footer.tagline': 'سب کے لیے اوپن سورس الگو ٹریڈنگ پلیٹ فارم',
   'footer.privacy': 'پرائیویسی پالیسی',
+  'footer.licensing': "لائسنسنگ",
   'footer.copyright': 'کاپی رائٹ',
 
   'hero.h1a': 'آپ کا ذاتی',
