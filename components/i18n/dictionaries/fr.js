@@ -300,7 +300,8 @@ const dict = {
   // Privacy policy page
   'priv.title': "Politique de confidentialité",
   'priv.subtitle': "Votre confidentialité est absolue - nous ne collectons rien",
-  'priv.updated': "Dernière mise à jour : décembre 2026",
+  'priv.updated': "Dernière mise à jour : 16 décembre 2026",
+  'priv.company': "OpenAlgo fait partie de l'Openflare Technologies Ecosystem, créé par Rajandran R et développé et maintenu par Openflare Technologies.",
   'priv.zero.title': "Politique de collecte de données zéro",
   'priv.zero.body': "OpenAlgo et le portail web OpenAlgo ne collectent, ne stockent, ne transmettent ni ne traitent aucune donnée utilisateur, quelle qu'elle soit. Il n'y a ni analytics, ni télémétrie, ni cookies de suivi, ni surveillance du comportement des utilisateurs, ni aucune collecte de données de quelque nature que ce soit.",
   'priv.dont.title': "Ce que nous NE collectons PAS",
@@ -344,6 +345,7 @@ const dict = {
   'priv.contact.title': "Contact",
   'priv.contact.intro': "Pour toute question concernant cette politique de confidentialité ou les pratiques d'OpenAlgo en la matière :",
   'priv.contact.discord': "Rejoignez notre communauté",
+  'priv.contact.company': "Société :",
   'priv.contact.email': "E-mail :",
   'priv.footer.title': "La confidentialité avant tout, toujours",
   'priv.footer.body': "OpenAlgo considère que vos données de trading n'appartiennent qu'à vous. Nous ne transigerons jamais sur la confidentialité.",

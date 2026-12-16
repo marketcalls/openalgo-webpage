@@ -313,7 +313,8 @@ const dict = {
   // Privacy policy page
   'priv.title': 'ప్రైవసీ పాలసీ',
   'priv.subtitle': 'మీ ప్రైవసీ సంపూర్ణం - మేము ఏమీ సేకరించము',
-  'priv.updated': 'చివరిసారి అప్‌డేట్ చేసింది: డిసెంబర్ 2026',
+  'priv.updated': 'చివరిసారి అప్‌డేట్ చేసింది: 16 డిసెంబర్ 2026',
+  'priv.company': 'OpenAlgo అనేది Openflare Technologies Ecosystem లో భాగం; దీన్ని Rajandran R సృష్టించారు మరియు Openflare Technologies అభివృద్ధి చేసి నిర్వహిస్తోంది.',
   'priv.zero.title': 'సున్నా డేటా సేకరణ విధానం',
   'priv.zero.body': 'OpenAlgo, OpenAlgo వెబ్ పోర్టల్ ఏ విధమైన వినియోగదారు డేటాను సేకరించవు, నిల్వ చేయవు, ప్రసారం చేయవు, ప్రాసెస్ చేయవు. అనలిటిక్స్ లేదు, టెలిమెట్రీ లేదు, ట్రాకింగ్ కుకీలు లేవు, వినియోగదారు ప్రవర్తన మానిటరింగ్ లేదు, ఎలాంటి డేటా సేకరణ లేదు.',
   'priv.dont.title': 'మేము ఏమి సేకరించము',
@@ -357,6 +358,7 @@ const dict = {
   'priv.contact.title': 'సంప్రదించండి',
   'priv.contact.intro': 'ఈ ప్రైవసీ పాలసీ గురించి లేదా OpenAlgo ప్రైవసీ పద్ధతుల గురించి ప్రశ్నల కోసం:',
   'priv.contact.discord': 'మా కమ్యూనిటీలో చేరండి',
+  'priv.contact.company': 'కంపెనీ:',
   'priv.contact.email': 'ఇమెయిల్:',
   'priv.footer.title': 'ఎప్పుడూ ప్రైవసీకే ప్రాధాన్యం',
   'priv.footer.body': 'మీ ట్రేడింగ్ డేటా కేవలం మీదేనని OpenAlgo నమ్ముతుంది. ప్రైవసీ విషయంలో మేము ఎప్పుడూ రాజీ పడము.',

@@ -20,6 +20,10 @@ export default function PrivacyPolicy() {
           {t('priv.subtitle')}
         </p>
         <p className="font-label text-label-md text-on-surface-variant mt-3">{t('priv.updated')}</p>
+        <p className="text-on-surface-variant mt-3 max-w-2xl mx-auto leading-relaxed">
+          {t('priv.company')}{' '}
+          <a href="https://openflare.in" className="text-primary hover:underline" target="_blank" rel="noopener noreferrer">openflare.in</a>
+        </p>
       </div>
 
       <div className="rounded-xl p-7 mb-10 ghost-border" style={{ background: 'hsl(var(--tertiary-container))' }}>
@@ -171,6 +175,10 @@ export default function PrivacyPolicy() {
             {t('priv.contact.intro')}
           </p>
           <ul className="space-y-2 text-on-surface-variant">
+            <li className="flex items-start gap-3">
+              <span className="w-1.5 h-1.5 rounded-full bg-primary mt-2 shrink-0" />
+              <span>{t('priv.contact.company')} <a href="https://openflare.in" className="text-primary hover:underline" target="_blank" rel="noopener noreferrer">Openflare Technologies</a></span>
+            </li>
             <li className="flex items-start gap-3">
               <span className="w-1.5 h-1.5 rounded-full bg-primary mt-2 shrink-0" />
               <span>GitHub: <a href="https://github.com/marketcalls/openalgo" className="text-primary hover:underline">github.com/marketcalls/openalgo</a></span>

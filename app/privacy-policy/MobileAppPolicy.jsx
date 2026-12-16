@@ -56,7 +56,7 @@ export default function MobileAppPolicy() {
 
       <P>
         This part of the policy covers the OpenAlgo Mobile app for Android (package {code('in.openalgo.mobile')}),
-        published by the OpenAlgo project (openalgo.in), from Google Play and from GitHub Releases. In it, “we” means
+        published by Openflare Technologies (<a href="https://openflare.in" className="text-primary hover:underline" target="_blank" rel="noopener noreferrer">openflare.in</a>), from Google Play and from GitHub Releases. In it, “we” means
         that publisher, and “your server” means the OpenAlgo server whose address you enter in the app, including its
         live feed address.
       </P>
