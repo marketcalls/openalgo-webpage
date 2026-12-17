@@ -1,10 +1,6 @@
-import { withOg } from "@/lib/og"
-import { metadata as section } from "./metadata"
-
-// The page is a client component, which cannot export metadata, so this
-// server layout carries it: without it the section showed the home page's
-// title, description and image when shared.
-export const metadata = withOg(section, "features", "/features")
+// The page is a client component (it follows the language switcher), so this server
+// layout carries the metadata.
+export { metadata } from "./metadata"
 
 export default function Layout({ children }) {
   return children
