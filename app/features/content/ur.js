@@ -3,13 +3,13 @@ const content = {
  "meta": {
   "title": "خصوصیات",
   "subtitle": "OpenAlgo کے اندر سب کچھ، ایک مکمل ٹریڈنگ ایکو سسٹم",
-  "intro": "OpenAlgo ٹریڈرز اور انویسٹرز کے لیے ایک مفت، اوپن سورس، اور سیلف ہوسٹڈ مکمل ٹریڈنگ ایکو سسٹم ہے۔ چارٹ دیکھیں، آپشنز کا تجزیہ کریں، آئیڈیاز ٹیسٹ کریں، اسٹریٹیجیز چلائیں، 39 broker plugins کے ذریعے آرڈرز آٹومیٹ کریں، اور AI agent سے سوال پوچھیں، یہ سب کچھ آپ کے اپنے سرور سے۔ اہم خصوصیات پہلے دی گئی ہیں؛ چھوٹی اور پاور یوزر خصوصیات نیچے درج ہیں۔",
+  "intro": "OpenAlgo ٹریڈرز اور انویسٹرز کے لیے ایک مفت، اوپن سورس، اور سیلف ہوسٹڈ مکمل ٹریڈنگ ایکو سسٹم ہے۔ چارٹ دیکھیں، آپشنز کا تجزیہ کریں، آئیڈیاز ٹیسٹ کریں، اسٹریٹیجیز چلائیں، 40 broker plugins کے ذریعے آرڈرز آٹومیٹ کریں، اور AI agent سے سوال پوچھیں، یہ سب کچھ آپ کے اپنے سرور سے۔ اہم خصوصیات پہلے دی گئی ہیں؛ چھوٹی اور پاور یوزر خصوصیات نیچے درج ہیں۔",
   "updated": "OpenAlgo 2.0.4.2 کو کور کرتا ہے، جو 13 December 2026 کو ریلیز ہوا",
   "company": "OpenAlgo Openflare Technologies Ecosystem کا حصہ ہے، جسے Rajandran R نے بنایا ہے اور Openflare Technologies کے ذریعہ ڈیولپ اور برقرار رکھا جاتا ہے۔"
  },
  "stats": [
   {
-   "value": "39",
+   "value": "40",
    "label": "Broker plugins"
   },
   {
@@ -163,8 +163,8 @@ const content = {
       },
       {
        "id": "unified-api",
-       "title": "39 Broker Plugins کے لیے ایک API",
-       "desc": "ایک REST API اور ایک WebSocket فیڈ ایک عام سمبل فارمیٹ کے ساتھ 39 broker plugins پر کام کرتی ہے۔ اپنا آرڈر لاجک ایک بار لکھیں اور کوڈ کو دوبارہ لکھے بغیر بروکرز سوئچ کریں۔"
+       "title": "40 Broker Plugins کے لیے ایک API",
+       "desc": "ایک REST API اور ایک WebSocket فیڈ ایک عام سمبل فارمیٹ کے ساتھ 40 broker plugins پر کام کرتی ہے۔ اپنا آرڈر لاجک ایک بار لکھیں اور کوڈ کو دوبارہ لکھے بغیر بروکرز سوئچ کریں۔"
       },
       {
        "id": "companion-apps",
@@ -393,7 +393,7 @@ const content = {
       {
        "id": "leverage",
        "title": "کرپٹو کے لیے لیوریج سیٹنگز",
-       "desc": "Leverage صفحہ سے کرپٹو بروکرز جیسے Delta Exchange کے لیے لیوریج سیٹ کریں۔"
+       "desc": "Leverage صفحہ سے کرپٹو بروکرز جیسے Delta Exchange اور CoinDCX کے لیے لیوریج سیٹ کریں۔"
       }
      ]
     },
@@ -905,7 +905,7 @@ const content = {
       {
        "id": "new-brokers",
        "title": "نئے اور اپ گریڈ شدہ بروکرز",
-       "desc": "Rupeezy، Sahi اور Nuvama پچھلے دو مہینوں میں شامل ہوئے، Pocketful کو اس کی نئی API پر دوبارہ بنایا گیا، اور INDmoney کو MCX، GTT آرڈرز، آرڈر اپڈیٹس اور ایک لائیو آپشن چین حاصل ہوا۔"
+       "desc": "CoinDCX کرپٹو بروکر کے طور پر شامل ہوا۔ Rupeezy، Sahi اور Nuvama پچھلے دو مہینوں میں شامل ہوئے، Pocketful کو اس کی نئی API پر دوبارہ بنایا گیا، اور INDmoney کو MCX، GTT آرڈرز، آرڈر اپڈیٹس اور ایک لائیو آپشن چین حاصل ہوا۔"
       },
       {
        "id": "order-updates",
@@ -925,7 +925,7 @@ const content = {
       {
        "id": "crypto-broker",
        "title": "کرپٹو ڈیریویٹوز",
-       "desc": "Delta Exchange اسی API، چارٹس اور اسٹریٹجیز میں کرپٹو ڈیریویٹوز لاتا ہے۔"
+       "desc": "Delta Exchange اور CoinDCX اسی API، چارٹس اور اسٹریٹجیز میں کرپٹو اسپاٹ اور ڈیریویٹوز لاتے ہیں۔"
       }
      ]
     }
@@ -1221,14 +1221,15 @@ const content = {
   }
  ],
  "brokerList": {
-  "title": "تمام 39 بروکر پلگ انز",
+  "title": "تمام 40 بروکر پلگ انز",
   "items": [
    "5paisa",
    "5paisa XTS",
    "AliceBlue",
    "Angel One",
    "Arrow",
-   "Compositedge",
+      "CoinDCX",
+"Compositedge",
    "Definedge",
    "Delta Exchange",
    "Dhan",

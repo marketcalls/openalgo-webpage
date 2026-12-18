@@ -26,6 +26,7 @@ const brokers = [
   "Aliceblue",
   "Angel One",
   "Arrow",
+  "CoinDCX",
   "Compositedge (XTS)",
   "Definedge Securities",
   "Delta Exchange",

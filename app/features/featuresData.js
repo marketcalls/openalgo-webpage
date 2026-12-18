@@ -23,7 +23,7 @@ export const newItems = new Set([
   // Ecosystem
   "desktop", "desktop-ngrok", "mobile", "tv", "device-signin", "connected-devices", "chart-sync",
   "device-watchlists", "download-page", "python-sdk", "sdk-backtest-detail", "sdk-live", "mt5-nt8",
-  "chrome", "remote-mcp", "alerts-page", "slack-discord", "broker-setup", "new-brokers",
+  "chrome", "remote-mcp", "alerts-page", "slack-discord", "broker-setup", "new-brokers", "crypto-broker",
   "order-updates", "fyers-plans",
   // Utilities
   "history", "master-contract", "instruments-api", "calendar", "feed-quality", "latency",

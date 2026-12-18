@@ -3,13 +3,13 @@ const content = {
  "meta": {
   "title": "Funcionalidades",
   "subtitle": "Todo lo que incluye OpenAlgo, un ecosistema de trading completo",
-  "intro": "OpenAlgo es un ecosistema de trading completo gratuito, de código abierto y autoalojado para traders e inversores. Grafique, analice opciones, pruebe ideas, ejecute estrategias, automatice órdenes en 39 plugins de brokers y consulte a un agente de AI, todo desde su propio servidor. Las funcionalidades principales aparecen primero; las características secundarias y para usuarios avanzados se enumeran más abajo.",
+  "intro": "OpenAlgo es un ecosistema de trading completo gratuito, de código abierto y autoalojado para traders e inversores. Grafique, analice opciones, pruebe ideas, ejecute estrategias, automatice órdenes en 40 plugins de brokers y consulte a un agente de AI, todo desde su propio servidor. Las funcionalidades principales aparecen primero; las características secundarias y para usuarios avanzados se enumeran más abajo.",
   "updated": "Cubre OpenAlgo 2.0.4.2, lanzado el 13 de diciembre de 2026",
   "company": "OpenAlgo forma parte del Openflare Technologies Ecosystem, creado por Rajandran R y desarrollado y mantenido por Openflare Technologies."
  },
  "stats": [
   {
-   "value": "39",
+   "value": "40",
    "label": "Plugins de brokers"
   },
   {
@@ -163,8 +163,8 @@ const content = {
       },
       {
        "id": "unified-api",
-       "title": "Una sola API para 39 plugins de brokers",
-       "desc": "Una sola REST API y una sola fuente de WebSocket funcionan en 39 plugins de brokers, con un formato de símbolo común. Escriba su lógica de órdenes una vez y cambie de broker sin reescribir código."
+       "title": "Una sola API para 40 plugins de brokers",
+       "desc": "Una sola REST API y una sola fuente de WebSocket funcionan en 40 plugins de brokers, con un formato de símbolo común. Escriba su lógica de órdenes una vez y cambie de broker sin reescribir código."
       },
       {
        "id": "companion-apps",
@@ -393,7 +393,7 @@ const content = {
       {
        "id": "leverage",
        "title": "Ajustes de apalancamiento para cripto",
-       "desc": "Configure el apalancamiento para brokers de criptomonedas como Delta Exchange desde la página Leverage."
+       "desc": "Configure el apalancamiento para brokers de criptomonedas como Delta Exchange y CoinDCX desde la página Leverage."
       }
      ]
     },
@@ -905,7 +905,7 @@ const content = {
       {
        "id": "new-brokers",
        "title": "Brokers nuevos y actualizados",
-       "desc": "Rupeezy, Sahi y Nuvama se unieron en los últimos dos meses, Pocketful se reconstruyó sobre su nueva API, e INDmoney incorporó MCX, órdenes GTT, actualizaciones de órdenes y cadena de opciones en vivo."
+       "desc": "CoinDCX se unió como broker de criptomonedas. Rupeezy, Sahi y Nuvama se unieron en los últimos dos meses, Pocketful se reconstruyó sobre su nueva API, e INDmoney incorporó MCX, órdenes GTT, actualizaciones de órdenes y cadena de opciones en vivo."
       },
       {
        "id": "order-updates",
@@ -925,7 +925,7 @@ const content = {
       {
        "id": "crypto-broker",
        "title": "Derivados de criptomonedas",
-       "desc": "Delta Exchange incorpora derivados de criptomonedas a la misma API, gráficos y estrategias."
+       "desc": "Delta Exchange y CoinDCX incorporan el mercado spot y los derivados de criptomonedas a la misma API, gráficos y estrategias."
       }
      ]
     }
@@ -1221,14 +1221,15 @@ const content = {
   }
  ],
  "brokerList": {
-  "title": "Los 39 plugins de brokers",
+  "title": "Los 40 plugins de brokers",
   "items": [
    "5paisa",
    "5paisa XTS",
    "AliceBlue",
    "Angel One",
    "Arrow",
-   "Compositedge",
+      "CoinDCX",
+"Compositedge",
    "Definedge",
    "Delta Exchange",
    "Dhan",

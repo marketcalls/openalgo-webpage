@@ -3,13 +3,13 @@ const content = {
  "meta": {
   "title": "Recursos",
   "subtitle": "Tudo dentro do OpenAlgo, um ecossistema de trading completo",
-  "intro": "O OpenAlgo é um ecossistema de trading completo, gratuito, de código aberto e auto-hospedado para traders e investidores. Crie gráficos, analise opções, teste ideias, execute estratégias, automatize ordens em 39 plugins de corretoras e consulte um agente de AI, tudo a partir do seu próprio servidor. Os recursos principais vêm primeiro; os recursos menores e para usuários avançados estão listados mais abaixo.",
+  "intro": "O OpenAlgo é um ecossistema de trading completo, gratuito, de código aberto e auto-hospedado para traders e investidores. Crie gráficos, analise opções, teste ideias, execute estratégias, automatize ordens em 40 plugins de corretoras e consulte um agente de AI, tudo a partir do seu próprio servidor. Os recursos principais vêm primeiro; os recursos menores e para usuários avançados estão listados mais abaixo.",
   "updated": "Cobre o OpenAlgo 2.0.4.2, lançado em 13 de dezembro de 2026",
   "company": "O OpenAlgo faz parte do Openflare Technologies Ecosystem, criado por Rajandran R e desenvolvido e mantido pela Openflare Technologies."
  },
  "stats": [
   {
-   "value": "39",
+   "value": "40",
    "label": "Plugins de corretoras"
   },
   {
@@ -163,8 +163,8 @@ const content = {
       },
       {
        "id": "unified-api",
-       "title": "Uma Única API para 39 Plugins de Corretoras",
-       "desc": "Uma API REST e um feed WebSocket funcionam em 39 plugins de corretoras, com um formato de símbolo comum. Escreva sua lógica de ordens uma vez e troque de corretora sem reescrever o código."
+       "title": "Uma Única API para 40 Plugins de Corretoras",
+       "desc": "Uma API REST e um feed WebSocket funcionam em 40 plugins de corretoras, com um formato de símbolo comum. Escreva sua lógica de ordens uma vez e troque de corretora sem reescrever o código."
       },
       {
        "id": "companion-apps",
@@ -393,7 +393,7 @@ const content = {
       {
        "id": "leverage",
        "title": "Configurações de Alavancagem para Cripto",
-       "desc": "Defina a alavancagem para corretoras de criptomoedas, como a Delta Exchange, na página Alavancagem."
+       "desc": "Defina a alavancagem para corretoras de criptomoedas, como a Delta Exchange e a CoinDCX, na página Alavancagem."
       }
      ]
     },
@@ -905,7 +905,7 @@ const content = {
       {
        "id": "new-brokers",
        "title": "Corretoras Novas e Atualizadas",
-       "desc": "Rupeezy, Sahi e Nuvama foram adicionadas nos últimos dois meses, a Pocketful foi reformulada com sua nova API, e a INDmoney ganhou suporte a MCX, ordens GTT, atualizações de ordens e cadeia de opções ao vivo."
+       "desc": "A CoinDCX foi adicionada como corretora de criptomoedas. Rupeezy, Sahi e Nuvama foram adicionadas nos últimos dois meses, a Pocketful foi reformulada com sua nova API, e a INDmoney ganhou suporte a MCX, ordens GTT, atualizações de ordens e cadeia de opções ao vivo."
       },
       {
        "id": "order-updates",
@@ -925,7 +925,7 @@ const content = {
       {
        "id": "crypto-broker",
        "title": "Derivativos de Criptomoedas",
-       "desc": "A Delta Exchange traz derivativos de criptomoedas para a mesma API, gráficos e estratégias."
+       "desc": "A Delta Exchange e a CoinDCX trazem o mercado spot e os derivativos de criptomoedas para a mesma API, gráficos e estratégias."
       }
      ]
     }
@@ -1221,14 +1221,15 @@ const content = {
   }
  ],
  "brokerList": {
-  "title": "Os 39 plugins de corretoras",
+  "title": "Os 40 plugins de corretoras",
   "items": [
    "5paisa",
    "5paisa XTS",
    "AliceBlue",
    "Angel One",
    "Arrow",
-   "Compositedge",
+      "CoinDCX",
+"Compositedge",
    "Definedge",
    "Delta Exchange",
    "Dhan",

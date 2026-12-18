@@ -3,13 +3,13 @@ const content = {
  "meta": {
   "title": "Fonctionnalités",
   "subtitle": "Tout ce que contient OpenAlgo, un écosystème de trading complet",
-  "intro": "OpenAlgo est un écosystème de trading complet, gratuit, open-source et hébergé par vos soins, conçu pour les traders et les investisseurs. Analysez les graphiques, étudiez les options, testez vos idées, exécutez des stratégies, automatisez vos ordres sur 39 plugins de courtiers et sollicitez un agent AI, le tout depuis votre propre serveur. Les fonctionnalités principales figurent en premier ; les fonctionnalités secondaires et avancées sont répertoriées plus bas.",
+  "intro": "OpenAlgo est un écosystème de trading complet, gratuit, open-source et hébergé par vos soins, conçu pour les traders et les investisseurs. Analysez les graphiques, étudiez les options, testez vos idées, exécutez des stratégies, automatisez vos ordres sur 40 plugins de courtiers et sollicitez un agent AI, le tout depuis votre propre serveur. Les fonctionnalités principales figurent en premier ; les fonctionnalités secondaires et avancées sont répertoriées plus bas.",
   "updated": "Couvre OpenAlgo 2.0.4.2, publié le 13 décembre 2026",
   "company": "OpenAlgo fait partie de l'Openflare Technologies Ecosystem, créé par Rajandran R, développé et maintenu par Openflare Technologies."
  },
  "stats": [
   {
-   "value": "39",
+   "value": "40",
    "label": "Plugins de courtiers"
   },
   {
@@ -163,8 +163,8 @@ const content = {
       },
       {
        "id": "unified-api",
-       "title": "Une API Unique pour 39 Plugins de Courtiers",
-       "desc": "Une API REST unique et un flux WebSocket fonctionnent sur 39 plugins de courtiers, avec un format de symbole commun. Rédigez votre logique d'ordre une seule fois et changez de courtier sans réécrire votre code."
+       "title": "Une API Unique pour 40 Plugins de Courtiers",
+       "desc": "Une API REST unique et un flux WebSocket fonctionnent sur 40 plugins de courtiers, avec un format de symbole commun. Rédigez votre logique d'ordre une seule fois et changez de courtier sans réécrire votre code."
       },
       {
        "id": "companion-apps",
@@ -393,7 +393,7 @@ const content = {
       {
        "id": "leverage",
        "title": "Paramètres de levier pour Crypto",
-       "desc": "Définissez le levier pour les courtiers crypto tels que Delta Exchange depuis la page Leverage."
+       "desc": "Définissez le levier pour les courtiers crypto tels que Delta Exchange et CoinDCX depuis la page Leverage."
       }
      ]
     },
@@ -905,7 +905,7 @@ const content = {
       {
        "id": "new-brokers",
        "title": "New and Upgraded Brokers",
-       "desc": "Rupeezy, Sahi et Nuvama ont été intégrés ces deux derniers mois, Pocketful a été reconstruit sur sa nouvelle API, et INDmoney s'est enrichi de MCX, des ordres GTT, des mises à jour d'ordres et d'une chaîne d'options en direct."
+       "desc": "CoinDCX a été intégré comme courtier crypto. Rupeezy, Sahi et Nuvama ont été intégrés ces deux derniers mois, Pocketful a été reconstruit sur sa nouvelle API, et INDmoney s'est enrichi de MCX, des ordres GTT, des mises à jour d'ordres et d'une chaîne d'options en direct."
       },
       {
        "id": "order-updates",
@@ -925,7 +925,7 @@ const content = {
       {
        "id": "crypto-broker",
        "title": "Crypto Derivatives",
-       "desc": "Delta Exchange intègre les produits dérivés crypto dans la même API, les mêmes graphiques et stratégies."
+       "desc": "Delta Exchange et CoinDCX intègrent le spot et les produits dérivés crypto dans la même API, les mêmes graphiques et stratégies."
       }
      ]
     }
@@ -1221,14 +1221,15 @@ const content = {
   }
  ],
  "brokerList": {
-  "title": "Les 39 plugins de courtage",
+  "title": "Les 40 plugins de courtage",
   "items": [
    "5paisa",
    "5paisa XTS",
    "AliceBlue",
    "Angel One",
    "Arrow",
-   "Compositedge",
+      "CoinDCX",
+"Compositedge",
    "Definedge",
    "Delta Exchange",
    "Dhan",

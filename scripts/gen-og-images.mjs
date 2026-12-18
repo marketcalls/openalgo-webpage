@@ -56,7 +56,7 @@ const VARSITY = "Open Varsity";
 // description and up to four stats. Copy follows the page it stands for.
 const SECTIONS = [
   { slug: null, label: "Open source", title: ["Your personal", "algo trading platform."],
-    desc: "Test and execute your trading ideas, connect your trading platforms and build strategies with AI, with a built-in options analytics suite across 35+ brokers.",
+    desc: "Test and execute your trading ideas, connect your trading platforms and build strategies with AI, with a built-in options analytics suite across 40 brokers.",
     stats: [["4,95,000+", "Downloads"], ["100%", "Open source"], ["2,800+", "GitHub stars"]] },
   { slug: "charts", label: "OpenAlgo Charts", title: ["Every move.", "A clearer view."],
     desc: "A dependency-free charting library for trading apps: indicators, drawing tools, chart trading, replay and a complete terminal in one import.",
@@ -78,7 +78,7 @@ const SECTIONS = [
     stats: [["13", "Courses"], ["407", "Chapters"], ["Free", "Always"], ["India", "Focus"]] },
   { slug: "features", label: "Features", title: ["Why", "OpenAlgo?"],
     desc: "Self-hosted algo trading and options analytics: a 15-tool options suite, multi-broker execution and strategy automation in one open platform.",
-    stats: [["15", "Options tools"], ["35+", "Brokers"], ["100%", "Open source"]] },
+    stats: [["15", "Options tools"], ["40", "Brokers"], ["100%", "Open source"]] },
   { slug: "download", label: "Download", title: ["Download", "OpenAlgo."],
     desc: "Install on Windows, macOS or Linux with a guided setup, or run it on a server you control.",
     stats: [["3", "Platforms"], ["Free", "Open source"]] },

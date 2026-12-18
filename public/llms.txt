@@ -1,6 +1,6 @@
 # OpenAlgo
 
-> OpenAlgo is a free, open-source (AGPL-3.0), self-hosted algorithmic trading platform for Indian markets. It gives one REST and WebSocket API across 38+ brokers, a Python strategy host, a no-code Flow builder, an options and portfolio analytics suite, an AI agent that pauses every order for approval, and an MCP server. Latest release: 2.0.4.1 (7 December 2026). Requires Python 3.12 or newer.
+> OpenAlgo is a free, open-source (AGPL-3.0), self-hosted algorithmic trading platform for Indian markets. It gives one REST and WebSocket API across 40 brokers, a Python strategy host, a no-code Flow builder, an options and portfolio analytics suite, an AI agent that pauses every order for approval, and an MCP server. Latest release: 2.0.4.1 (7 December 2026). Requires Python 3.12 or newer.
 
 ## Install
 

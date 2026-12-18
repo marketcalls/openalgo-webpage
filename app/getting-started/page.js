@@ -95,7 +95,7 @@ export default function BeginnerPage() {
     "Zerodha", "Angel One", "Fyers", "Upstox", "Dhan", "Groww",
     "Kotak", "5paisa", "Arrow", "Shoonya", "Flattrade", "Firstock",
     "Aliceblue", "IIFL Capital", "IIFL (XTS)", "INDMoney", "Pocketful", "Zebu",
-    "Definedge", t('gs.connect.more')
+    "Definedge", "CoinDCX", t('gs.connect.more')
   ]
 
   const tradingPlatforms = [

@@ -5,12 +5,12 @@ const content = {
   meta: {
     title: "Features",
     subtitle: "Everything inside OpenAlgo, a complete trading ecosystem",
-    intro: "OpenAlgo is a free, open-source, self-hosted complete trading ecosystem for traders and investors. Chart, analyse options, test ideas, run strategies, automate orders across 39 broker plugins, and ask an AI agent, all from your own server. The major features come first; the smaller and power-user features are listed further down.",
+    intro: "OpenAlgo is a free, open-source, self-hosted complete trading ecosystem for traders and investors. Chart, analyse options, test ideas, run strategies, automate orders across 40 broker plugins, and ask an AI agent, all from your own server. The major features come first; the smaller and power-user features are listed further down.",
     updated: "Covers OpenAlgo 2.0.4.2, released 13 December 2026",
     company: "OpenAlgo is part of the Openflare Technologies Ecosystem, created by Rajandran R and developed and maintained by Openflare Technologies."
   },
   stats: [
-    { value: "39", label: "Broker plugins" },
+    { value: "40", label: "Broker plugins" },
     { value: "20", label: "Options and portfolio tools" },
     { value: "113", label: "Built-in chart indicators" },
     { value: "90", label: "Drawing tools" },
@@ -48,7 +48,7 @@ const content = {
             { id: "options-analytics", title: "Options Analytics Suite", desc: "Read positioning and volatility with OI Tracker, OI Range, Max Pain, Straddle Chart, Straddle PnL Simulator, Volatility Surface, GEX Dashboard, Strike Profile, Gamma Density, IV Smile, OI Profile, Option Greeks and the futures Arbitrage scanner." },
             { id: "investor-tools", title: "Portfolio and Investor Tools", desc: "For investors: backtest a weighted portfolio against an index with real costs, measure SIP returns with XIRR, grade the holdings you own, and see which sectors, stocks and indices are leading or lagging on the Sector Rotation map." },
             { id: "sandbox", title: "Analyzer Mode and Sandbox Paper Trading", desc: "Practise with Rs. 1 Crore of virtual capital on live market data: real prices, real margins, and now real brokerage and statutory charges on every fill, with zero risk to your money. Switch any order flow between Live and Analyze from the top bar." },
-            { id: "unified-api", title: "One API for 39 Broker Plugins", desc: "One REST API and one WebSocket feed work across 39 broker plugins, with one common symbol format. Write your order logic once and switch brokers without rewriting code." },
+            { id: "unified-api", title: "One API for 40 Broker Plugins", desc: "One REST API and one WebSocket feed work across 40 broker plugins, with one common symbol format. Write your order logic once and switch brokers without rewriting code." },
             { id: "companion-apps", title: "Desktop, Mobile and TV Apps with Device Sign-in", desc: "OpenAlgo Desktop runs the ecosystem on Windows, macOS and Linux with nothing to set up. OpenAlgo Mobile and OpenAlgo TV sign in with a short code or QR code you approve on the web, never seeing your API key, and your /trading chart setup and watchlists sync to them." },
             { id: "strategy-module", title: "Strategy Engine with Risk Management", desc: "Run option baskets or signal-driven legs at /strategy, deployed from OpenScript or driven by TradingView alerts, with per-leg stop-loss, target and trailing built in, a basket lock-profit floor and a daily loss limit that survives a restart." },
             { id: "python-host", title: "Python Strategy Host", desc: "Upload and run your Python strategies inside OpenAlgo at /python, each in its own isolated process, scheduled on IST start and stop times with live logs in the browser. No extra server, no cron jobs." },
@@ -109,7 +109,7 @@ const content = {
             { id: "margin", title: "Margin and Charges Calculators", desc: "Check the margin an order needs and the brokerage and statutory charges it will pay before you place it." },
             { id: "close-all", title: "Close Position, Cancel All and Close All", desc: "Square off one position, cancel every working order, or exit everything in one step." },
             { id: "scalping", title: "Scalping Terminal", desc: "A keyboard-driven terminal at /scalping for options, futures and equity: one key fires a market order, with automatic stop-loss, target and trailing, F6 to close all and F7 to cancel all, and risk management that keeps working after you leave the page." },
-            { id: "leverage", title: "Leverage Settings for Crypto", desc: "Set leverage for crypto brokers such as Delta Exchange from the Leverage page." }
+            { id: "leverage", title: "Leverage Settings for Crypto", desc: "Set leverage for crypto brokers such as Delta Exchange and CoinDCX from the Leverage page." }
           ]
         },
         {
@@ -265,11 +265,11 @@ const content = {
           title: "Brokers",
           items: [
             { id: "broker-setup", title: "Broker Setup in the App", desc: "Choose your broker and enter its keys on the Select Broker and Broker Configuration pages. Save keys for several brokers, connect one at a time, and keep keys encrypted. A fresh install no longer asks for a broker." },
-            { id: "new-brokers", title: "New and Upgraded Brokers", desc: "Rupeezy, Sahi and Nuvama joined in the last two months, Pocketful was rebuilt on its new API, and INDmoney gained MCX, GTT orders, order updates and a live option chain." },
+            { id: "new-brokers", title: "New and Upgraded Brokers", desc: "CoinDCX joined as a crypto broker. Rupeezy, Sahi and Nuvama joined in the last two months, Pocketful was rebuilt on its new API, and INDmoney gained MCX, GTT orders, order updates and a live option chain." },
             { id: "order-updates", title: "Live Order Update Streams", desc: "Order updates stream live from the broker for Tradejini, Groww, Sahi and others, and are available to your apps on the order update WebSocket." },
             { id: "broker-plugins", title: "Plugin Architecture", desc: "Each broker is a drop-in plugin built directly on the broker's REST and WebSocket APIs, with no third-party SDK wrappers." },
             { id: "fyers-plans", title: "Broker API Plans", desc: "Fyers Standard and Prime API plans are respected, with streaming limits and request pacing set by the plan." },
-            { id: "crypto-broker", title: "Crypto Derivatives", desc: "Delta Exchange brings crypto derivatives into the same API, charts and strategies." }
+            { id: "crypto-broker", title: "Crypto Derivatives", desc: "Delta Exchange and CoinDCX bring crypto spot and derivatives into the same API, charts and strategies." }
           ]
         }
       ]
@@ -368,8 +368,8 @@ const content = {
     }
   ],
   brokerList: {
-    title: "The 39 broker plugins",
-    items: ["5paisa", "5paisa XTS", "AliceBlue", "Angel One", "Arrow", "Compositedge", "Definedge", "Delta Exchange", "Dhan", "Dhan Sandbox", "Firstock", "Flattrade", "Fyers", "Groww", "HDFC Securities", "HDFC Sky", "IBulls", "IIFL", "IIFL Capital", "INDmoney", "JainamXTS", "Kotak Neo", "Motilal Oswal", "mStock", "Nubra", "Nuvama", "Paytm Money", "Pocketful", "RMoney", "Rupeezy", "Sahi", "Samco", "Shoonya", "Tradejini", "TradeSmart", "Upstox", "Wisdom Capital", "Zebu", "Zerodha"]
+    title: "The 40 broker plugins",
+    items: ["5paisa", "5paisa XTS", "AliceBlue", "Angel One", "Arrow", "CoinDCX", "Compositedge", "Definedge", "Delta Exchange", "Dhan", "Dhan Sandbox", "Firstock", "Flattrade", "Fyers", "Groww", "HDFC Securities", "HDFC Sky", "IBulls", "IIFL", "IIFL Capital", "INDmoney", "JainamXTS", "Kotak Neo", "Motilal Oswal", "mStock", "Nubra", "Nuvama", "Paytm Money", "Pocketful", "RMoney", "Rupeezy", "Sahi", "Samco", "Shoonya", "Tradejini", "TradeSmart", "Upstox", "Wisdom Capital", "Zebu", "Zerodha"]
   },
   apiList: {
     title: "REST API coverage",

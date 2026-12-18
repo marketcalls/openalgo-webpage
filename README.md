@@ -4,11 +4,11 @@ The official website for [OpenAlgo](https://openalgo.in) - India's first communi
 
 ## About OpenAlgo
 
-OpenAlgo is a self-hostable algorithmic trading platform built by traders, for traders. It offers seamless integration with 33+ Indian brokers through a unified API, enabling automation from platforms like TradingView, Amibroker, Python, Excel, MetaTrader, and more. Deploy it on your own server - your strategies, your data, your infrastructure.
+OpenAlgo is a self-hostable algorithmic trading platform built by traders, for traders. It offers seamless integration with 40 brokers through a unified API, enabling automation from platforms like TradingView, Amibroker, Python, Excel, MetaTrader, and more. Deploy it on your own server - your strategies, your data, your infrastructure.
 
 ## Key Features
 
-- **33+ Broker Integrations** - Unified API across all major Indian brokers with a common symbol format
+- **40 Broker Integrations** - Unified API across all major Indian brokers with a common symbol format
 - **16+ Platform Integrations** - Amibroker, TradingView, Python, MetaTrader, Excel, Chrome Extension, and more
 - **6 Official SDKs** - Python, Node.js, Java, .NET/C#, Go, Rust
 - **13 Free Learning Courses** - 407 chapters from market basics and chart-reading through futures, options, taxation, risk management and trading psychology to expert quant, statistical arbitrage and AmiBroker AFL, all on real market data (see below)
