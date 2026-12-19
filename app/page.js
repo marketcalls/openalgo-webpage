@@ -194,7 +194,8 @@ export default function Home() {
           </h1>
 
           <p className="reveal reveal-3 mx-auto mb-12 max-w-2xl text-lg leading-relaxed text-on-surface-variant">
-            {t('hero.desc')}
+            <span className="block">{t('hero.desc')}</span>
+            <span className="mt-3 block">{t('hero.desc2')}</span>
           </p>
 
           <div className="reveal reveal-4 mb-12 flex flex-wrap items-center justify-center gap-x-12 gap-y-6">

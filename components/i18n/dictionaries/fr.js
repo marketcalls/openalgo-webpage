@@ -23,7 +23,9 @@ const dict = {
   'hero.h1a': 'Votre plateforme personnelle',
   'hero.h1b': 'de trading.',
   'hero.desc':
-    "Pour les traders algo, options et discrétionnaires. Automatisez depuis TradingView, Amibroker ou Python, ou créez vos stratégies sans code. Tradez les options de la chaîne jusqu'à l'exécution multi-jambes, avec gestion du risque intégrée. Graphiques, scalping et tests en mode Sandbox, avec 40 brokers et sur votre propre serveur.",
+    'Un terminal de trading moderne et auto-hébergé, conçu pour la prochaine décennie. Open source et porté par la communauté.',
+  'hero.desc2':
+    'Suivez les graphiques, tradez et automatisez avec 40 brokers, avec des agents IA intégrés.',
   'hero.statDownloads': 'Téléchargements',
   'hero.statOpenSource': 'Open source',
   'hero.statStars': 'Stars GitHub',

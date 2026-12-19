@@ -28,7 +28,9 @@ const en = {
   'hero.h1a': 'Your personal',
   'hero.h1b': 'trading platform.',
   'hero.desc':
-    'For algo, options and discretionary traders. Automate from TradingView, Amibroker or Python, or build strategies with no code. Trade options from the chain to multi-leg execution with built-in risk management. Chart, scalp and test in Sandbox mode, across 40 brokers on your own server.',
+    'A modern, self-hosted trading terminal built for the next decade. Open source and community driven.',
+  'hero.desc2':
+    'Chart, trade and automate across 40 brokers, with AI agents built in.',
   'hero.statDownloads': 'Downloads',
   'hero.statOpenSource': 'Open source',
   'hero.statStars': 'GitHub stars',
