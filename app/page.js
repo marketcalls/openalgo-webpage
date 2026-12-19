@@ -143,8 +143,12 @@ export default function Home() {
       items: ["Python", "Node.js", "Java", ".NET", "Go", "Rust", "R", "MATLAB", "MQL5", "NinjaScript"],
     },
     {
+      label: t('hero.intDigitalAssistants'),
+      items: ["OpenClaw", "Hermes Agent", "GrokBot", "N8N", "OpenBot", "OpenMausBot"],
+    },
+    {
       label: t('hero.intAgents'),
-      items: ["OpenClaw", "Hermes Agent", "GrokBot", "N8N"],
+      items: ["Claude Code", "OpenCode", "Codex", "Antigravity", "Grok Build"],
     },
     {
       label: t('hero.intAlerts'),

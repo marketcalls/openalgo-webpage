@@ -41,6 +41,7 @@ const dict = {
   'hero.integrates': 'వీటితో కలిసి పనిచేస్తుంది',
   'hero.intPlatforms': 'ట్రేడింగ్ ప్లాట్‌ఫారమ్‌లు',
   'hero.intSdk': 'SDK',
+  'hero.intDigitalAssistants': 'డిజిటల్ అసిస్టెంట్లు',
   'hero.intAgents': 'ఏజెంట్లు',
   'hero.intAlerts': 'అలర్ట్‌లు',
 

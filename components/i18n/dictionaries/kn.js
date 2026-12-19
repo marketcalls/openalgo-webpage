@@ -41,6 +41,7 @@ const dict = {
   'hero.integrates': 'ಇವುಗಳೊಂದಿಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ',
   'hero.intPlatforms': 'ಟ್ರೇಡಿಂಗ್ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್‌ಗಳು',
   'hero.intSdk': 'SDK',
+  'hero.intDigitalAssistants': 'ಡಿಜಿಟಲ್ ಅಸಿಸ್ಟೆಂಟ್‌ಗಳು',
   'hero.intAgents': 'ಏಜೆಂಟ್‌ಗಳು',
   'hero.intAlerts': 'ಅಲರ್ಟ್‌ಗಳು',
 

@@ -38,6 +38,7 @@ const dict = {
   'hero.integrates': 'ଏହା ସହ ଯୋଡ଼ି ହୁଏ',
   'hero.intPlatforms': 'ଟ୍ରେଡିଂ ପ୍ଲାଟଫର୍ମ',
   'hero.intSdk': 'SDK',
+  'hero.intDigitalAssistants': 'ଡିଜିଟାଲ୍ ଆସିଷ୍ଟାଣ୍ଟ',
   'hero.intAgents': 'ଏଜେଣ୍ଟ',
   'hero.intAlerts': 'ଆଲର୍ଟ',
 

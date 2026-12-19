@@ -38,6 +38,7 @@ const dict = {
   'hero.integrates': 'Интегрируется с',
   'hero.intPlatforms': 'Торговые платформы',
   'hero.intSdk': 'SDK',
+  'hero.intDigitalAssistants': 'Цифровые ассистенты',
   'hero.intAgents': 'Агенты',
   'hero.intAlerts': 'Алерты',
 

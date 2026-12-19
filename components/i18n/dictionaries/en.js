@@ -43,6 +43,7 @@ const en = {
   'hero.integrates': 'Integrates with',
   'hero.intPlatforms': 'Trading Platforms',
   'hero.intSdk': 'SDK',
+  'hero.intDigitalAssistants': 'Digital Assistants',
   'hero.intAgents': 'Agents',
   'hero.intAlerts': 'Alerts',
 
