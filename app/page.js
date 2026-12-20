@@ -215,8 +215,8 @@ export default function Home() {
           <InstallCommand className="reveal reveal-5 mb-20" />
 
           <ProductScreen
-            id="dashboard"
-            alt={t('home.screen.dashboardAlt')}
+            id="options-builder"
+            alt={t('home.suite.t1')}
             className="reveal reveal-5 mb-20 shadow-sm"
           />
 
