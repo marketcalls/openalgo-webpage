@@ -355,6 +355,21 @@ export default function Home() {
                 <ProductScreen id="gex" alt={t('home.screen.gexAlt')} />
               </div>
 
+              <div className="mb-6 grid gap-4 md:grid-cols-3">
+                {[
+                  { id: 'sandbox', label: t('feat.f23t') },
+                  { id: 'strategy-builder', label: t('feat.f1t') },
+                  { id: 'flow', label: t('feat.f24t') },
+                ].map(({ id, label }) => (
+                  <figure key={id}>
+                    <ProductScreen id={id} alt={label} />
+                    <figcaption className="mt-3 text-center font-label text-label-md uppercase text-on-surface-variant">
+                      {label}
+                    </figcaption>
+                  </figure>
+                ))}
+              </div>
+
               <div className="grid gap-px overflow-hidden rounded-3xl border bg-border sm:grid-cols-2 lg:grid-cols-3">
                 {suiteTools.map(({ icon: Icon, title, desc }, index) => (
                   <div key={title} className="bg-background p-7">

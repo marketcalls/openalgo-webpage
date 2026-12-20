@@ -6,8 +6,8 @@ export default function ProductScreen({ id, alt, rounded = "rounded-2xl", classN
       <img
         src={`/screens/${id}.webp`}
         alt={alt}
-        width={1538}
-        height={945}
+        width={1920}
+        height={1080}
         loading="lazy"
         decoding="async"
         className="block h-auto w-full"
