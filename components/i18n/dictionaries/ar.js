@@ -591,6 +591,8 @@ const dict = {
   "dl.oadUnsigned": "المثبّتات غير موقّعة رقميًا بعد، لذلك يعرض Windows وmacOS تحذيرًا عند فتح التطبيق أول مرة.",
   "dl.oadFirstOpen": "كيف تفتحه أول مرة",
   "dl.oadChecksums": "جميع ملفات هذا الإصدار ومجاميع SHA256 الخاصة بها",
+  "dl.oadServer": "هل تريد أن يستمر في العمل وحاسوبك مطفأ؟ يمكن تثبيت التطبيق نفسه أيضًا على خادم Linux الخاص بك (Ubuntu أو Debian أو Docker)، مع نطاقك وHTTPS.",
+  "dl.oadServerLink": "ثبّته على خادمك الخاص",
   "dl.oadFeatures": "مزايا OpenAlgo Desktop",
   "dl.oadF1t": "كل شيء على حاسوبك",
   "dl.oadF1i1": "لا إعداد لخادم، ولا تثبيت لـ Python، ولا ملف .env",

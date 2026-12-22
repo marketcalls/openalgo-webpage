@@ -569,6 +569,8 @@ const en = {
   "dl.oadUnsigned": "The installers are not code-signed yet, so Windows and macOS show a warning the first time you open the app.",
   "dl.oadFirstOpen": "How to open it the first time",
   "dl.oadChecksums": "All files and SHA256 checksums of this release",
+  "dl.oadServer": "Want it to keep running while your computer is off? The same app also installs on your own Linux server (Ubuntu, Debian or Docker), with your domain and HTTPS.",
+  "dl.oadServerLink": "Install it on your own server",
   "dl.oadFeatures": "OpenAlgo Desktop Features",
   "dl.oadF1t": "Everything on Your Computer",
   "dl.oadF1i1": "No server to set up, no Python to install and no .env file",

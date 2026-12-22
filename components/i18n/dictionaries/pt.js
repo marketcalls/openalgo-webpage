@@ -595,6 +595,8 @@ const dict = {
   "dl.oadUnsigned": "Os instaladores ainda não têm assinatura de código, por isso o Windows e o macOS mostram um aviso na primeira vez que você abre o app.",
   "dl.oadFirstOpen": "Como abrir pela primeira vez",
   "dl.oadChecksums": "Todos os arquivos e somas SHA256 desta versão",
+  "dl.oadServer": "Quer que continue funcionando com o computador desligado? O mesmo aplicativo também é instalado no seu próprio servidor Linux (Ubuntu, Debian ou Docker), com seu domínio e HTTPS.",
+  "dl.oadServerLink": "Instalar no seu próprio servidor",
   "dl.oadFeatures": "Recursos do OpenAlgo Desktop",
   "dl.oadF1t": "Tudo no seu computador",
   "dl.oadF1i1": "Sem servidor para configurar, sem Python para instalar e sem arquivo .env",

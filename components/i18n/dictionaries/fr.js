@@ -591,6 +591,8 @@ const dict = {
   "dl.oadUnsigned": "Les installateurs ne sont pas encore signés, donc Windows et macOS affichent un avertissement la première fois que vous ouvrez l'application.",
   "dl.oadFirstOpen": "Comment l'ouvrir la première fois",
   "dl.oadChecksums": "Tous les fichiers et sommes SHA256 de cette version",
+  "dl.oadServer": "Vous voulez qu'il continue de tourner quand votre ordinateur est éteint ? La même application s'installe aussi sur votre propre serveur Linux (Ubuntu, Debian ou Docker), avec votre domaine et HTTPS.",
+  "dl.oadServerLink": "L'installer sur votre propre serveur",
   "dl.oadFeatures": "Fonctionnalités d'OpenAlgo Desktop",
   "dl.oadF1t": "Tout sur votre ordinateur",
   "dl.oadF1i1": "Aucun serveur à configurer, aucun Python à installer et aucun fichier .env",

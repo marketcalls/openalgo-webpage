@@ -639,6 +639,8 @@ const dict = {
   "dl.oadUnsigned": "ইনস্টলারগুলো এখনও কোড-সাইন করা নয়, তাই অ্যাপটি প্রথমবার খোলার সময় Windows ও macOS একটি সতর্কবার্তা দেখায়।",
   "dl.oadFirstOpen": "প্রথমবার কীভাবে খুলবেন",
   "dl.oadChecksums": "এই রিলিজের সব ফাইল ও SHA256 চেকসাম",
+  "dl.oadServer": "কম্পিউটার বন্ধ থাকলেও চালু রাখতে চান? এই একই অ্যাপ আপনার নিজের Linux সার্ভারে (Ubuntu, Debian বা Docker), আপনার ডোমেইন ও HTTPS সহ ইনস্টল করা যায়।",
+  "dl.oadServerLink": "আপনার সার্ভারে ইনস্টল করুন",
   "dl.oadFeatures": "OpenAlgo Desktop-এর বৈশিষ্ট্য",
   "dl.oadF1t": "সবকিছু আপনার কম্পিউটারে",
   "dl.oadF1i1": "সার্ভার সেটআপ নেই, Python ইনস্টল নেই, .env ফাইল নেই",

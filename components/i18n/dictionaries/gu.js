@@ -604,6 +604,8 @@ const dict = {
   "dl.oadUnsigned": "ઇન્સ્ટોલર હજી કોડ-સાઇન થયેલા નથી, તેથી એપ પહેલી વાર ખોલતી વખતે Windows અને macOS ચેતવણી બતાવે છે.",
   "dl.oadFirstOpen": "પહેલી વાર કેવી રીતે ખોલવું",
   "dl.oadChecksums": "આ રિલીઝની બધી ફાઇલો અને SHA256 ચેકસમ",
+  "dl.oadServer": "કમ્પ્યુટર બંધ હોય ત્યારે પણ ચાલુ રહેવું જોઈએ? આ જ ઍપ તમારા પોતાના Linux સર્વર (Ubuntu, Debian અથવા Docker) પર, તમારા ડોમેન અને HTTPS સાથે પણ ઇન્સ્ટોલ થાય છે.",
+  "dl.oadServerLink": "તમારા સર્વર પર ઇન્સ્ટોલ કરો",
   "dl.oadFeatures": "OpenAlgo Desktop ની સુવિધાઓ",
   "dl.oadF1t": "બધું તમારા કમ્પ્યુટર પર",
   "dl.oadF1i1": "સર્વર સેટઅપ નહીં, Python ઇન્સ્ટોલ નહીં અને .env ફાઇલ નહીં",

@@ -100,7 +100,7 @@ export default function DownloadPage() {
 
   // OpenAlgo Desktop's installers carry the version in their file names, so a
   // new release changes only this constant.
-  const desktopVersion = "1.0.13"
+  const desktopVersion = "1.0.14"
   const desktopRepo = "https://github.com/marketcalls/openalgo-desktop"
   const desktopFile = (suffix) => `${desktopRepo}/releases/download/v${desktopVersion}/OpenAlgo.Desktop_${desktopVersion}_${suffix}`
 
@@ -223,6 +223,13 @@ export default function DownloadPage() {
                 {t('dl.oadChecksums')} &rarr;
               </a>
             </p>
+            <div className="mt-4 p-4 rounded-xl surface-container text-sm text-on-surface-variant">
+              {t('dl.oadServer')}{" "}
+              <a href="https://docs.openalgo.in/openalgo-desktop/openalgo-desktop/install-on-your-own-server" target="_blank" rel="noopener noreferrer"
+                 className="text-primary hover:underline font-label">
+                {t('dl.oadServerLink')} &rarr;
+              </a>
+            </div>
           </div>
 
           {/* OpenAlgo Desktop Features */}

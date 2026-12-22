@@ -593,6 +593,8 @@ const dict = {
   "dl.oadUnsigned": "انسٹالر ابھی کوڈ سائن نہیں ہیں، اس لیے ایپ پہلی بار کھولنے پر Windows اور macOS ایک انتباہ دکھاتے ہیں۔",
   "dl.oadFirstOpen": "پہلی بار کیسے کھولیں",
   "dl.oadChecksums": "اس ریلیز کی تمام فائلیں اور SHA256 چیک سم",
+  "dl.oadServer": "کمپیوٹر بند ہونے پر بھی چلتا رہے؟ یہی ایپ آپ کے اپنے Linux سرور (Ubuntu، Debian یا Docker) پر، آپ کے ڈومین اور HTTPS کے ساتھ بھی انسٹال ہوتی ہے۔",
+  "dl.oadServerLink": "اپنے سرور پر انسٹال کریں",
   "dl.oadFeatures": "OpenAlgo Desktop کی خصوصیات",
   "dl.oadF1t": "سب کچھ آپ کے کمپیوٹر پر",
   "dl.oadF1i1": "نہ سرور سیٹ اپ، نہ Python انسٹال، نہ .env فائل",
