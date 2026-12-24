@@ -103,7 +103,7 @@ export default function DownloadPage() {
 
   // OpenAlgo Desktop's installers carry the version in their file names, so a
   // new release changes only this constant.
-  const desktopVersion = "1.0.14"
+  const desktopVersion = "1.0.15"
   const desktopRepo = "https://github.com/marketcalls/openalgo-desktop"
   const desktopFile = (suffix) => `${desktopRepo}/releases/download/v${desktopVersion}/OpenAlgo.Desktop_${desktopVersion}_${suffix}`
 
@@ -119,8 +119,8 @@ export default function DownloadPage() {
       { platform: "Windows 11 on ARM (ARM64)", url: desktopFile("arm64-setup.exe"), label: t('dl.downloadFmt').replace('{x}', "EXE") },
     ],
     mac: [
-      { platform: "macOS (Apple Silicon)", url: desktopFile("aarch64.dmg"), label: t('dl.downloadFmt').replace('{x}', "DMG") },
-      { platform: "macOS (Intel)", url: desktopFile("x64.dmg"), label: t('dl.downloadFmt').replace('{x}', "DMG") },
+      { platform: "macOS 13.3+ (Apple Silicon)", url: desktopFile("aarch64.dmg"), label: t('dl.downloadFmt').replace('{x}', "DMG") },
+      { platform: "macOS 13.3+ (Intel)", url: desktopFile("x64.dmg"), label: t('dl.downloadFmt').replace('{x}', "DMG") },
     ],
     linux: [
       { platform: `${t('dl.ubuntuDebian')} (x64)`, url: desktopFile("amd64.deb"), label: t('dl.downloadFmt').replace('{x}', "DEB") },
