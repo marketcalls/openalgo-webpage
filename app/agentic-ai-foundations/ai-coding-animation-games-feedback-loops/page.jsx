@@ -1,10 +1,7 @@
-import { buildAgenticAiFoundationsChapterMetadata } from "@/lib/agenticAiFoundationsMeta";
-import AgenticAiFoundationsChapterView from "@/components/AgenticAiFoundationsChapterView";
+import ChapterView, { chapterMeta } from "../_ChapterView";
 
-const SLUG = "ai-coding-animation-games-feedback-loops";
-
-export const metadata = buildAgenticAiFoundationsChapterMetadata(SLUG);
+export const metadata = chapterMeta("ai-coding-animation-games-feedback-loops");
 
 export default function Page() {
-  return <AgenticAiFoundationsChapterView slug={SLUG} />;
+  return <ChapterView slug="ai-coding-animation-games-feedback-loops" />;
 }

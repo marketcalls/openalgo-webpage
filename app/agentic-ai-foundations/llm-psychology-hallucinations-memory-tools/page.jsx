@@ -1,10 +1,7 @@
-import { buildAgenticAiFoundationsChapterMetadata } from "@/lib/agenticAiFoundationsMeta";
-import AgenticAiFoundationsChapterView from "@/components/AgenticAiFoundationsChapterView";
+import ChapterView, { chapterMeta } from "../_ChapterView";
 
-const SLUG = "llm-psychology-hallucinations-memory-tools";
-
-export const metadata = buildAgenticAiFoundationsChapterMetadata(SLUG);
+export const metadata = chapterMeta("llm-psychology-hallucinations-memory-tools");
 
 export default function Page() {
-  return <AgenticAiFoundationsChapterView slug={SLUG} />;
+  return <ChapterView slug="llm-psychology-hallucinations-memory-tools" />;
 }
