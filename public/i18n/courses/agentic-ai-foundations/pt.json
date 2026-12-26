@@ -1,0 +1,591 @@
+{
+  "course": "agentic-ai-foundations",
+  "locale": "pt",
+  "parts": [
+    {
+      "id": "M1",
+      "name": "Módulo 1: Introdução à inteligência artificial",
+      "desc": "Compreender a evolução da IA, em que difere das regras fixas de negociação e o que os LLM modernos e os modelos multimodais podem ou não fazer nos mercados financeiros.",
+      "chapters": [
+        {
+          "n": 1,
+          "slug": "what-is-ai-and-machine-learning",
+          "title": "O que são IA, Machine Learning e Deep Learning?",
+          "summary": "Como a inteligência artificial evoluiu de regras rígidas do tipo se-então para a aprendizagem automática e as redes neuronais profundas, explicado com analogias conhecidas do mercado de ações.",
+          "learn": [
+            "O que significa realmente inteligência artificial",
+            "Uma breve história da IA",
+            "Software tradicional versus IA",
+            "Aprendizagem automática a partir de dados de mercado",
+            "Aprendizagem profunda e camadas neuronais"
+          ],
+          "tags": [
+            "Fundamentos de IA"
+          ]
+        },
+        {
+          "n": 2,
+          "slug": "llms-and-multimodal-ai-in-finance",
+          "title": "LLMs, Modelos de Fronteira e IA Multimodal nos Mercados",
+          "summary": "IA preditiva versus generativa, o que são grandes modelos de linguagem, comparação entre ChatGPT, Claude, Gemini e Grok, leitura multimodal de gráficos e PDF, e limites realistas na negociação.",
+          "learn": [
+            "IA preditiva versus IA generativa",
+            "O que é um grande modelo de linguagem",
+            "ChatGPT, Claude, Gemini e Grok comparados",
+            "IA multimodal para gráficos e documentos",
+            "Capacidades e limitações nos mercados financeiros"
+          ],
+          "tags": [
+            "Fundamentos de IA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M2",
+      "name": "Módulo 2: Compreender o cérebro de um LLM",
+      "desc": "Como um LLM divide o texto financeiro em tokens, pondera a informação através de parâmetros neuronais, representa o significado com embeddings, prevê o token seguinte e por vezes alucina.",
+      "chapters": [
+        {
+          "n": 3,
+          "slug": "neurons-parameters-and-tokens",
+          "title": "Neurônios, Parâmetros e Como Funciona a Tokenização",
+          "summary": "Dentro do cérebro de um LLM: neurónios artificiais, redes neuronais, pesos, vieses, parâmetros, tokenização, e porque os tokens de entrada, saída e raciocínio determinam os seus custos.",
+          "learn": [
+            "Neurónios artificiais e perceptrões",
+            "Como as redes neuronais organizam decisões em camadas",
+            "Pesos, vieses e parâmetros",
+            "Tokens e tokenização",
+            "Tokens de entrada, saída e raciocínio"
+          ],
+          "tags": [
+            "Núcleo dos LLM"
+          ]
+        },
+        {
+          "n": 4,
+          "slug": "embeddings-next-token-and-hallucinations",
+          "title": "Embeddings, Previsão do Próximo Token e Alucinações",
+          "summary": "Como a IA representa conceitos financeiros no espaço vetorial, porque a previsão do token seguinte parece inteligente mas provoca alucinações, e como os traders verificam cada número.",
+          "learn": [
+            "Embeddings e semelhança semântica",
+            "Vetores como mapas de conceitos financeiros",
+            "Como a IA representa palavras, números e tickers",
+            "A previsão do token seguinte explicada de forma simples",
+            "Porque os LLM alucinam e como detetar"
+          ],
+          "tags": [
+            "Núcleo dos LLM"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M3",
+      "name": "Módulo 3: Compreender a arquitetura moderna da IA",
+      "desc": "Explicações visuais e sem matemática dos Transformers, da autoatenção multi-cabeça, das janelas de contexto, de Mixture of Experts (MoE) e dos modelos de raciocínio em tempo de inferência.",
+      "chapters": [
+        {
+          "n": 5,
+          "slug": "transformers-and-attention",
+          "title": "De RNNs a Transformers e Atenção Multi-Cabeça",
+          "summary": "Porque as antigas RNN e LSTM sequenciais esqueciam relatórios de mercado longos, e como os Transformers, a autoatenção, a atenção multi-cabeça e a codificação posicional mudaram tudo.",
+          "learn": [
+            "RNN e LSTM em linguagem simples",
+            "O avanço dos Transformers",
+            "Atenção e autoatenção",
+            "A atenção multi-cabeça como secretária de pesquisa",
+            "Codificação posicional para a ordem das palavras"
+          ],
+          "tags": [
+            "Arquitetura"
+          ]
+        },
+        {
+          "n": 6,
+          "slug": "context-windows-moe-and-reasoning",
+          "title": "Janelas de Contexto, Mixture of Experts e Modelos de Raciocínio",
+          "summary": "Compreender as janelas de contexto como memória de trabalho, arquiteturas densas versus Mixture of Experts (MoE), parâmetros totais versus ativos, e como os modelos de raciocínio gastam computação extra para pensar.",
+          "learn": [
+            "As janelas de contexto como secretária de negociação",
+            "Modelos densos versus Mixture of Experts",
+            "Parâmetros totais versus parâmetros ativos",
+            "Modelos de raciocínio e computação em tempo de inferência",
+            "Escolher entre modelos rápidos e modelos que raciocinam"
+          ],
+          "tags": [
+            "Arquitetura"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M4",
+      "name": "Módulo 4: Como os modelos de IA são treinados",
+      "desc": "Como os dados de treino em bruto se tornam um assistente financeiro disciplinado através de pré-treino, pós-treino, RLHF, destilação, LoRA/QLoRA e quantização.",
+      "chapters": [
+        {
+          "n": 7,
+          "slug": "pretraining-sft-and-rl",
+          "title": "Dados de Treinamento, Pré-treinamento, Pós-treinamento e RL",
+          "summary": "Acompanhe o ciclo de vida de um LLM moderno, desde os enormes dados de pré-treino até ao pós-treino, ao ajuste fino supervisionado (SFT) e à aprendizagem por reforço (RL).",
+          "learn": [
+            "O que contêm os dados de treino",
+            "Pré-treino de um modelo base",
+            "Pós-treino para um comportamento útil",
+            "Ajuste fino supervisionado (SFT)",
+            "Aprendizagem por reforço para raciocínio"
+          ],
+          "tags": [
+            "Treino"
+          ]
+        },
+        {
+          "n": 8,
+          "slug": "rlhf-distillation-lora-and-quantization",
+          "title": "RLHF, Destilação, LoRA e Quantização",
+          "summary": "Como o feedback humano alinha os modelos, como a destilação cria modelos mais pequenos e rápidos, como LoRA/QLoRA adaptam modelos a baixo custo e como a quantização permite que os LLM caibam nas GPU de secretária.",
+          "learn": [
+            "RLHF e alinhamento com as preferências humanas",
+            "Destilação de modelos (do professor ao aluno)",
+            "Adaptadores LoRA e QLoRA",
+            "Quantização (de FP16 a 4 bits)",
+            "Treino versus ajuste fino versus inferência"
+          ],
+          "tags": [
+            "Treino"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M5",
+      "name": "Módulo 5: Modelos de IA, hardware e economia",
+      "desc": "Modelos de pesos abertos versus proprietários, realidades da VRAM das GPU, execução de IA local com Ollama e vLLM, latência versus débito, e a economia dos preços por token para traders.",
+      "chapters": [
+        {
+          "n": 9,
+          "slug": "open-weight-models-and-hardware",
+          "title": "Modelos Open-Weight vs. Proprietários e Hardware",
+          "summary": "Decidir entre API na nuvem e modelos privados de pesos abertos (de 7B a 70B+), compreender CPU versus GPU e RAM versus VRAM, e o que os motores de inferência fazem realmente.",
+          "learn": [
+            "Modelos de pesos abertos versus proprietários",
+            "Tamanhos de modelo 7B, 14B, 32B e 70B",
+            "CPU, GPU, RAM e VRAM explicados",
+            "Estimar os requisitos de VRAM",
+            "O que fazem os motores de inferência"
+          ],
+          "tags": [
+            "Economia"
+          ]
+        },
+        {
+          "n": 10,
+          "slug": "local-ai-pricing-and-model-selection",
+          "title": "IA Local, Latência, Preço por Token e Escolha de Modelos",
+          "summary": "Executar modelos privados localmente com Ollama, llama.cpp, vLLM e SGLang, medir a latência e os tokens por segundo, usar a cache de prompts e escolher o modelo certo para cada tarefa financeira.",
+          "learn": [
+            "IA local com Ollama",
+            "llama.cpp, vLLM e SGLang",
+            "Latência, débito e TPS",
+            "Preços de API, cache de prompts e orçamentos de tokens",
+            "Escolher o modelo certo para tarefas financeiras"
+          ],
+          "tags": [
+            "Economia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M6",
+      "name": "Módulo 6: Engenharia de prompts",
+      "desc": "A primeira disciplina de engenharia de IA: dar instruções aos modelos com papéis claros, instruções de sistema, exemplos few-shot, personas financeiras, temperatura baixa e saídas estruturadas rigorosas.",
+      "chapters": [
+        {
+          "n": 11,
+          "slug": "prompt-engineering-foundations",
+          "title": "Prompt Engineering: Papéis, Instruções e Few-Shot",
+          "summary": "Como comunicar com um LLM como um trader sénior que dá instruções a um analista júnior, usando instruções de sistema, de programador e de utilizador, restrições explícitas e exemplos few-shot.",
+          "learn": [
+            "O que é realmente a engenharia de prompts",
+            "Comunicar como um colega de mesa",
+            "Instruções de sistema, programador e utilizador",
+            "Papéis, objetivos e restrições",
+            "Prompts zero-shot versus few-shot"
+          ],
+          "tags": [
+            "Prompts"
+          ]
+        },
+        {
+          "n": 12,
+          "slug": "financial-personas-and-structured-outputs",
+          "title": "Personas Financeiras, Temperatura e Saídas Estruturadas",
+          "summary": "Criar personas quantitativas e de risco, decompor análises complexas, ajustar a temperatura e Top-P para finanças, impor JSON ou tabelas, e iterar um prompt de pesquisa sobre Supertrend.",
+          "learn": [
+            "Desenhar personas financeiras e quantitativas",
+            "Dividir problemas complexos em passos",
+            "Temperatura e Top-P para negociação",
+            "Saídas estruturadas em JSON e tabelas",
+            "Refinamento iterativo com uma persona Supertrend"
+          ],
+          "tags": [
+            "Prompts"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M7",
+      "name": "Módulo 7: Engenharia de contexto",
+      "desc": "A segunda disciplina: selecionar tudo o que está dentro da janela de contexto (documentos, CSV, regras e memória) evitando a degradação e a sobrecarga do contexto.",
+      "chapters": [
+        {
+          "n": 13,
+          "slug": "context-engineering-and-context-rot",
+          "title": "Engenharia de Contexto, Limites de Janela e Context Rot",
+          "summary": "Porque a engenharia de prompts é apenas metade da batalha, como as janelas de contexto se comportam realmente sob carga, o que causa a degradação do contexto e como fornecer dados de mercado e regras de negociação limpos.",
+          "learn": [
+            "O que significa engenharia de contexto",
+            "Prompt versus contexto completo",
+            "Limites da janela de contexto na prática",
+            "Degradação do contexto e sobrecarga de informação",
+            "Fornecer dados de mercado, relatórios e regras limpos"
+          ],
+          "tags": [
+            "Contexto"
+          ]
+        },
+        {
+          "n": 14,
+          "slug": "documents-memory-and-compaction",
+          "title": "PDFs, Memória, Compactação e Contexto Reutilizável",
+          "summary": "Trabalhar eficazmente com PDF de resultados, capturas de gráficos e CSV, separar a memória de curto e longo prazo, compactar sessões longas e construir um contexto de mesa reutilizável.",
+          "learn": [
+            "Trabalhar com PDF, gráficos e CSV",
+            "Memória de curto prazo versus longo prazo",
+            "Compressão e compactação do contexto",
+            "Disciplina de seleção e recuperação",
+            "Construir um pacote de pesquisa financeira reutilizável"
+          ],
+          "tags": [
+            "Contexto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M8",
+      "name": "Módulo 8: Engenharia do conhecimento e RAG",
+      "desc": "A terceira disciplina: ultrapassar as datas-limite de conhecimento com geração aumentada por recuperação (RAG), fragmentação inteligente, bases de dados vetoriais, pesquisa híbrida e reordenação.",
+      "chapters": [
+        {
+          "n": 15,
+          "slug": "rag-chunking-and-vector-databases",
+          "title": "RAG, Chunking de Documentos e Bancos Vetoriais",
+          "summary": "Como o RAG fundamenta os LLM nos seus próprios documentos da NSE, circulares da SEBI e diários de negociação através de fragmentação de documentos, modelos de embeddings e bases de dados vetoriais.",
+          "learn": [
+            "Porque as datas-limite de conhecimento importam nos mercados",
+            "Como o RAG funciona de ponta a ponta",
+            "Processamento de documentos e fragmentação que respeita tabelas",
+            "Escolher modelos de embeddings",
+            "O que as bases de dados vetoriais armazenam realmente"
+          ],
+          "tags": [
+            "Geração aumentada (RAG)"
+          ]
+        },
+        {
+          "n": 16,
+          "slug": "hybrid-search-reranking-and-knowledge-bases",
+          "title": "Busca Híbrida, Reranking e Bases de Conhecimento Pessoais",
+          "summary": "Combinar pesquisa semântica e por palavras-chave para nunca perder tickers exatos da NSE, melhorar a precisão com reordenadores, decidir entre RAG e ajuste fino, e desenhar a sua biblioteca pessoal de pesquisa.",
+          "learn": [
+            "Pontos fortes e pontos cegos da pesquisa semântica",
+            "Pesquisa por palavras-chave (BM25) e híbrida",
+            "Como a reordenação melhora as k melhores evidências",
+            "RAG versus ajuste fino para finanças",
+            "Desenhar uma base de conhecimento financeiro pessoal"
+          ],
+          "tags": [
+            "Geração aumentada (RAG)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M9",
+      "name": "Módulo 9: Engenharia de agentes",
+      "desc": "A quarta disciplina: passar de chatbots passivos para agentes orientados a objetivos, com planeamento, chamada de ferramentas, estado persistente e supervisão humana.",
+      "chapters": [
+        {
+          "n": 17,
+          "slug": "chatbots-workflows-and-agent-anatomy",
+          "title": "Chatbots vs. Workflows vs. Agentes e Anatomia de um Agente",
+          "summary": "A diferença clara entre chatbots, fluxos de trabalho determinísticos e agentes autónomos, os quatro componentes da anatomia de um agente e como os agentes decompõem os objetivos de pesquisa.",
+          "learn": [
+            "O que abrange a engenharia de agentes",
+            "Chatbots versus fluxos de trabalho versus agentes",
+            "Anatomia de um agente de IA",
+            "Papéis, objetivos e responsabilidades",
+            "Planeamento e decomposição de tarefas"
+          ],
+          "tags": [
+            "Agentes"
+          ]
+        },
+        {
+          "n": 18,
+          "slug": "tool-calling-memory-and-autonomy",
+          "title": "Tool Calling, Memória de Agente e Human-in-the-Loop",
+          "summary": "Como a chamada de ferramentas ou funções liga os LLM a cotações em direto e calculadoras, como os agentes acompanham o estado, os níveis de autonomia na negociação e o desenho do seu primeiro agente de pesquisa financeira.",
+          "learn": [
+            "Chamada de ferramentas e funções explicada",
+            "Memória do agente e estado de trabalho",
+            "Como os agentes tomam decisões",
+            "Supervisão humana e níveis de autonomia",
+            "Desenhar o seu primeiro agente de pesquisa financeira"
+          ],
+          "tags": [
+            "Agentes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M10",
+      "name": "Módulo 10: Engenharia do arnês",
+      "desc": "A quinta disciplina: envolver os modelos em bruto em espaços de trabalho disciplinados com acesso a ficheiros, ferramentas de terminal, ambientes isolados, ordens permanentes em AGENTS.md e hooks de políticas.",
+      "chapters": [
+        {
+          "n": 19,
+          "slug": "agent-harnesses-and-coding-workspaces",
+          "title": "Agent Harnesses: Modelo vs. Workspace e Acesso a Ferramentas",
+          "summary": "Porque o arnês importa tanto como o modelo, como funcionam os arneses modernos de programação e pesquisa como Claude Code e Codex, e como funciona o acesso seguro a ficheiros, pastas e terminal.",
+          "learn": [
+            "O que é um arnês de agente",
+            "Capacidade do modelo versus qualidade do arnês",
+            "Como funcionam Claude Code e Codex",
+            "Acesso controlado a ficheiros e pastas",
+            "Integração com o terminal e as aplicações"
+          ],
+          "tags": [
+            "Arnês"
+          ]
+        },
+        {
+          "n": 20,
+          "slug": "sandboxes-agents-md-and-hooks",
+          "title": "Sandboxes, AGENTS.md, Hooks e Skills Reutilizáveis",
+          "summary": "Configurar permissões e ambientes isolados, codificar as convenções da mesa em AGENTS.md / CLAUDE.md, automatizar verificações com hooks e skills, e preparar o seu espaço de trabalho financeiro.",
+          "learn": [
+            "Ferramentas, permissões e ambientes",
+            "Ambientes isolados e limitação do alcance dos danos",
+            "Ficheiros de regras AGENTS.md e CLAUDE.md",
+            "Hooks, skills e instruções reutilizáveis",
+            "Desenhar um espaço de trabalho de IA financeiro personalizado"
+          ],
+          "tags": [
+            "Arnês"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M11",
+      "name": "Módulo 11: Engenharia de ciclos",
+      "desc": "A sexta disciplina (parte A): construir ciclos fiáveis de planear-agir-observar-avaliar, raciocínio ReAct, autocorreção, novas tentativas inteligentes, regras de paragem e limites rigorosos de custo.",
+      "chapters": [
+        {
+          "n": 21,
+          "slug": "execution-loops-and-react",
+          "title": "Loop Engineering: Plan-Act-Observe e ReAct",
+          "summary": "Como os agentes iteram em ciclos de planear-agir-observar-avaliar, porque o padrão ReAct combina o raciocínio com a saída em direto das ferramentas e como os ciclos de feedback fechados melhoram a qualidade da pesquisa.",
+          "learn": [
+            "O que é a engenharia de ciclos",
+            "O ciclo de execução do agente",
+            "Ciclo planear-agir-observar-avaliar",
+            "O padrão ReAct em finanças",
+            "Ciclos de feedback fechados"
+          ],
+          "tags": [
+            "Ciclos"
+          ]
+        },
+        {
+          "n": 22,
+          "slug": "reflection-retries-and-cost-guards",
+          "title": "Autocorreção, Retentativas, Regras de Parada e Travas de Custo",
+          "summary": "Ensinar os agentes a refletir e verificar os seus próprios rascunhos, tratar erros de API com segurança, definir condições de paragem e limites de iteração, e evitar faturas de tokens descontroladas.",
+          "learn": [
+            "Passagens de reflexão e autocorreção",
+            "Novas tentativas inteligentes e recuperação de erros",
+            "Condições de paragem e limites de iteração",
+            "Evitar ciclos infinitos e picos de custo",
+            "Construir um ciclo iterativo de pesquisa financeira"
+          ],
+          "tags": [
+            "Ciclos"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M12",
+      "name": "Módulo 12: Engenharia de grafos",
+      "desc": "A sexta disciplina (parte B): orquestrar fluxos de trabalho de vários passos como nós explícitos, ramos condicionais, vias paralelas, grafos cíclicos e pontos de controlo humanos.",
+      "chapters": [
+        {
+          "n": 23,
+          "slug": "graph-engineering-nodes-and-branching",
+          "title": "Graph Engineering: Nós, Ramificação e Paralelismo",
+          "summary": "Modelar a pesquisa de negociação como um grafo de nós, arestas e estado partilhado, passando de passos sequenciais para ramificações condicionais segundo o regime de mercado e para a recolha paralela de dados.",
+          "learn": [
+            "O que resolve a engenharia de grafos",
+            "Nós, arestas e estado partilhado",
+            "Fluxos de trabalho sequenciais",
+            "Ramificação condicional segundo o regime de mercado",
+            "Execução paralela para sínteses mais rápidas"
+          ],
+          "tags": [
+            "Grafos"
+          ]
+        },
+        {
+          "n": 24,
+          "slug": "dags-stateful-graphs-and-six-disciplines",
+          "title": "DAGs, Grafos Cíclicos, Checkpoints e As Seis Disciplinas",
+          "summary": "Comparar os DAG com fluxos de trabalho cíclicos com estado, adicionar nós de encaminhamento e pontos de aprovação humana, e reunir as seis disciplinas de engenharia de IA num mapa de referência claro.",
+          "learn": [
+            "DAG versus fluxos cíclicos com estado",
+            "Nós de encaminhamento e decisão",
+            "Pontos de controlo e portas de aprovação humana",
+            "Grafo de pesquisa financeira de vários passos",
+            "Comparação das seis disciplinas de engenharia de IA"
+          ],
+          "tags": [
+            "Grafos"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M13",
+      "name": "Módulo 13: API, MCP, CLI e skills de agentes",
+      "desc": "Ligar a IA à infraestrutura real do mercado através de API REST, fluxos WebSocket em direto, cargas JSON, segurança de API, Model Context Protocol (MCP), CLI e skills reutilizáveis.",
+      "chapters": [
+        {
+          "n": 25,
+          "slug": "apis-rest-websockets-and-json",
+          "title": "APIs, REST, WebSockets, JSON e Autenticação",
+          "summary": "Como os sistemas de software comunicam: instantâneos REST versus fluxos de ticks WebSocket em direto, ler cargas JSON sem ser programador e manter seguras as chaves de API da corretora.",
+          "learn": [
+            "O que é uma API em linguagem simples",
+            "API REST para instantâneos a pedido",
+            "WebSockets para transmitir preços em direto",
+            "JSON e dados de mercado estruturados",
+            "Chaves de API, tokens e autenticação segura"
+          ],
+          "tags": [
+            "Conectividade"
+          ]
+        },
+        {
+          "n": 26,
+          "slug": "mcp-cli-and-agent-skills",
+          "title": "MCP, CLIs e Skills Reutilizáveis para Agentes Financeiros",
+          "summary": "Como o Model Context Protocol (MCP) funciona como o USB-C das aplicações de IA, como se ligam anfitriões, clientes e servidores, comparação entre MCP, CLI e API diretas, e empacotamento de skills financeiras para agentes.",
+          "learn": [
+            "O que é o MCP e porque importa",
+            "Anfitriões, clientes e servidores MCP",
+            "Interfaces de linha de comandos (CLI) para agentes",
+            "Compromissos entre MCP, CLI e API direta",
+            "Criar skills financeiras reutilizáveis para agentes"
+          ],
+          "tags": [
+            "Conectividade"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M14",
+      "name": "Módulo 14: Programação assistida por IA e vibe coding",
+      "desc": "Criar ferramentas financeiras personalizadas sem experiência prévia de programação: compreender o vibe coding, o ecossistema financeiro de Python, especificações claras, depuração, Git e verificação.",
+      "chapters": [
+        {
+          "n": 27,
+          "slug": "vibe-coding-and-python-concepts",
+          "title": "Vibe Coding, Agentes de Código e Python para Traders",
+          "summary": "Como quem não é programador cria screeners e painéis reais com agentes de programação de IA, navega em ficheiros e terminais com segurança e compreende conceptualmente as bibliotecas de Python através das finanças.",
+          "learn": [
+            "O que significa realmente o vibe coding",
+            "Como funcionam os agentes de programação de IA",
+            "Ficheiros, pastas e terminais desmistificados",
+            "Compreender Python conceptualmente através das finanças",
+            "Bibliotecas, pacotes e ambientes"
+          ],
+          "tags": [
+            "Programação com IA"
+          ]
+        },
+        {
+          "n": 28,
+          "slug": "specs-debugging-git-and-review",
+          "title": "Especificações, Depuração, Git e Auditoria de Ferramentas IA",
+          "summary": "Traduzir ideias de negociação em especificações precisas, desenhar a sua primeira aplicação financeira, depurar erros juntamente com a IA, proteger o trabalho com Git e auditar cada fórmula.",
+          "learn": [
+            "Converter ideias de negociação em especificações",
+            "Desenhar a sua primeira aplicação financeira",
+            "Ler erros e depurar com IA",
+            "Git e GitHub como rede de segurança",
+            "Testar e rever ferramentas geradas por IA"
+          ],
+          "tags": [
+            "Programação com IA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M15",
+      "name": "Módulo 15: Automatização de fluxos de trabalho com IA",
+      "desc": "Colocar a sua mesa digital em piloto automático com construtores visuais como o n8n, disparadores, webhooks, agendamentos cron, atualizações de folhas de cálculo e alertas pré-mercado para Telegram, Slack e e-mail.",
+      "chapters": [
+        {
+          "n": 29,
+          "slug": "workflow-automation-n8n-and-triggers",
+          "title": "Automação de Fluxos, n8n, Webhooks e Cron Jobs",
+          "summary": "Automatização visual de fluxos de trabalho com o n8n, ligação de disparadores e ações, reação instantânea com webhooks e agendamento de rotinas de mercado repetíveis com tarefas cron.",
+          "learn": [
+            "O que permite a automatização de fluxos de trabalho",
+            "n8n e construtores visuais de fluxos",
+            "Disparadores, ações e mapeamento de dados",
+            "Webhooks para alertas baseados em eventos",
+            "Tarefas agendadas e trabalhos cron"
+          ],
+          "tags": [
+            "Automatização"
+          ]
+        },
+        {
+          "n": 30,
+          "slug": "sheets-alerts-and-premarket-workflows",
+          "title": "Planilhas, Alertas e Fluxos Pré-Mercado Orientados a Eventos",
+          "summary": "Automatizar a pesquisa no navegador, o registo no Excel e no Google Sheets, os relatórios estruturados por e-mail e os alertas de Telegram, Discord e Slack para construir uma rotina financeira pré-mercado completa.",
+          "learn": [
+            "Automatização da pesquisa no navegador",
+            "Automatização do Excel e do Google Sheets",
+            "Geração automatizada de e-mails e relatórios",
+            "Alertas de Telegram, Discord e Slack",
+            "Fluxos financeiros pré-mercado baseados em eventos"
+          ],
+          "tags": [
+            "Automatização"
+          ]
+        }
+      ]
+    }
+  ]
+}

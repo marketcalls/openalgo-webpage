@@ -1,0 +1,387 @@
+{
+  "course": "agentic-ai-trading-desk",
+  "locale": "fr",
+  "parts": [
+    {
+      "id": "A",
+      "name": "IA Appliquée aux Marchés Financiers",
+      "desc": "Modules 16–19 : Recherche fondamentale, intelligence technique, analytique d'options et backtesting quantitatif honnête.",
+      "chapters": [
+        {
+          "n": 1,
+          "slug": "ai-fundamental-analysis",
+          "title": "IA pour l'Analyse Fondamentale",
+          "summary": "Attribuez une persona d'analyste fondamental structurée pour lire rapports annuels, bilans, comptes de résultat, flux de trésorerie et ratios clés.",
+          "learn": [
+            "Persona d'Analyste Fondamental",
+            "Lire les Rapports Annuels avec l'IA",
+            "Bilan et Compte de Résultat",
+            "Contrôle des Flux de Trésorerie",
+            "Ratios Financiers avec l'IA"
+          ],
+          "tags": [
+            "Fondamental"
+          ]
+        },
+        {
+          "n": 2,
+          "slug": "earnings-peer-research-reports",
+          "title": "Résultats, Comparaison Sectorielle et Rapports",
+          "summary": "Analysez résultats trimestriels, transcriptions de conférences, changements de ton de la direction et pairs sectoriels pour rédiger des mémos structurés.",
+          "learn": [
+            "Analyse des Résultats Trimestriels",
+            "Transcriptions de Concalls",
+            "Changements de Ton Managérial",
+            "Comparaison du Secteur IT Indien",
+            "Mémo Complet de Recherche Actions"
+          ],
+          "tags": [
+            "Fondamental"
+          ]
+        },
+        {
+          "n": 3,
+          "slug": "ai-technical-analysis-scanners",
+          "title": "Analyse Technique IA, Ampleur et Rotation Sectorielle",
+          "summary": "Utilisez l'analyse multimodale des graphiques, les règles objectives de price action, les scanners, l'ampleur NSE et la rotation sectorielle.",
+          "learn": [
+            "Analyse Multimodale de Graphiques",
+            "Price Action avec l'IA",
+            "Scanners d'Indicateurs",
+            "Ampleur NSE et Ratio A/D",
+            "Suivi de Rotation Sectorielle"
+          ],
+          "tags": [
+            "Technique"
+          ]
+        },
+        {
+          "n": 4,
+          "slug": "market-intelligence-regimes-briefings",
+          "title": "Flux d'Ordres, Sentiment, Régimes et Briefings Quotidiens",
+          "summary": "Combinez Market Profile, flux d'ordres, sentiment des actualités et détection de régime dans des briefings automatisés NIFTY et BANKNIFTY.",
+          "learn": [
+            "Market Profile et Flux d'Ordres",
+            "Filtrage Actualités et Sentiment",
+            "Détection de Régime de Marché",
+            "Assistant de Suivi en Temps Réel",
+            "Briefings Quotidiens NIFTY"
+          ],
+          "tags": [
+            "Technique"
+          ]
+        },
+        {
+          "n": 5,
+          "slug": "ai-options-chain-oi-greeks",
+          "title": "IA pour Chaînes d'Options, OI, IV et Grecques",
+          "summary": "Traduisez les chaînes d'options NSE en langage clair : murs d'Open Interest, variation intrajournalière d'OI, régimes d'IV et Delta, Gamma, Theta, Vega.",
+          "learn": [
+            "Structurer les Données d'Options",
+            "Lire les Chaînes d'Options NSE",
+            "Signaux OI et Change in OI",
+            "Volatilité Implicite et IV Crush",
+            "Grecques Expliquées Simplement"
+          ],
+          "tags": [
+            "Options sur titres"
+          ]
+        },
+        {
+          "n": 6,
+          "slug": "options-payoffs-hedging-risk-agents",
+          "title": "Payoffs d'Options, Spreads et Agents de Risque",
+          "summary": "Concevez des calculateurs conceptuels de payoff, des spreads verticaux à risque défini, des agents de suivi des Grecques et des tableaux de risque.",
+          "learn": [
+            "Calculateur Conceptuel de Payoff",
+            "Spreads Verticaux et Couverture",
+            "Agent de Suivi des Grecques",
+            "Risque Options de Portefeuille",
+            "Tableau de Bord Options"
+          ],
+          "tags": [
+            "Options sur titres"
+          ]
+        },
+        {
+          "n": 7,
+          "slug": "ai-quantitative-trading-backtesting",
+          "title": "Règles Quantitatives, Backtesting et Coûts Réels",
+          "summary": "Transformez des idées graphiques en règles claires en Python, Pine Script ou AmiBroker AFL, vérifiez les données et déduisez les coûts réels NSE.",
+          "learn": [
+            "Persona de Chercheur Quant",
+            "Règles Objectives de Trading",
+            "Concepts Python, Pine Script et AFL",
+            "CAGR, Drawdown, Sharpe et Sortino",
+            "Courtage, STT et Slippage",
+            "Surapprentissage et Curve Fitting"
+          ],
+          "tags": [
+            "Quantitatif"
+          ]
+        },
+        {
+          "n": 8,
+          "slug": "backtest-validation-sbin-case-study",
+          "title": "Validation Quant, Monte Carlo et Étude SBIN",
+          "summary": "Protégez-vous des biais futurs et de survie avec le walk-forward, les cartes de stabilité, Monte Carlo et l'étude réelle 10 ans SBIN Supertrend.",
+          "learn": [
+            "Biais Futur et de Survie",
+            "Out-of-Sample et Walk-Forward",
+            "Plateaux de Stabilité",
+            "Simulation Monte Carlo",
+            "Étude SBIN Supertrend 10 Ans"
+          ],
+          "tags": [
+            "Quantitatif"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Traders Numériques et Société Multi-Agents",
+      "desc": "Modules 20–22 : Agents de l'écosystème de trading OpenAlgo, sécurité Sandbox, orchestration multi-agents et comité numérique d'investissement.",
+      "chapters": [
+        {
+          "n": 9,
+          "slug": "openalgo-ecosystem-live-agents",
+          "title": "Écosystème OpenAlgo et Agents de Suivi en Direct",
+          "summary": "Comprenez OpenAlgo comme un écosystème complet de trading open-source, son architecture indépendante du courtier, APIs, MCP, CLI et moniteurs en lecture seule.",
+          "learn": [
+            "Écosystème de Trading OpenAlgo",
+            "Architecture Indépendante du Courtier",
+            "OpenAlgo APIs, MCP et CLI",
+            "Flux Historiques et Temps Réel",
+            "Agents Marché et Portefeuille"
+          ],
+          "tags": [
+            "OpenAlgo"
+          ]
+        },
+        {
+          "n": 10,
+          "slug": "paper-trading-risk-controls-kill-switches",
+          "title": "Journal de Trading, Sandbox et Kill Switches",
+          "summary": "Créez un journal de trading IA, testez dans OpenAlgo Sandbox, séparez les règles déterministes et imposez approbation humaine et kill switches.",
+          "learn": [
+            "Journal de Trading IA",
+            "Sandbox et Paper Trading",
+            "Règles Déterministes de Trading",
+            "Approbation Humaine Obligatoire",
+            "Contrôles de Risque et Kill Switches"
+          ],
+          "tags": [
+            "OpenAlgo"
+          ]
+        },
+        {
+          "n": 11,
+          "slug": "multi-agent-systems-orchestration",
+          "title": "Architecture Multi-Agents et Orchestration",
+          "summary": "Dépassez le prompt surchargé en répartissant la recherche entre sous-agents spécialisés coordonnés par un superviseur avec passages structurés.",
+          "learn": [
+            "Pourquoi les Systèmes Multi-Agents",
+            "Sous-Agents et Délégation",
+            "Modèles d'Orchestration",
+            "Superviseur et Agents Travailleurs",
+            "Passages Structurés entre Agents"
+          ],
+          "tags": [
+            "Multi-Agents"
+          ]
+        },
+        {
+          "n": 12,
+          "slug": "parallel-research-debate-consensus",
+          "title": "Mémoire Partagée, Débat et Consensus",
+          "summary": "Concevez mémoire partagée vs indépendante, lancez des recherches parallèles, arbitrez via débat Bull vs Bear et maîtrisez les coûts en tokens.",
+          "learn": [
+            "Mémoire Partagée vs Indépendante",
+            "Agents de Recherche Parallèle",
+            "Débat et Consensus",
+            "Résoudre les Signaux Contradictoires",
+            "Coût et Performance Multi-Agents"
+          ],
+          "tags": [
+            "Multi-Agents"
+          ]
+        },
+        {
+          "n": 13,
+          "slug": "specialist-financial-analyst-agents",
+          "title": "Agents Spécialistes de Recherche Financière",
+          "summary": "Concevez les cinq personas clés d'un desk numérique : Fondamental, Technique, Quantitatif, Actualités/Sentiment et Macroéconomique.",
+          "learn": [
+            "Agent Analyste Fondamental",
+            "Agent Analyste Technique",
+            "Agent Recherche Quantitative",
+            "Agent Actualités et Sentiment",
+            "Agent Macroéconomique"
+          ],
+          "tags": [
+            "Société"
+          ]
+        },
+        {
+          "n": 14,
+          "slug": "digital-investment-committee",
+          "title": "Risque, Avocat du Diable et Comité Numérique",
+          "summary": "Ajoutez les agents Options, Portefeuille, Gestion du Risque et Avocat du Diable sous un agent CIO pour soumettre chaque thèse à un examen strict.",
+          "learn": [
+            "Agent Recherche Options",
+            "Agent Gestion de Portefeuille",
+            "Veto de l'Agent Risque",
+            "Agent Avocat du Diable",
+            "Agent CIO et Comité d'Investissement"
+          ],
+          "tags": [
+            "Société"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Évaluation, Sécurité et Exploitation Fiable",
+      "desc": "Modules 23–25 : Évaluations IA financières, défense contre prompt injection, limites de capital, déploiement local/cloud et budgets tokens.",
+      "chapters": [
+        {
+          "n": 15,
+          "slug": "ai-evals-ground-truth-rubrics",
+          "title": "Évaluations IA, Vérité Terrain et Grilles de Notation",
+          "summary": "Distinguez évaluations IA et backtests, constituez des jeux de vérité terrain financière et notez précision et cohérence avec LLM-as-a-Judge.",
+          "learn": [
+            "Que Sont les Évaluations IA ?",
+            "Evals vs Backtesting",
+            "Jeux de Vérité Terrain",
+            "Précision, Fiabilité et Cohérence",
+            "Grilles et LLM-as-a-Judge"
+          ],
+          "tags": [
+            "Évaluations"
+          ]
+        },
+        {
+          "n": 16,
+          "slug": "testing-hallucinations-model-tradeoffs",
+          "title": "Précision des Outils, Hallucinations et Modèles",
+          "summary": "Inspectez les traces d'exécution, bloquez les chiffres inventés, lancez des tests de régression et équilibrez coût, latence et qualité des modèles.",
+          "learn": [
+            "Évaluer le Choix des Outils",
+            "Détecter les Hallucinations Financières",
+            "Lire les Traces d'Exécution",
+            "Tests de Régression",
+            "Comparer Modèles : Coût et Qualité"
+          ],
+          "tags": [
+            "Évaluations"
+          ]
+        },
+        {
+          "n": 17,
+          "slug": "ai-security-prompt-injection-privacy",
+          "title": "Sécurité IA, Prompt Injection et Protection des Clés",
+          "summary": "Protégez votre desk contre le prompt injection dans les pages web, évitez les fuites de données, isolez les clés courtier et appliquez le moindre privilège.",
+          "learn": [
+            "Risques de Sécurité IA",
+            "Prompt Injection en Finance",
+            "Fuites de Données et Confidentialité",
+            "Protection des Clés API",
+            "Accès au Moindre Privilège"
+          ],
+          "tags": [
+            "Sécurité"
+          ]
+        },
+        {
+          "n": 18,
+          "slug": "sandboxing-capital-limits-governance",
+          "title": "Sandboxing, Limites de Capital et Gouvernance",
+          "summary": "Restreignez les outils dans des sandboxes, bloquez les ordres non autorisés par des plafonds stricts en code et tenez des journaux d'audit immuables.",
+          "learn": [
+            "Sandboxing et Restrictions",
+            "Empêcher les Ordres Non Autorisés",
+            "Limites de Position et Capital",
+            "Journaux d'Audit Immuables",
+            "Gouvernance IA Responsable"
+          ],
+          "tags": [
+            "Sécurité"
+          ]
+        },
+        {
+          "n": 19,
+          "slug": "deploying-scheduled-agents-observability",
+          "title": "Déploiement Local vs Cloud et Agents Planifiés",
+          "summary": "Choisissez entre machine locale et serveur cloud, comprenez Docker, VMs et microVMs, lancez des routines planifiées et suivez l'observabilité.",
+          "learn": [
+            "Exécuter des Agents en Local",
+            "Déploiement Serveur Cloud",
+            "Concepts Docker, VMs et microVMs",
+            "Agents Persistants et Planifiés",
+            "Bases d'Observabilité"
+          ],
+          "tags": [
+            "Exploitation"
+          ]
+        },
+        {
+          "n": 20,
+          "slug": "monitoring-recovery-token-budgets",
+          "title": "Observabilité, Reprise sur Panne et Budgets Tokens",
+          "summary": "Exploitez un desk quotidien résilient avec journaux et traces, reprise sûre après coupure de flux, budgets tokens quotidiens et mises à jour contrôlées.",
+          "learn": [
+            "Journaux, Traces et Tableaux",
+            "Pannes et Reprise Sûre",
+            "Budgets Tokens et Coûts",
+            "Mise à Jour Modèles et Skills",
+            "Exploiter un Desk Fiable"
+          ],
+          "tags": [
+            "Exploitation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Plans de Projets Finaux (Blueprints)",
+      "desc": "Module 26 : Dix plans architecturaux complets, d'un assistant personnel de recherche jusqu'à votre propre société numérique de traders.",
+      "chapters": [
+        {
+          "n": 21,
+          "slug": "capstones-research-options-quant-lab",
+          "title": "Plans 1–5 : Recherche, Options et Quant Lab",
+          "summary": "Cinq plans de systèmes d'intelligence en lecture seule : Connaissances Financières, Recherche Actions, Tableau de Marché, Options et Quant Lab.",
+          "learn": [
+            "Assistant Connaissances Financières",
+            "Recherche Actions Automatisée",
+            "Tableau de Bord Marché",
+            "Assistant Analytique Options",
+            "Laboratoire Quant IA"
+          ],
+          "tags": [
+            "Projets"
+          ]
+        },
+        {
+          "n": 22,
+          "slug": "capstones-trading-desk-digital-society",
+          "title": "Plans 6–10 : Votre Société Numérique de Traders",
+          "summary": "Cinq plans opérationnels : Journal de Trading Automatisé, Gestionnaire de Risque, Paper Trading IA, Comité Multi-Agents et Société Numérique.",
+          "learn": [
+            "Journal de Trading Automatisé",
+            "Gestionnaire de Risque Numérique",
+            "Système de Paper Trading IA",
+            "Comité Multi-Agents",
+            "Votre Société Numérique de Traders"
+          ],
+          "tags": [
+            "Projets"
+          ]
+        }
+      ]
+    }
+  ]
+}

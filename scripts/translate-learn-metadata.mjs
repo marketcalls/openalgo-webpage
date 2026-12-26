@@ -21,6 +21,8 @@ const COURSES = Object.freeze({
   "risk-management": "riskCurriculum.js",
   "trading-psychology": "psychologyCurriculum.js",
   openscript: "openscriptCurriculum.js",
+  "agentic-ai-foundations": "agenticAiFoundationsCurriculum.js",
+  "agentic-ai-trading-desk": "agenticAiTradingDeskCurriculum.js",
 });
 
 const LOCALES = Object.freeze([

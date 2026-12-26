@@ -1,0 +1,387 @@
+{
+  "course": "agentic-ai-trading-desk",
+  "locale": "es",
+  "parts": [
+    {
+      "id": "A",
+      "name": "IA Aplicada a los Mercados Financieros",
+      "desc": "Módulos 16–19: Investigación fundamental, inteligencia técnica, analítica de opciones y backtesting cuantitativo honesto.",
+      "chapters": [
+        {
+          "n": 1,
+          "slug": "ai-fundamental-analysis",
+          "title": "IA para Análisis Fundamental",
+          "summary": "Asigna una persona de analista fundamental estructurada para leer informes anuales, balances, estados de resultados, flujos de caja y ratios financieros clave.",
+          "learn": [
+            "Persona de Analista Fundamental",
+            "Leer Informes Anuales con IA",
+            "Balances y Estados de Resultados",
+            "Verificación de Flujo de Caja",
+            "Ratios Financieros con IA"
+          ],
+          "tags": [
+            "Fundamentales"
+          ]
+        },
+        {
+          "n": 2,
+          "slug": "earnings-peer-research-reports",
+          "title": "Resultados, Comparación de Pares e Informes",
+          "summary": "Analiza resultados trimestrales, transcripciones de llamadas de resultados, cambios de tono directivo y competidores del sector para redactar memos de investigación.",
+          "learn": [
+            "Análisis de Resultados Trimestrales",
+            "Transcripciones de Concalls",
+            "Detectar Cambios de Tono",
+            "Comparación del Sector TI Indio",
+            "Memo Integral de Investigación"
+          ],
+          "tags": [
+            "Fundamentales"
+          ]
+        },
+        {
+          "n": 3,
+          "slug": "ai-technical-analysis-scanners",
+          "title": "Análisis Técnico con IA, Amplitud y Rotación Sectorial",
+          "summary": "Combina análisis multimodal de gráficos, reglas objetivas de acción del precio, escáneres de indicadores, amplitud del NSE y rotación sectorial.",
+          "learn": [
+            "Análisis Multimodal de Gráficos",
+            "Acción del Precio con IA",
+            "Escáneres de Indicadores",
+            "Amplitud NSE y Ratio A/D",
+            "Seguimiento de Rotación Sectorial"
+          ],
+          "tags": [
+            "Técnico"
+          ]
+        },
+        {
+          "n": 4,
+          "slug": "market-intelligence-regimes-briefings",
+          "title": "Flujo de Órdenes, Sentimiento, Regímenes y Resúmenes Diarios",
+          "summary": "Integra Market Profile, flujo de órdenes, sentimiento de noticias y detección de regímenes en boletines diarios automatizados de NIFTY y BANKNIFTY.",
+          "learn": [
+            "Market Profile y Flujo de Órdenes",
+            "Filtro de Noticias y Sentimiento",
+            "Detección de Régimen de Mercado",
+            "Asistente de Monitoreo en Vivo",
+            "Resúmenes Diarios NIFTY"
+          ],
+          "tags": [
+            "Técnico"
+          ]
+        },
+        {
+          "n": 5,
+          "slug": "ai-options-chain-oi-greeks",
+          "title": "IA para Cadenas de Opciones, OI, IV y Griegas",
+          "summary": "Traduce cadenas de opciones del NSE a lenguaje claro leyendo muros de Open Interest, cambio intradía de OI, regímenes de IV y Delta, Gamma, Theta y Vega.",
+          "learn": [
+            "Estructurar Datos de Opciones",
+            "Leer Cadenas de Opciones NSE",
+            "Señales de OI y Cambio de OI",
+            "Volatilidad Implícita e IV Crush",
+            "Griegas Explicadas con Claridad"
+          ],
+          "tags": [
+            "Opciones"
+          ]
+        },
+        {
+          "n": 6,
+          "slug": "options-payoffs-hedging-risk-agents",
+          "title": "Payoffs de Opciones, Spreads y Agentes de Riesgo",
+          "summary": "Diseña calculadoras conceptuales de payoff, spreads verticales de riesgo definido, agentes de monitoreo de Griegas y paneles de riesgo de cartera.",
+          "learn": [
+            "Calculadora Conceptual de Payoff",
+            "Spreads Verticales y Cobertura",
+            "Agente de Monitoreo de Griegas",
+            "Riesgo de Opciones en Cartera",
+            "Panel de Inteligencia de Opciones"
+          ],
+          "tags": [
+            "Opciones"
+          ]
+        },
+        {
+          "n": 7,
+          "slug": "ai-quantitative-trading-backtesting",
+          "title": "Reglas Cuantitativas, Backtesting y Costos Reales",
+          "summary": "Convierte ideas visuales en reglas sin ambigüedad en Python, Pine Script o AmiBroker AFL, valida la calidad de los datos y descuenta costos reales del NSE.",
+          "learn": [
+            "Persona de Investigador Quant",
+            "Reglas Objetivas de Trading",
+            "Conceptos Python, Pine Script y AFL",
+            "CAGR, Drawdown, Sharpe y Sortino",
+            "Comisiones, STT y Slippage",
+            "Sobreajuste y Curve Fitting"
+          ],
+          "tags": [
+            "Cuantitativo"
+          ]
+        },
+        {
+          "n": 8,
+          "slug": "backtest-validation-sbin-case-study",
+          "title": "Validación Quant, Monte Carlo y Caso SBIN",
+          "summary": "Protégete del sesgo futuro y de supervivencia con análisis walk-forward, mapas de estabilidad, simulaciones Monte Carlo y el caso real de 10 años de SBIN Supertrend.",
+          "learn": [
+            "Sesgo Futuro y de Supervivencia",
+            "Out-of-Sample y Walk-Forward",
+            "Mesetas de Estabilidad",
+            "Simulación Monte Carlo",
+            "Estudio SBIN Supertrend 10 Años"
+          ],
+          "tags": [
+            "Cuantitativo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Traders Digitales y Sociedad Multi-Agente",
+      "desc": "Módulos 20–22: Agentes del ecosistema de trading OpenAlgo, seguridad Sandbox, orquestación multi-agente y comité digital de inversiones.",
+      "chapters": [
+        {
+          "n": 9,
+          "slug": "openalgo-ecosystem-live-agents",
+          "title": "Ecosistema OpenAlgo y Agentes de Monitoreo en Vivo",
+          "summary": "Comprende OpenAlgo como un ecosistema completo de trading open-source, su arquitectura agnóstica al bróker, APIs, MCP, CLI y monitores de solo lectura.",
+          "learn": [
+            "Ecosistema de Trading OpenAlgo",
+            "Arquitectura Agnóstica al Bróker",
+            "OpenAlgo APIs, MCP y CLI",
+            "Datos Históricos y en Tiempo Real",
+            "Agentes de Mercado y Cartera"
+          ],
+          "tags": [
+            "OpenAlgo"
+          ]
+        },
+        {
+          "n": 10,
+          "slug": "paper-trading-risk-controls-kill-switches",
+          "title": "Diario de Trading, Sandbox e Interruptores de Emergencia",
+          "summary": "Crea un diario de trading con IA, prueba flujos en OpenAlgo Sandbox, separa reglas deterministas del razonamiento IA y exige aprobación humana y kill switches.",
+          "learn": [
+            "Diario de Trading con IA",
+            "Sandbox y Paper Trading",
+            "Reglas Deterministas de Trading",
+            "Aprobación Humana Obligatoria",
+            "Controles de Riesgo y Kill Switches"
+          ],
+          "tags": [
+            "OpenAlgo"
+          ]
+        },
+        {
+          "n": 11,
+          "slug": "multi-agent-systems-orchestration",
+          "title": "Arquitectura Multi-Agente y Orquestación",
+          "summary": "Supera el prompt sobrecargado descomponiendo la investigación en subagentes especializados coordinados por un agente supervisor con entregas auditables.",
+          "learn": [
+            "Por Qué Sistemas Multi-Agente",
+            "Subagentes y Delegación",
+            "Patrones de Orquestación",
+            "Agentes Supervisor y Trabajadores",
+            "Entregas Estructuradas entre Agentes"
+          ],
+          "tags": [
+            "Multi-Agente"
+          ]
+        },
+        {
+          "n": 12,
+          "slug": "parallel-research-debate-consensus",
+          "title": "Memoria Compartida, Debate y Consenso",
+          "summary": "Diseña memoria compartida frente a independiente, ejecuta carriles paralelos de investigación, usa debates Bull vs Bear y controla costos de tokens.",
+          "learn": [
+            "Memoria Compartida vs Independiente",
+            "Agentes de Investigación Paralela",
+            "Debate y Consenso entre Agentes",
+            "Resolver Señales Contradictorias",
+            "Costo y Rendimiento Multi-Agente"
+          ],
+          "tags": [
+            "Multi-Agente"
+          ]
+        },
+        {
+          "n": 13,
+          "slug": "specialist-financial-analyst-agents",
+          "title": "Agentes Especialistas de Investigación Financiera",
+          "summary": "Diseña las cinco personas especialistas clave de una mesa digital: Fundamental, Técnico, Cuantitativo, Noticias/Sentimiento y Macroeconómico.",
+          "learn": [
+            "Agente Analista Fundamental",
+            "Agente Analista Técnico",
+            "Agente de Investigación Quant",
+            "Agente de Noticias y Sentimiento",
+            "Agente Macroeconómico"
+          ],
+          "tags": [
+            "Sociedad"
+          ]
+        },
+        {
+          "n": 14,
+          "slug": "digital-investment-committee",
+          "title": "Riesgo, Abogado del Diablo y Comité Digital de Inversiones",
+          "summary": "Añade agentes de Opciones, Cartera, Gestión de Riesgos y Abogado del Diablo bajo un agente CIO para someter cada tesis a escrutinio riguroso.",
+          "learn": [
+            "Agente de Opciones",
+            "Agente de Gestión de Cartera",
+            "Veto del Agente de Riesgo",
+            "Agente Abogado del Diablo",
+            "Agente CIO y Comité Digital"
+          ],
+          "tags": [
+            "Sociedad"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Evaluación, Seguridad y Operación Confiable",
+      "desc": "Módulos 23–25: Evaluaciones de IA financiera, defensa contra prompt injection, límites de capital, despliegue local/nube y presupuestos de tokens.",
+      "chapters": [
+        {
+          "n": 15,
+          "slug": "ai-evals-ground-truth-rubrics",
+          "title": "Evaluaciones de IA, Ground Truth y Rúbricas",
+          "summary": "Distingue evaluaciones de IA frente a backtests, crea conjuntos de verdad base financiera y mide precisión y consistencia con rúbricas y LLM-as-a-Judge.",
+          "learn": [
+            "¿Qué Son las Evaluaciones de IA?",
+            "Evals vs Backtesting",
+            "Datasets de Verdad Base",
+            "Precisión, Fiabilidad y Consistencia",
+            "Rúbricas y LLM-as-a-Judge"
+          ],
+          "tags": [
+            "Evaluaciones"
+          ]
+        },
+        {
+          "n": 16,
+          "slug": "testing-hallucinations-model-tradeoffs",
+          "title": "Precisión de Herramientas, Alucinaciones y Modelos",
+          "summary": "Inspecciona trazas de ejecución, detecta cifras inventadas, ejecuta pruebas de regresión y equilibra costo, latencia y calidad entre modelos.",
+          "learn": [
+            "Evaluar Selección de Herramientas",
+            "Detectar Alucinaciones Financieras",
+            "Leer Trazas de Ejecución",
+            "Pruebas de Regresión",
+            "Comparar Modelos: Costo y Calidad"
+          ],
+          "tags": [
+            "Evaluaciones"
+          ]
+        },
+        {
+          "n": 17,
+          "slug": "ai-security-prompt-injection-privacy",
+          "title": "Seguridad de IA, Prompt Injection y Credenciales",
+          "summary": "Protege tu mesa contra prompt injection en webs y documentos, evita fugas de datos, aísla credenciales del bróker y aplica mínimo privilegio.",
+          "learn": [
+            "Riesgos de Seguridad en IA",
+            "Prompt Injection en Finanzas",
+            "Fuga de Datos y Privacidad",
+            "Protección de API Keys",
+            "Acceso de Mínimo Privilegio"
+          ],
+          "tags": [
+            "Seguridad"
+          ]
+        },
+        {
+          "n": 18,
+          "slug": "sandboxing-capital-limits-governance",
+          "title": "Sandboxing, Límites de Capital y Gobernanza",
+          "summary": "Restringe herramientas dentro de sandboxes, impide operaciones no autorizadas con topes estrictos de capital en código y mantén registros de auditoría inmutables.",
+          "learn": [
+            "Sandboxing y Restricciones",
+            "Evitar Operaciones No Autorizadas",
+            "Límites de Posición y Capital",
+            "Registros de Auditoría Inmutables",
+            "Gobernanza Responsable de IA"
+          ],
+          "tags": [
+            "Seguridad"
+          ]
+        },
+        {
+          "n": 19,
+          "slug": "deploying-scheduled-agents-observability",
+          "title": "Despliegue Local vs Nube y Agentes Programados",
+          "summary": "Elige entre hardware local y servidores en la nube, comprende Docker, VMs y microVMs, ejecuta rutinas programadas y aplica observabilidad básica.",
+          "learn": [
+            "Ejecutar Agentes en Local",
+            "Despliegue en la Nube",
+            "Concepto Docker, VMs y microVMs",
+            "Agentes Persistentes y Programados",
+            "Observabilidad Básica"
+          ],
+          "tags": [
+            "Operación"
+          ]
+        },
+        {
+          "n": 20,
+          "slug": "monitoring-recovery-token-budgets",
+          "title": "Observabilidad, Recuperación y Presupuestos de Tokens",
+          "summary": "Opera una mesa diaria resiliente con logs y trazas, recuperación segura ante caídas de feeds, presupuestos diarios de tokens y actualizaciones controladas.",
+          "learn": [
+            "Logs, Trazas y Paneles",
+            "Fallos y Recuperación Segura",
+            "Presupuestos de Tokens y Costos",
+            "Actualización de Modelos y Skills",
+            "Operar una Mesa Confiable"
+          ],
+          "tags": [
+            "Operación"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Proyectos Finales (Blueprints)",
+      "desc": "Módulo 26: Diez planos arquitectónicos completos desde un asistente personal de investigación hasta tu propia sociedad digital de traders.",
+      "chapters": [
+        {
+          "n": 21,
+          "slug": "capstones-research-options-quant-lab",
+          "title": "Proyectos Finales 1–5: Investigación, Opciones y Quant Lab",
+          "summary": "Cinco planos de sistemas de inteligencia de solo lectura: Conocimiento Financiero, Investigación de Renta Variable, Panel de Mercado, Opciones y Quant Lab.",
+          "learn": [
+            "Asistente de Conocimiento Financiero",
+            "Investigación Bursátil Automatizada",
+            "Panel de Inteligencia de Mercado",
+            "Asistente de Analítica de Opciones",
+            "Laboratorio Quant con IA"
+          ],
+          "tags": [
+            "Proyectos"
+          ]
+        },
+        {
+          "n": 22,
+          "slug": "capstones-trading-desk-digital-society",
+          "title": "Proyectos Finales 6–10: Tu Sociedad Digital de Traders",
+          "summary": "Cinco planos operativos: Diario de Trading Automatizado, Gestor Digital de Riesgo, Paper Trading con IA, Comité Multi-Agente y Sociedad Digital.",
+          "learn": [
+            "Diario de Trading Automatizado",
+            "Gestor Digital de Riesgo",
+            "Sistema de Paper Trading con IA",
+            "Comité Multi-Agente de Inversión",
+            "Tu Sociedad Digital de Traders"
+          ],
+          "tags": [
+            "Proyectos"
+          ]
+        }
+      ]
+    }
+  ]
+}

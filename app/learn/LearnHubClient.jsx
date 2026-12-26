@@ -20,6 +20,8 @@ const COURSES = [
   { id: "tax", n: 9, route: "/taxation", level: "beginner", color: "text-tertiary", ring: "hsl(140 72% 53% / 0.5)", grad: "from-tertiary via-secondary to-primary" },
   { id: "risk", n: 12, route: "/risk-management", level: "beginner", color: "text-tertiary", ring: "hsl(140 72% 53% / 0.5)", grad: "from-tertiary via-secondary to-primary" },
   { id: "psych", n: 13, route: "/trading-psychology", level: "beginner", color: "text-secondary", ring: "hsl(267 100% 87% / 0.5)", grad: "from-secondary via-primary to-tertiary" },
+  { id: "agenticAiFoundations", n: 15, route: "/agentic-ai-foundations", level: "beginner", color: "text-primary", ring: "hsl(220 100% 84% / 0.5)", grad: "from-primary via-secondary to-tertiary" },
+  { id: "agenticDesk", n: 16, route: "/agentic-ai-trading-desk", level: "intermediate", color: "text-secondary", ring: "hsl(220 100% 84% / 0.5)", grad: "from-secondary via-tertiary to-primary" },
 ];
 
 function PathSentence({ text, link }) {

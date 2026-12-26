@@ -705,7 +705,7 @@ const dict = {
   // Open Varsity hub (/learn)
   'learn.title': "Open Varsity",
   'learn.badgeOpenSource': "اوپن سورس",
-  'learn.badgeCourses': "چودہ مفت کورسز",
+  'learn.badgeCourses': "سولہ مفت کورسز",
   'learn.chaptersCount': "{n} ابواب",
   'learn.desc': "مارکیٹس، ٹریڈنگ، سرمایہ کاری اور کوانٹیٹیٹو فنانس کے لیے ایک اوپن سورس لرننگ پورٹل۔ عملی، منظم اور ایماندار، ہر تین ماہ بعد تازہ مثالوں کے ساتھ اپ ڈیٹ کیا جاتا ہے، اور اشتہارات، گیٹ کیپنگ اور ہائپ سے پاک۔",
   'learn.ourMission': "ہمارا مشن",
@@ -795,6 +795,16 @@ const dict = {
   'course.openscript.p1': "مختصر اسباق، چلنے والا کوڈ",
   'course.openscript.p2': "مطالعہ، اشارے اور بیک ٹیسٹ شدہ حکمت عملی",
   'course.openscript.p3': "46 ابواب، ہر مثال 0.9.0 کو مرتب کی گئی۔",
+  "course.agenticAiFoundations.title": "فنانس کے لیے ایجنٹک AI — حصہ 1: بنیادیں اور انجینئرنگ",
+  "course.agenticAiFoundations.blurb": "اپنا ڈیجیٹل ٹریڈنگ ڈیسک بنائیں (حصے 1–3): LLMs، ٹوکنز، اٹینشن اور ریزننگ ماڈلز کے کام کرنے کے طریقے سے لے کر چھ AI انجینئرنگ شعبوں (Prompting، Context، RAG، Agents، Harnesses، Loops اور Graphs) اور APIs، MCP، وائب کوڈنگ اور n8n پری مارکیٹ آٹومیشن تک — اسٹاک، F&O اور سسٹمیٹک ٹریڈرز کے لیے تصور پر مبنی کورس۔",
+  "course.agenticAiFoundations.p1": "تصور پر مبنی، بھاری کوڈنگ نہیں",
+  "course.agenticAiFoundations.p2": "6 AI انجینئرنگ شعبے",
+  "course.agenticAiFoundations.p3": "30 ابواب، 30 بصری اسٹڈی کارڈز",
+  "course.agenticDesk.title": "فنانس کے لیے ایجنٹک AI — حصہ 2: آپ کا ڈیجیٹل ٹریڈنگ ڈیسک",
+  "course.agenticDesk.blurb": "بھاری پروگرامنگ کے بغیر اپنا ڈیجیٹل ٹریڈنگ ڈیسک بنائیں۔ فنڈامنٹل تجزیہ، ٹیکنیکل مارکیٹ انٹیلیجنس، آپشن چین اور گریکس، دیانتدار کوانٹ بیک ٹیسٹنگ، OpenAlgo ٹریڈنگ ایکوسسٹم، ملٹی ایجنٹ کمیٹی، AI ایویلوایشن، سیکیورٹی اور 10 کیپ اسٹون بلیو پرنٹس سیکھیں۔",
+  "course.agenticDesk.p1": "فنڈامنٹل، ٹیکنیکل، آپشنز اور کوانٹ",
+  "course.agenticDesk.p2": "OpenAlgo ایکوسسٹم اور ملٹی ایجنٹ ڈیسک",
+  "course.agenticDesk.p3": "ایویلوایشن، سیکیورٹی، آپریشنز اور 10 کیپ اسٹون",
 
   // Open Varsity mission page
   'mission.h1': "{v} کیوں موجود ہے",
