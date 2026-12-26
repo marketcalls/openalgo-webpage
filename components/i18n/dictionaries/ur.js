@@ -799,7 +799,7 @@ const dict = {
   "course.agenticAiFoundations.blurb": "اپنا ڈیجیٹل ٹریڈنگ ڈیسک بنائیں (حصے 1–3): LLMs، ٹوکنز، اٹینشن اور ریزننگ ماڈلز کے کام کرنے کے طریقے سے لے کر چھ AI انجینئرنگ شعبوں (Prompting، Context، RAG، Agents، Harnesses، Loops اور Graphs) اور APIs، MCP، وائب کوڈنگ اور n8n پری مارکیٹ آٹومیشن تک — اسٹاک، F&O اور سسٹمیٹک ٹریڈرز کے لیے تصور پر مبنی کورس۔",
   "course.agenticAiFoundations.p1": "تصور پر مبنی، بھاری کوڈنگ نہیں",
   "course.agenticAiFoundations.p2": "6 AI انجینئرنگ شعبے",
-  "course.agenticAiFoundations.p3": "30 ابواب، 30 بصری اسٹڈی کارڈز",
+  "course.agenticAiFoundations.p3": "32 ابواب، 32 بصری اسٹڈی کارڈز",
   "course.agenticDesk.title": "فنانس کے لیے ایجنٹک AI — حصہ 2: آپ کا ڈیجیٹل ٹریڈنگ ڈیسک",
   "course.agenticDesk.blurb": "بھاری پروگرامنگ کے بغیر اپنا ڈیجیٹل ٹریڈنگ ڈیسک بنائیں۔ فنڈامنٹل تجزیہ، ٹیکنیکل مارکیٹ انٹیلیجنس، آپشن چین اور گریکس، دیانتدار کوانٹ بیک ٹیسٹنگ، OpenAlgo ٹریڈنگ ایکوسسٹم، ملٹی ایجنٹ کمیٹی، AI ایویلوایشن، سیکیورٹی اور 10 کیپ اسٹون بلیو پرنٹس سیکھیں۔",
   "course.agenticDesk.p1": "فنڈامنٹل، ٹیکنیکل، آپشنز اور کوانٹ",

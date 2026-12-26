@@ -122,7 +122,7 @@
     {
       "id": "M4",
       "name": "Módulo 4: Como os modelos de IA são treinados",
-      "desc": "Como os dados de treino em bruto se tornam um assistente financeiro disciplinado através de pré-treino, pós-treino, RLHF, destilação, LoRA/QLoRA e quantização.",
+      "desc": "Como os dados brutos da web (Common Crawl e FineWeb) se tornam um assistente de raciocínio por meio de pré-treinamento, SFT, RL e RLHF — além da psicologia dos LLMs e por que a IA está avançando tão rápido em programação, animação e jogos.",
       "chapters": [
         {
           "n": 7,
@@ -155,6 +155,40 @@
           "tags": [
             "Treino"
           ]
+        },
+        {
+          "n": 9,
+          "slug": "llm-psychology-hallucinations-memory-tools",
+          "title": "Como os LLMs se comportam: alucinações, memória, ferramentas e inteligência irregular",
+          "summary": "Guia de campo do trader sobre a psicologia dos LLMs: pesos paramétricos difusos versus a memória nítida da janela de contexto, por que os modelos precisam de tokens para pensar, peculiaridades de tokenização, ancoramento com ferramentas e inteligência irregular.",
+          "learn": [
+            "Pesos versus memória de trabalho da janela de contexto",
+            "Por que os modelos precisam de tokens para pensar",
+            "Peculiaridades de tokenização em ortografia e matemática",
+            "Alucinações e ancoramento com ferramentas",
+            "Projetar fluxos de trabalho em torno da inteligência irregular"
+          ],
+          "tags": [
+            "Treino",
+            "Psicologia"
+          ]
+        },
+        {
+          "n": 10,
+          "slug": "ai-coding-animation-games-feedback-loops",
+          "title": "Por que a IA está melhorando em programação, motion graphics, animação e jogos",
+          "summary": "Como os ciclos de feedback verificáveis, o código como visual (SVG, Canvas, Manim, Remotion, WebGL) e a revisão com visão no ciclo aceleram a IA em software, animação, jogos e ferramentas de trading.",
+          "learn": [
+            "Verdade de referência verificável em programação",
+            "Código como visual para motion graphics e animação",
+            "Revisão de quadros com visão no ciclo",
+            "Como a IA constrói e testa jogos",
+            "Aplicar construir-executar-inspecionar-corrigir a ferramentas de trading"
+          ],
+          "tags": [
+            "Treino",
+            "Agentes"
+          ]
         }
       ]
     },
@@ -164,7 +198,7 @@
       "desc": "Modelos de pesos abertos versus proprietários, realidades da VRAM das GPU, execução de IA local com Ollama e vLLM, latência versus débito, e a economia dos preços por token para traders.",
       "chapters": [
         {
-          "n": 9,
+          "n": 11,
           "slug": "open-weight-models-and-hardware",
           "title": "Modelos Open-Weight vs. Proprietários e Hardware",
           "summary": "Decidir entre API na nuvem e modelos privados de pesos abertos (de 7B a 70B+), compreender CPU versus GPU e RAM versus VRAM, e o que os motores de inferência fazem realmente.",
@@ -180,7 +214,7 @@
           ]
         },
         {
-          "n": 10,
+          "n": 12,
           "slug": "local-ai-pricing-and-model-selection",
           "title": "IA Local, Latência, Preço por Token e Escolha de Modelos",
           "summary": "Executar modelos privados localmente com Ollama, llama.cpp, vLLM e SGLang, medir a latência e os tokens por segundo, usar a cache de prompts e escolher o modelo certo para cada tarefa financeira.",
@@ -203,7 +237,7 @@
       "desc": "A primeira disciplina de engenharia de IA: dar instruções aos modelos com papéis claros, instruções de sistema, exemplos few-shot, personas financeiras, temperatura baixa e saídas estruturadas rigorosas.",
       "chapters": [
         {
-          "n": 11,
+          "n": 13,
           "slug": "prompt-engineering-foundations",
           "title": "Prompt Engineering: Papéis, Instruções e Few-Shot",
           "summary": "Como comunicar com um LLM como um trader sénior que dá instruções a um analista júnior, usando instruções de sistema, de programador e de utilizador, restrições explícitas e exemplos few-shot.",
@@ -219,7 +253,7 @@
           ]
         },
         {
-          "n": 12,
+          "n": 14,
           "slug": "financial-personas-and-structured-outputs",
           "title": "Personas Financeiras, Temperatura e Saídas Estruturadas",
           "summary": "Criar personas quantitativas e de risco, decompor análises complexas, ajustar a temperatura e Top-P para finanças, impor JSON ou tabelas, e iterar um prompt de pesquisa sobre Supertrend.",
@@ -242,7 +276,7 @@
       "desc": "A segunda disciplina: selecionar tudo o que está dentro da janela de contexto (documentos, CSV, regras e memória) evitando a degradação e a sobrecarga do contexto.",
       "chapters": [
         {
-          "n": 13,
+          "n": 15,
           "slug": "context-engineering-and-context-rot",
           "title": "Engenharia de Contexto, Limites de Janela e Context Rot",
           "summary": "Porque a engenharia de prompts é apenas metade da batalha, como as janelas de contexto se comportam realmente sob carga, o que causa a degradação do contexto e como fornecer dados de mercado e regras de negociação limpos.",
@@ -258,7 +292,7 @@
           ]
         },
         {
-          "n": 14,
+          "n": 16,
           "slug": "documents-memory-and-compaction",
           "title": "PDFs, Memória, Compactação e Contexto Reutilizável",
           "summary": "Trabalhar eficazmente com PDF de resultados, capturas de gráficos e CSV, separar a memória de curto e longo prazo, compactar sessões longas e construir um contexto de mesa reutilizável.",
@@ -281,7 +315,7 @@
       "desc": "A terceira disciplina: ultrapassar as datas-limite de conhecimento com geração aumentada por recuperação (RAG), fragmentação inteligente, bases de dados vetoriais, pesquisa híbrida e reordenação.",
       "chapters": [
         {
-          "n": 15,
+          "n": 17,
           "slug": "rag-chunking-and-vector-databases",
           "title": "RAG, Chunking de Documentos e Bancos Vetoriais",
           "summary": "Como o RAG fundamenta os LLM nos seus próprios documentos da NSE, circulares da SEBI e diários de negociação através de fragmentação de documentos, modelos de embeddings e bases de dados vetoriais.",
@@ -297,7 +331,7 @@
           ]
         },
         {
-          "n": 16,
+          "n": 18,
           "slug": "hybrid-search-reranking-and-knowledge-bases",
           "title": "Busca Híbrida, Reranking e Bases de Conhecimento Pessoais",
           "summary": "Combinar pesquisa semântica e por palavras-chave para nunca perder tickers exatos da NSE, melhorar a precisão com reordenadores, decidir entre RAG e ajuste fino, e desenhar a sua biblioteca pessoal de pesquisa.",
@@ -320,7 +354,7 @@
       "desc": "A quarta disciplina: passar de chatbots passivos para agentes orientados a objetivos, com planeamento, chamada de ferramentas, estado persistente e supervisão humana.",
       "chapters": [
         {
-          "n": 17,
+          "n": 19,
           "slug": "chatbots-workflows-and-agent-anatomy",
           "title": "Chatbots vs. Workflows vs. Agentes e Anatomia de um Agente",
           "summary": "A diferença clara entre chatbots, fluxos de trabalho determinísticos e agentes autónomos, os quatro componentes da anatomia de um agente e como os agentes decompõem os objetivos de pesquisa.",
@@ -336,7 +370,7 @@
           ]
         },
         {
-          "n": 18,
+          "n": 20,
           "slug": "tool-calling-memory-and-autonomy",
           "title": "Tool Calling, Memória de Agente e Human-in-the-Loop",
           "summary": "Como a chamada de ferramentas ou funções liga os LLM a cotações em direto e calculadoras, como os agentes acompanham o estado, os níveis de autonomia na negociação e o desenho do seu primeiro agente de pesquisa financeira.",
@@ -359,7 +393,7 @@
       "desc": "A quinta disciplina: envolver os modelos em bruto em espaços de trabalho disciplinados com acesso a ficheiros, ferramentas de terminal, ambientes isolados, ordens permanentes em AGENTS.md e hooks de políticas.",
       "chapters": [
         {
-          "n": 19,
+          "n": 21,
           "slug": "agent-harnesses-and-coding-workspaces",
           "title": "Agent Harnesses: Modelo vs. Workspace e Acesso a Ferramentas",
           "summary": "Porque o arnês importa tanto como o modelo, como funcionam os arneses modernos de programação e pesquisa como Claude Code e Codex, e como funciona o acesso seguro a ficheiros, pastas e terminal.",
@@ -375,7 +409,7 @@
           ]
         },
         {
-          "n": 20,
+          "n": 22,
           "slug": "sandboxes-agents-md-and-hooks",
           "title": "Sandboxes, AGENTS.md, Hooks e Skills Reutilizáveis",
           "summary": "Configurar permissões e ambientes isolados, codificar as convenções da mesa em AGENTS.md / CLAUDE.md, automatizar verificações com hooks e skills, e preparar o seu espaço de trabalho financeiro.",
@@ -398,7 +432,7 @@
       "desc": "A sexta disciplina (parte A): construir ciclos fiáveis de planear-agir-observar-avaliar, raciocínio ReAct, autocorreção, novas tentativas inteligentes, regras de paragem e limites rigorosos de custo.",
       "chapters": [
         {
-          "n": 21,
+          "n": 23,
           "slug": "execution-loops-and-react",
           "title": "Loop Engineering: Plan-Act-Observe e ReAct",
           "summary": "Como os agentes iteram em ciclos de planear-agir-observar-avaliar, porque o padrão ReAct combina o raciocínio com a saída em direto das ferramentas e como os ciclos de feedback fechados melhoram a qualidade da pesquisa.",
@@ -414,7 +448,7 @@
           ]
         },
         {
-          "n": 22,
+          "n": 24,
           "slug": "reflection-retries-and-cost-guards",
           "title": "Autocorreção, Retentativas, Regras de Parada e Travas de Custo",
           "summary": "Ensinar os agentes a refletir e verificar os seus próprios rascunhos, tratar erros de API com segurança, definir condições de paragem e limites de iteração, e evitar faturas de tokens descontroladas.",
@@ -437,7 +471,7 @@
       "desc": "A sexta disciplina (parte B): orquestrar fluxos de trabalho de vários passos como nós explícitos, ramos condicionais, vias paralelas, grafos cíclicos e pontos de controlo humanos.",
       "chapters": [
         {
-          "n": 23,
+          "n": 25,
           "slug": "graph-engineering-nodes-and-branching",
           "title": "Graph Engineering: Nós, Ramificação e Paralelismo",
           "summary": "Modelar a pesquisa de negociação como um grafo de nós, arestas e estado partilhado, passando de passos sequenciais para ramificações condicionais segundo o regime de mercado e para a recolha paralela de dados.",
@@ -453,7 +487,7 @@
           ]
         },
         {
-          "n": 24,
+          "n": 26,
           "slug": "dags-stateful-graphs-and-six-disciplines",
           "title": "DAGs, Grafos Cíclicos, Checkpoints e As Seis Disciplinas",
           "summary": "Comparar os DAG com fluxos de trabalho cíclicos com estado, adicionar nós de encaminhamento e pontos de aprovação humana, e reunir as seis disciplinas de engenharia de IA num mapa de referência claro.",
@@ -476,7 +510,7 @@
       "desc": "Ligar a IA à infraestrutura real do mercado através de API REST, fluxos WebSocket em direto, cargas JSON, segurança de API, Model Context Protocol (MCP), CLI e skills reutilizáveis.",
       "chapters": [
         {
-          "n": 25,
+          "n": 27,
           "slug": "apis-rest-websockets-and-json",
           "title": "APIs, REST, WebSockets, JSON e Autenticação",
           "summary": "Como os sistemas de software comunicam: instantâneos REST versus fluxos de ticks WebSocket em direto, ler cargas JSON sem ser programador e manter seguras as chaves de API da corretora.",
@@ -492,7 +526,7 @@
           ]
         },
         {
-          "n": 26,
+          "n": 28,
           "slug": "mcp-cli-and-agent-skills",
           "title": "MCP, CLIs e Skills Reutilizáveis para Agentes Financeiros",
           "summary": "Como o Model Context Protocol (MCP) funciona como o USB-C das aplicações de IA, como se ligam anfitriões, clientes e servidores, comparação entre MCP, CLI e API diretas, e empacotamento de skills financeiras para agentes.",
@@ -515,7 +549,7 @@
       "desc": "Criar ferramentas financeiras personalizadas sem experiência prévia de programação: compreender o vibe coding, o ecossistema financeiro de Python, especificações claras, depuração, Git e verificação.",
       "chapters": [
         {
-          "n": 27,
+          "n": 29,
           "slug": "vibe-coding-and-python-concepts",
           "title": "Vibe Coding, Agentes de Código e Python para Traders",
           "summary": "Como quem não é programador cria screeners e painéis reais com agentes de programação de IA, navega em ficheiros e terminais com segurança e compreende conceptualmente as bibliotecas de Python através das finanças.",
@@ -531,7 +565,7 @@
           ]
         },
         {
-          "n": 28,
+          "n": 30,
           "slug": "specs-debugging-git-and-review",
           "title": "Especificações, Depuração, Git e Auditoria de Ferramentas IA",
           "summary": "Traduzir ideias de negociação em especificações precisas, desenhar a sua primeira aplicação financeira, depurar erros juntamente com a IA, proteger o trabalho com Git e auditar cada fórmula.",
@@ -554,7 +588,7 @@
       "desc": "Colocar a sua mesa digital em piloto automático com construtores visuais como o n8n, disparadores, webhooks, agendamentos cron, atualizações de folhas de cálculo e alertas pré-mercado para Telegram, Slack e e-mail.",
       "chapters": [
         {
-          "n": 29,
+          "n": 31,
           "slug": "workflow-automation-n8n-and-triggers",
           "title": "Automação de Fluxos, n8n, Webhooks e Cron Jobs",
           "summary": "Automatização visual de fluxos de trabalho com o n8n, ligação de disparadores e ações, reação instantânea com webhooks e agendamento de rotinas de mercado repetíveis com tarefas cron.",
@@ -570,7 +604,7 @@
           ]
         },
         {
-          "n": 30,
+          "n": 32,
           "slug": "sheets-alerts-and-premarket-workflows",
           "title": "Planilhas, Alertas e Fluxos Pré-Mercado Orientados a Eventos",
           "summary": "Automatizar a pesquisa no navegador, o registo no Excel e no Google Sheets, os relatórios estruturados por e-mail e os alertas de Telegram, Discord e Slack para construir uma rotina financeira pré-mercado completa.",

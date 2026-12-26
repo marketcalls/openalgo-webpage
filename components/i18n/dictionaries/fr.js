@@ -796,7 +796,7 @@ const dict = {
   "course.agenticAiFoundations.blurb": "Construisez votre propre desk de trading numérique (Parties 1–3) : du fonctionnement des LLMs, tokens, mécanismes d'attention et modèles de raisonnement, aux Six Disciplines de l'Ingénierie IA (Prompting, Contexte, RAG, Agents, Harnesses, Boucles et Graphes), jusqu'aux APIs, MCP, vibe coding et automatisation pré-marché avec n8n — un cours axé sur les concepts pour les traders actions, dérivés et systématiques.",
   "course.agenticAiFoundations.p1": "Axé concepts, sans programmation lourde",
   "course.agenticAiFoundations.p2": "Les 6 disciplines d'ingénierie IA",
-  "course.agenticAiFoundations.p3": "30 chapitres, 30 fiches visuelles",
+  "course.agenticAiFoundations.p3": "32 chapitres, 32 fiches visuelles",
   "course.agenticDesk.title": "IA Agentique pour la Finance — Partie 2 : Votre Desk de Trading Numérique",
   "course.agenticDesk.blurb": "Construisez votre propre desk de trading numérique sans programmation lourde. Appliquez l'IA à l'analyse fondamentale, l'intelligence technique, les chaînes d'options et Grecques, le backtesting quantitatif honnête, l'écosystème de trading OpenAlgo, les comités multi-agents, les évaluations, la sécurité et 10 plans de projets.",
   "course.agenticDesk.p1": "Fondamental, technique, options et quant",
