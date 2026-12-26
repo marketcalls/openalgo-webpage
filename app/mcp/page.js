@@ -300,6 +300,13 @@ export default function MCPPage() {
           </div>
         </div>
 
+        {/* The other one: help and research, no account */}
+        <a href="/assist" className="obsidian-card group mx-auto mb-20 flex max-w-3xl items-center gap-4 rounded-2xl p-5">
+          <Sparkles className="h-6 w-6 shrink-0 text-on-surface" />
+          <span className="flex-1 text-on-surface-variant">{t('asst.fromMcp')}</span>
+          <ArrowRight className="h-5 w-5 shrink-0 text-on-surface transition-transform group-hover:translate-x-1 rtl:rotate-180" />
+        </a>
+
         {/* Example Conversation */}
         <div className="mb-20">
           <h2 className="text-headline-md mb-2 text-center text-on-surface">{t('mcp.chat.title')}</h2>

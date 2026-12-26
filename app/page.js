@@ -53,6 +53,8 @@ import {
   Monitor,
   Tv,
   Radio,
+  PenTool,
+  Sparkles,
 } from "lucide-react"
 
 function ProjectIcon({ icon: Icon, size = "h-5 w-5" }) {
@@ -163,6 +165,7 @@ export default function Home() {
     { title: "AI Agents", description: t('home.int.4Desc'), icon: Bot, url: "https://github.com/marketcalls/TradingAgent" },
     { title: "AlgoMirror", description: t('home.int.5Desc'), icon: Layers, url: "https://github.com/marketcalls/algomirror" },
     { title: "MCP", description: t('home.int.6Desc'), icon: Network, url: "/mcp" },
+    { title: "OpenAlgo Assist", description: t('asst.card'), icon: Sparkles, url: "/assist" },
     { title: "OpenAlgo CLI", description: t('home.int.7Desc'), icon: Terminal, url: "https://github.com/marketcalls/openalgo-cli" },
     { title: "Indicator Skills", description: t('home.int.8Desc'), icon: BarChart3, url: "/skills" },
     { title: "Backtesting Skills", description: t('home.int.9Desc'), icon: FlaskConical, url: "/skills" },
@@ -179,7 +182,8 @@ export default function Home() {
     { title: "Marginism", description: t('home.int.18Desc'), icon: Calculator, url: "https://github.com/marketcalls/marginism" },
     { title: "OpenScript", description: t('home.int.19Desc'), icon: Code2, url: "https://github.com/marketcalls/openscript" },
     { title: "OpenGreeks", description: t('home.int.20Desc'), icon: Sigma, url: "https://github.com/marketcalls/opengreeks" },
-    { title: "OpenBull", description: t('home.int.21Desc'), icon: TrendingUp, url: "https://github.com/marketcalls/openbull" }
+    { title: "OpenBull", description: t('home.int.21Desc'), icon: TrendingUp, url: "https://github.com/marketcalls/openbull" },
+    { title: "OpenAlgo Wireframe", description: t('home.int.25Desc'), icon: PenTool, url: "https://github.com/marketcalls/openalgo-wireframe" }
   ]
 
   return (

@@ -3,21 +3,18 @@
 import { Button } from "@/components/ui/button"
 import { useI18n } from "@/components/i18n/LanguageProvider"
 import ProductScreen from "@/components/ProductScreen"
+import InstallCommand from "@/components/InstallCommand"
 import {
   ArrowRight,
   CheckCircle2,
   Shield,
-  Server,
   Lock,
   Globe,
   Code2,
-  Terminal,
-  Download,
   Key,
   Clock,
   Zap,
   AlertTriangle,
-  FileCode,
   Puzzle,
   Monitor,
   Smartphone,
@@ -44,37 +41,13 @@ import {
   CandlestickChart,
   Workflow,
   BarChart3,
-  Sigma
+  Sigma,
 } from "lucide-react"
-import { useState } from "react"
 
 function StepNumber({ n }) {
   return (
     <div className="flex items-center justify-center w-10 h-10 rounded-xl bg-primary/10 text-primary font-bold text-lg shrink-0">
       {n}
-    </div>
-  )
-}
-
-function ExpandableCard({ title, icon: Icon, children, defaultOpen = false }) {
-  const [open, setOpen] = useState(defaultOpen)
-  return (
-    <div className="obsidian-card rounded-xl ghost-border overflow-hidden">
-      <button
-        onClick={() => setOpen(!open)}
-        className="w-full flex items-center gap-3 sm:gap-4 p-4 sm:p-6 text-left"
-      >
-        <div className="p-2 sm:p-2.5 rounded-lg bg-primary/10 shrink-0">
-          <Icon className="h-4 w-4 sm:h-5 sm:w-5 text-primary" />
-        </div>
-        <span className="text-base sm:text-lg font-semibold text-on-surface flex-1">{title}</span>
-        <ChevronDown className={`h-4 w-4 sm:h-5 sm:w-5 text-on-surface-variant transition-transform duration-300 shrink-0 ${open ? "rotate-180" : ""}`} />
-      </button>
-      <div className={`overflow-hidden transition-all duration-300 ${open ? "max-h-[2000px] opacity-100" : "max-h-0 opacity-0"}`}>
-        <div className="px-4 pb-4 sm:px-6 sm:pb-6 pt-0">
-          {children}
-        </div>
-      </div>
     </div>
   )
 }
@@ -557,105 +530,13 @@ export default function BeginnerPage() {
         </div>
       </div>
 
-      {/* Section 6: Installation Steps */}
+      {/* Section 6: Installation, with the same command box as the home page */}
       <div className="py-12 sm:py-16 md:py-20">
         <div className="container max-w-4xl px-4 sm:px-6">
           <div className="text-center mb-10 sm:mb-14">
-            <h2 className="text-headline-lg sm:text-display-sm mb-3 sm:mb-4 text-on-surface">{t('gs.install.title')}</h2>
-            <p className="text-lg text-on-surface-variant max-w-2xl mx-auto">
-              {t('gs.install.sub')}
-            </p>
+            <h2 className="text-headline-lg sm:text-display-sm text-on-surface">{t('gs.install.title')}</h2>
           </div>
-
-          <div className="space-y-4">
-            <ExpandableCard title={t('gs.install.s1title')} icon={FileCode} defaultOpen={true}>
-              <p className="text-on-surface-variant mb-4">
-                {t('gs.install.s1desc')}
-              </p>
-              <div className="rounded-lg surface-container p-3 sm:p-4 font-mono text-xs sm:text-sm text-on-surface-variant overflow-x-auto">
-                {t('gs.install.downloadFrom')} → <span className="text-primary">code.visualstudio.com</span>
-              </div>
-              <p className="text-sm text-on-surface-variant mt-3">
-                {t('gs.install.s1ext1')}{" "}<strong className="text-on-surface">Python</strong>, <strong className="text-on-surface">Pylance</strong>{t('gs.install.s1ext2')}{" "}<strong className="text-on-surface">Jupyter</strong>{" "}{t('gs.install.s1ext3')}
-              </p>
-            </ExpandableCard>
-
-            <ExpandableCard title={t('gs.install.s2title')} icon={Terminal}>
-              <p className="text-on-surface-variant mb-4">
-                {t('gs.install.s2desc')}{" "}<strong className="text-on-surface">{t('gs.install.s2important')}</strong>{" "}{t('gs.install.s2check')}
-              </p>
-              <div className="rounded-lg surface-container p-3 sm:p-4 space-y-2 font-mono text-xs sm:text-sm overflow-x-auto">
-                <p className="text-on-surface-variant">{t('gs.install.verifyLabel')}</p>
-                <p className="text-primary">python --version</p>
-              </div>
-            </ExpandableCard>
-
-            <ExpandableCard title={t('gs.install.s3title')} icon={Download}>
-              <p className="text-on-surface-variant mb-4">
-                {t('gs.install.s3desc')}
-              </p>
-              <div className="rounded-lg surface-container p-3 sm:p-4 space-y-2 font-mono text-xs sm:text-sm overflow-x-auto">
-                <p className="text-on-surface-variant">{t('gs.install.downloadFrom')} → <span className="text-primary">git-scm.com</span></p>
-                <p className="text-on-surface-variant">{t('gs.install.verify')} <span className="text-primary">git --version</span></p>
-              </div>
-            </ExpandableCard>
-
-            <ExpandableCard title={t('gs.install.s4title')} icon={Zap}>
-              <p className="text-on-surface-variant mb-4">
-                {t('gs.install.s4desc')}
-              </p>
-              <div className="rounded-lg surface-container p-3 sm:p-4 font-mono text-xs sm:text-sm overflow-x-auto">
-                <p className="text-primary">pip install uv</p>
-              </div>
-            </ExpandableCard>
-
-            <ExpandableCard title={t('gs.install.s5title')} icon={Server}>
-              <div className="space-y-4 text-on-surface-variant">
-                <p>{t('gs.install.s5p1')}</p>
-                <div className="rounded-lg surface-container p-3 sm:p-4 space-y-2 font-mono text-xs sm:text-sm overflow-x-auto">
-                  <p className="text-primary">git clone https://github.com/marketcalls/openalgo.git</p>
-                  <p className="text-primary">cd openalgo</p>
-                  <p className="text-primary">cp .sample.env .env</p>
-                </div>
-                <p>
-                  {t('gs.install.s5p2a')}{" "}<code className="px-1.5 py-0.5 rounded surface-high text-xs text-on-surface">.env</code>{" "}{t('gs.install.s5p2b')}
-                </p>
-                <div className="rounded-xl bg-primary/5 p-4 border-l-4 border-l-primary">
-                  <p className="text-sm">
-                    <strong className="text-on-surface">{t('gs.install.s5tipLabel')}</strong>{" "}{t('gs.install.s5tip1')}{" "}<strong className="text-on-surface">{t('gs.install.s5tipStrong')}</strong>{" "}{t('gs.install.s5tip2')}
-                  </p>
-                </div>
-              </div>
-            </ExpandableCard>
-
-            <ExpandableCard title={t('gs.install.s6title')} icon={Play}>
-              <div className="space-y-4 text-on-surface-variant">
-                <p>{t('gs.install.s6p1')}</p>
-                <div className="rounded-lg surface-container p-3 sm:p-4 font-mono text-xs sm:text-sm overflow-x-auto">
-                  <p className="text-primary">uv run app.py</p>
-                </div>
-                <p>
-                  {t('gs.install.s6p2a')}{" "}<code className="px-1.5 py-0.5 rounded surface-high text-xs text-on-surface">localhost:5000</code>{t('gs.install.s6p2b')}
-                </p>
-                <div className="grid sm:grid-cols-2 gap-3 mt-4">
-                  <div className="rounded-lg surface-container p-3 text-center">
-                    <p className="text-2xl font-bold text-primary">~680 MB</p>
-                    <p className="text-xs text-on-surface-variant">{t('gs.install.stat1')}</p>
-                  </div>
-                  <div className="rounded-lg surface-container p-3 text-center">
-                    <p className="text-2xl font-bold text-primary">177</p>
-                    <p className="text-xs text-on-surface-variant">{t('gs.install.stat2')}</p>
-                  </div>
-                </div>
-              </div>
-            </ExpandableCard>
-
-            <ExpandableCard title={t('gs.install.optTitle')} icon={Puzzle}>
-              <p className="text-on-surface-variant">
-                {t('gs.install.optDesc')}
-              </p>
-            </ExpandableCard>
-          </div>
+          <InstallCommand />
         </div>
       </div>
 

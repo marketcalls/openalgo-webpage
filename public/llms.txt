@@ -16,6 +16,7 @@
 - [Features](https://openalgo.in/features)
 - [FAQ](https://openalgo.in/faq)
 - [MCP server](https://openalgo.in/mcp)
+- [OpenAlgo Assist](https://openalgo.in/assist): help with OpenAlgo, strategies, indicators and backtests inside AI apps, read only, MCP address https://mcp.openalgo.in/mcp
 - [AI skills](https://openalgo.in/skills)
 - [Roadmap](https://openalgo.in/roadmap)
 - [OpenScript language](https://openalgo.in/script)

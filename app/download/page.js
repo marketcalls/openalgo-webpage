@@ -2,7 +2,7 @@
 
 import { Button } from "@/components/ui/button"
 import { useI18n } from "@/components/i18n/LanguageProvider"
-import { Download, Laptop, Monitor, Terminal, ExternalLink, Github, Package, Chrome, FileSpreadsheet, GitBranch, BookOpen, Brain, Code2, Hexagon, Coffee, Hash, Wind, Plug, History, Layers, Bot, Smartphone, Globe, Puzzle, Gauge, TrendingUp, Cog, Network, BarChart3, FlaskConical, LineChart, PieChart, LayoutGrid, Activity, Calculator, Sigma, ChartCandlestick, Crosshair, Tv, Radio, Server } from "lucide-react"
+import { Download, Laptop, Monitor, Terminal, ExternalLink, Github, Package, Chrome, FileSpreadsheet, GitBranch, BookOpen, Brain, Code2, Hexagon, Coffee, Hash, Wind, Plug, History, Layers, Bot, Smartphone, Globe, Puzzle, Gauge, TrendingUp, Cog, Network, BarChart3, FlaskConical, LineChart, PieChart, LayoutGrid, Activity, Calculator, Sigma, ChartCandlestick, Crosshair, Tv, Radio, Server, Sparkles, PenTool } from "lucide-react"
 import { useEffect, useState } from "react"
 
 const iconAccents = [
@@ -60,6 +60,8 @@ export default function DownloadPage() {
     { title: "Backtrader Integration", description: t('home.int.3Desc'), icon: History, url: "https://github.com/p2c2e/openalgo-backtrader" },
     { title: "AI Agents", description: t('home.int.4Desc'), icon: Bot, url: "https://github.com/marketcalls/TradingAgent" },
     { title: "MCP", description: t('home.int.6Desc'), icon: Network, url: "/mcp", docs: "https://docs.openalgo.in/mcp" },
+    { title: "OpenAlgo Assist", description: t('asst.card'), icon: Sparkles, url: "/assist", docs: "https://docs.openalgo.in/mcp/openalgo-assist" },
+    { title: "OpenAlgo CLI", description: t('home.int.7Desc'), icon: Terminal, url: "https://github.com/marketcalls/openalgo-cli", docs: "https://docs.openalgo.in/cli" },
     { title: "Indicator Skills", description: t('home.int.8Desc'), icon: BarChart3, url: "/skills" },
     { title: "Backtesting Skills", description: t('home.int.9Desc'), icon: FlaskConical, url: "/skills" },
     { title: "AlgoMirror", description: t('home.int.5Desc'), icon: Layers, url: "https://github.com/marketcalls/algomirror" },
@@ -76,7 +78,8 @@ export default function DownloadPage() {
     { title: "Web Portal", description: t('home.int.11Desc'), icon: Globe, url: "https://github.com/marketcalls/openalgo-webpage" },
     { title: "Chrome Plugin", description: t('home.int.12Desc'), icon: Puzzle, url: "https://github.com/marketcalls/openalgo-chrome" },
     { title: "Fast Scalper", description: t('home.int.13Desc'), icon: Gauge, url: "https://github.com/marketcalls/fastscalper-tauri" },
-    { title: "OpenBull", description: t('home.int.21Desc'), icon: TrendingUp, url: "https://github.com/marketcalls/openbull" }
+    { title: "OpenBull", description: t('home.int.21Desc'), icon: TrendingUp, url: "https://github.com/marketcalls/openbull" },
+    { title: "OpenAlgo Wireframe", description: t('home.int.25Desc'), icon: PenTool, url: "https://github.com/marketcalls/openalgo-wireframe" }
   ]
 
 

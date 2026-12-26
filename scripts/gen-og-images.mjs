@@ -4,7 +4,8 @@
 // section and per course, so a shared link shows the page it points to rather
 // than the home page.
 //
-// Run manually:  node scripts/gen-og-images.mjs
+// Run manually:  node scripts/gen-og-images.mjs          (all of them)
+//                node scripts/gen-og-images.mjs assist   (only this slug)
 // Output:        public/assets/images/og-image.png (the site default) and
 //                public/assets/og/<slug>.png (one per section and course)
 // These are static assets served by the ASSETS binding, not part of the
@@ -91,6 +92,9 @@ const SECTIONS = [
   { slug: "mcp", label: "OpenAlgo MCP", title: ["Trade with", "natural language."],
     desc: "Connect your AI assistant to your own OpenAlgo server: place orders, manage positions and pull market data by asking.",
     stats: [] },
+  { slug: "assist", label: "OpenAlgo Assist", title: ["Tell it your idea.", "Build and test it."],
+    desc: "A patient quant inside ChatGPT, Claude, Cursor and other AI apps. It interviews you, builds with you, and explains in simple words.",
+    stats: [["No login", "Free to add"], ["Never trades", "Research only"], ["India and crypto", "Markets"]] },
   { slug: "skills", label: "AI skills", title: ["OpenAlgo skills", "for coding agents."],
     desc: "Indicators, backtesting, strategies and dashboards your coding agent can build with, installed in one command.",
     stats: [["100+", "Indicators"], ["12", "Strategies"]] },
@@ -234,8 +238,10 @@ const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "oa-og-"));
 const fonts = await fontFaces();
 const logo = `data:image/png;base64,${fs.readFileSync(path.join(ROOT, "public", "assets", "images", "logo-mark.png")).toString("base64")}`;
 
+const only = process.argv[2];
 let n = 0;
 for (const s of SECTIONS) {
+  if (only && s.slug !== only) continue;
   const stats = typeof s.stats === "function" ? s.stats() : s.stats;
   if (stats === null) { console.log(`og: skipped ${s.slug} (its data file is missing)`); continue; }
   const out = s.slug ? path.join(OUT, `${s.slug}.png`) : DEFAULT_OUT;
@@ -244,6 +250,7 @@ for (const s of SECTIONS) {
   n++;
 }
 for (const c of COURSES) {
+  if (only && c.slug !== only) continue;
   const stats = [[String(c.ch), "Chapters"], [String(c.mod), "Modules"], c.s3, c.s4];
   const out = path.join(OUT, `${c.slug}.png`);
   const kb = await render(page({ label: VARSITY, title: c.title, desc: c.desc, stats }, fonts, logo), out, tmp);
