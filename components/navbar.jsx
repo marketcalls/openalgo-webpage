@@ -2,7 +2,7 @@
 
 import { usePathname } from 'next/navigation'
 import Link from 'next/link'
-import { Menu, X, ArrowUpRight } from 'lucide-react'
+import { Menu, X, ArrowUpRight, Sparkles } from 'lucide-react'
 import { Button } from './ui/button'
 import { clsx } from 'clsx'
 import { useState, useEffect, useRef } from 'react'
@@ -30,9 +30,15 @@ const MORE_ACTIVE = {
   '2xl': 'font-semibold text-on-surface bg-surface-container',
 }
 
+// Languages whose long labels fill the pill: an item with an icon shows the
+// icon alone there, and icon and word everywhere else from xl. Measured at
+// 1280 and 1536 px; measure again after adding an item or changing a label.
+const LONG_LABELS = new Set(['ta', 'ml', 'fr', 'ru'])
+
 export function Navbar() {
   const pathname = usePathname()
-  const { t } = useI18n()
+  const { t, lang } = useI18n()
+  const iconOnly = LONG_LABELS.has(lang)
   const [isOpen, setIsOpen] = useState(false)
   const [moreOpen, setMoreOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
@@ -74,6 +80,7 @@ export function Navbar() {
     { href: "/features", label: t('nav.features'), from: 'lg' },
     { href: "/charts", label: t('nav.charts'), from: 'lg' },
     { href: "/script", label: t('nav.script'), from: 'lg' },
+    { href: "/assist", label: t('nav.assist'), icon: Sparkles, from: 'lg' },
     { href: "/download", label: t('nav.download'), from: 'lg' },
     { href: "/blog", label: t('nav.blog'), from: 'xl' },
     { href: "/discord", label: t('nav.discord'), from: 'xl' },
@@ -113,6 +120,7 @@ export function Navbar() {
                 key={item.href}
                 href={item.href}
                 aria-current={active ? 'page' : undefined}
+                title={item.icon ? item.label : undefined}
                 className={clsx(
                   PILL_DISPLAY[item.from],
                   "items-center whitespace-nowrap rounded-full px-2.5 py-1.5 text-sm transition-colors xl:px-3 2xl:px-3.5",
@@ -121,7 +129,12 @@ export function Navbar() {
                     : "font-medium text-on-surface-variant hover:text-on-surface"
                 )}
               >
-                {item.label}
+                {item.icon ? (
+                  <>
+                    <item.icon className={clsx("h-4 w-4", !iconOnly && "xl:me-1.5")} aria-hidden="true" />
+                    <span className={clsx("sr-only", !iconOnly && "xl:not-sr-only")}>{item.label}</span>
+                  </>
+                ) : item.label}
               </Link>
             )
           })}
@@ -232,6 +245,7 @@ export function Navbar() {
                   )}
                   onClick={() => setIsOpen(false)}
                 >
+                  {item.icon && <item.icon className="me-2 inline h-4 w-4 align-[-3px]" aria-hidden="true" />}
                   {item.label}
                 </Link>
               )

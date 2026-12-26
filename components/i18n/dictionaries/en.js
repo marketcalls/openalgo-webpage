@@ -6,6 +6,7 @@ const en = {
   'nav.features': 'Features',
   'nav.charts': 'Charts',
   'nav.script': 'Script',
+  'nav.assist': 'Assist',
   'nav.more': 'More',
   'nav.download': 'Download',
   'nav.blog': 'Blog',

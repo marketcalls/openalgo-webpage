@@ -3,6 +3,7 @@ const dict = {
   'nav.features': 'Fonctionnalités',
   'nav.charts': 'Graphiques',
   'nav.script': 'Script',
+  'nav.assist': 'Assist',
   'nav.more': 'Plus',
   'nav.download': 'Télécharger',
   'nav.blog': 'Blog',

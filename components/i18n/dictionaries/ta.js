@@ -4,6 +4,7 @@ const dict = {
   'nav.features': 'அம்சங்கள்',
   'nav.charts': 'சார்ட்ஸ்',
   'nav.script': 'ஸ்கிரிப்ட்',
+  'nav.assist': 'Assist',
   'nav.more': 'மேலும்',
   'nav.download': 'பதிவிறக்கம்',
   'nav.blog': 'வலைப்பதிவு',
