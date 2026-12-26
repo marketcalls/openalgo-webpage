@@ -4,7 +4,7 @@
 const SITE = "https://openalgo.in"
 const TITLE = "Privacy Policy | OpenAlgo"
 const DESCRIPTION =
-  "The OpenAlgo privacy policy: OpenAlgo and its web portal use no analytics, telemetry or tracking cookies and collect no user data. Includes the policies for the OpenAlgo Mobile and OpenAlgo TV apps."
+  "The OpenAlgo privacy policy: the OpenAlgo you host yourself and this website use no analytics, telemetry or tracking cookies. Includes the policies for OpenAlgo Assist and the OpenAlgo Mobile and TV apps."
 const IMAGE = { url: `${SITE}/assets/images/og-image.png`, width: 1200, height: 630, alt: TITLE, type: "image/png" }
 
 export const metadata = {

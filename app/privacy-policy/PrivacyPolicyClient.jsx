@@ -5,6 +5,7 @@ import { Shield, Lock, Server, Database, Eye, UserX, Globe, CheckCircle2 } from 
 import { useI18n } from '@/components/i18n/LanguageProvider';
 import MobileAppPolicy from './MobileAppPolicy';
 import TvAppPolicy from './TvAppPolicy';
+import AssistPolicy from './AssistPolicy';
 
 export default function PrivacyPolicy() {
   const { t } = useI18n();
@@ -44,7 +45,9 @@ export default function PrivacyPolicy() {
         Using the OpenAlgo Mobile app for Android? Its own section,{' '}
         <a href="#openalgo-mobile" className="text-primary hover:underline">OpenAlgo Mobile app</a>, says what the app
         keeps on your phone and what it sends to your OpenAlgo server. The OpenAlgo TV app has its own section too,{' '}
-        <a href="#openalgo-tv" className="text-primary hover:underline">OpenAlgo TV app</a>.
+        <a href="#openalgo-tv" className="text-primary hover:underline">OpenAlgo TV app</a>. The section{' '}
+        <a href="#openalgo-assist" className="text-primary hover:underline">OpenAlgo Assist</a> covers our assistant for
+        ChatGPT, Codex, Claude and other AI apps.
       </p>
 
       <div className="space-y-10">
@@ -161,6 +164,8 @@ export default function PrivacyPolicy() {
         <MobileAppPolicy />
 
         <TvAppPolicy />
+
+        <AssistPolicy />
 
         <section>
           <h2 className="text-headline-sm mb-4 text-on-surface">{t('priv.changes.title')}</h2>

@@ -303,6 +303,10 @@ export default function AssistPage() {
               <a href="/discord" className="flex items-center gap-2"><MessageCircle className="h-5 w-5" /> {t("asst.cta.discord")}</a>
             </Button>
           </div>
+          <p className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm text-on-surface-variant">
+            <Link href="/assist/terms" className="underline underline-offset-4 hover:text-on-surface">{t("asst.terms")}</Link>
+            <Link href="/privacy-policy#openalgo-assist" className="underline underline-offset-4 hover:text-on-surface">{t("footer.privacy")}</Link>
+          </p>
         </section>
       </div>
     </div>
