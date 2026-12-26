@@ -60,7 +60,7 @@ export default function DownloadPage() {
     { title: "Backtrader Integration", description: t('home.int.3Desc'), icon: History, url: "https://github.com/p2c2e/openalgo-backtrader" },
     { title: "AI Agents", description: t('home.int.4Desc'), icon: Bot, url: "https://github.com/marketcalls/TradingAgent" },
     { title: "MCP", description: t('home.int.6Desc'), icon: Network, url: "/mcp", docs: "https://docs.openalgo.in/mcp" },
-    { title: "OpenAlgo Assist", description: t('asst.card'), icon: Sparkles, url: "/assist", docs: "https://docs.openalgo.in/mcp/openalgo-assist" },
+    { title: "OpenAlgo Assist", description: t('asst.card'), icon: Sparkles, url: "/assist", docs: "https://docs.openalgo.in/openalgo-assist" },
     { title: "OpenAlgo CLI", description: t('home.int.7Desc'), icon: Terminal, url: "https://github.com/marketcalls/openalgo-cli", docs: "https://docs.openalgo.in/cli" },
     { title: "Indicator Skills", description: t('home.int.8Desc'), icon: BarChart3, url: "/skills" },
     { title: "Backtesting Skills", description: t('home.int.9Desc'), icon: FlaskConical, url: "/skills" },
