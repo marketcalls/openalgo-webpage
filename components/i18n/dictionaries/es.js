@@ -697,7 +697,7 @@ const dict = {
   // Open Varsity hub (/learn)
   'learn.title': "Open Varsity",
   'learn.badgeOpenSource': "Código abierto",
-  'learn.badgeCourses': "Catorce cursos gratuitos",
+  'learn.badgeCourses': "Dieciséis cursos gratuitos",
   'learn.chaptersCount': "{n} capítulos",
   'learn.desc': "Un portal de aprendizaje de código abierto sobre mercados, trading, inversión y finanzas cuantitativas. Práctico, estructurado y honesto, actualizado cada tres meses con ejemplos recientes, y libre de anuncios, restricciones de acceso y exageraciones.",
   'learn.ourMission': "Nuestra misión",
@@ -787,6 +787,16 @@ const dict = {
   'course.openscript.p1': "Lecciones cortas, código ejecutable",
   'course.openscript.p2': "Estudios, indicadores y estrategias retrotestadas",
   'course.openscript.p3': "46 capítulos, cada ejemplo compilado en 0.9.0",
+  "course.agenticAiFoundations.title": "IA Agéntica para Finanzas — Parte 1: Fundamentos e Ingeniería",
+  "course.agenticAiFoundations.blurb": "Construye tu propio escritorio de trading digital (Partes 1–3): desde cómo funcionan los LLMs, tokens, atención y modelos de razonamiento, pasando por las Seis Disciplinas de Ingeniería de IA (Prompting, Contexto, RAG, Agentes, Harnesses, Bucles y Grafos), hasta APIs, MCP, vibe coding y automatización pre-mercado con n8n — un curso conceptual para traders de acciones, F&O y sistemáticos.",
+  "course.agenticAiFoundations.p1": "Enfoque conceptual, sin programación pesada",
+  "course.agenticAiFoundations.p2": "Las 6 disciplinas de ingeniería de IA",
+  "course.agenticAiFoundations.p3": "30 capítulos, 30 tarjetas visuales de estudio",
+  "course.agenticDesk.title": "IA Agéntica para Finanzas — Parte 2: Tu Mesa de Trading Digital",
+  "course.agenticDesk.blurb": "Construye tu propia mesa de trading digital sin programación pesada. Aplica IA al análisis fundamental, inteligencia técnica, cadenas de opciones y Griegas, backtesting cuantitativo honesto, el ecosistema de trading OpenAlgo, comités multi-agente, evaluaciones de IA, seguridad y 10 proyectos finales.",
+  "course.agenticDesk.p1": "Fundamentales, técnicos, opciones y quant",
+  "course.agenticDesk.p2": "Ecosistema OpenAlgo y mesa multi-agente",
+  "course.agenticDesk.p3": "Evaluaciones, seguridad, operación y 10 proyectos",
 
   // Open Varsity mission page
   'mission.h1': "Por qué existe {v}",

@@ -12,12 +12,14 @@ import { CHAPTERS as STOCKS } from "@/lib/stocksCurriculum";
 import { CHAPTERS as TAX } from "@/lib/taxationCurriculum";
 import { CHAPTERS as TECH } from "@/lib/technicalsCurriculum";
 import { CHAPTERS as OSCRIPT } from "@/lib/openscriptCurriculum";
+import { CHAPTERS as AIF } from "@/lib/agenticAiFoundationsCurriculum";
+import { CHAPTERS as AITD } from "@/lib/agenticAiTradingDeskCurriculum";
 
 import LearnHubClient from "./LearnHubClient";
 
 const OG_IMAGE = "https://openalgo.in/assets/og/learn.png";
 const DESC =
-  "Open Varsity is OpenAlgo's free learning academy. Fourteen free, hands-on courses that take you from understanding your very first share to a real quantitative edge - Stock Market Basics (a no-jargon beginner intro to the Indian market), Technical Analysis (reading real NSE charts), Futures Trading, Options Basics and Options Strategies (derivatives from zero, with real payoff charts), Taxation for Traders and Investors (plain-English tax on shares, F&O, US stocks and crypto), Python for Traders (beginner), Algo Trading with Python (intermediate), Quantitative Trading and Statistical Arbitrage (expert), AmiBroker AFL (chart-based system building, no Python needed), OpenScript Programming (write your own chart studies for OpenAlgo), and Risk Management (the one skill that keeps you in the game) and Trading Psychology & Risk Playbooks (mastering your mind, hedging, and ready-to-use risk plans) - all in plain English with real market examples.";
+  "Open Varsity is OpenAlgo's free learning academy. Sixteen free, hands-on courses that take you from understanding your very first share to a real quantitative edge - Stock Market Basics (a no-jargon beginner intro to the Indian market), Technical Analysis (reading real NSE charts), Futures Trading, Options Basics and Options Strategies (derivatives from zero, with real payoff charts), Taxation for Traders and Investors (plain-English tax on shares, F&O, US stocks and crypto), Python for Traders (beginner), Algo Trading with Python (intermediate), Quantitative Trading and Statistical Arbitrage (expert), AmiBroker AFL (chart-based system building, no Python needed), OpenScript Programming (write your own chart studies for OpenAlgo), and Risk Management (the one skill that keeps you in the game) and Trading Psychology & Risk Playbooks (mastering your mind, hedging, and ready-to-use risk plans) - all in plain English with real market examples.";
 
 export const metadata = {
   title: { absolute: "Open Varsity - Free Stock Market, Python, Algo, Quant & AFL Courses | OpenAlgo" },
@@ -26,7 +28,7 @@ export const metadata = {
     "learn python trading", "algo trading course", "quant trading course", "python for traders",
     "free trading courses", "algorithmic trading python", "quantitative trading", "openalgo",
     "learn to code trading", "indian stock market python", "stock market basics course", "amibroker afl course",
-    "technical analysis course", "openscript course",
+    "technical analysis course", "openscript course", "agentic ai for finance", "ai trading desk course",
   ],
   alternates: { canonical: "/learn" },
   openGraph: {
@@ -133,6 +135,18 @@ const COURSES_LD = [
     blurb:
       "Most traders do not lose to the market - they lose to themselves. The second half of staying alive: master your own mind (fear, greed, loss aversion, FOMO, discipline as a system, journaling), learn when to hedge and when not to, the option-seller and hedger playbook, and a complete, ready-to-use risk plan for every type of participant.",
   },
+  {
+    route: "/agentic-ai-foundations",
+    title: "Agentic AI for Finance — Part 1: Foundations & Engineering",
+    blurb:
+      "Build Your Own Digital Trading Desk (Parts 1–3): from how LLMs, tokens, attention and reasoning models work, through the Six AI Engineering Disciplines (Prompting, Context, RAG, Agents, Harnesses, Loops & Graphs), to APIs, MCP, vibe coding and n8n pre-market automation — concept-first for stock, F&O and systematic traders.",
+  },
+  {
+    route: "/agentic-ai-trading-desk",
+    title: "Agentic AI for Finance — Part 2: Your Digital Trading Desk",
+    blurb:
+      "Build your own digital trading desk without heavy programming. Apply AI to fundamental analysis, technical market intelligence, options chains and Greeks, honest quantitative backtesting, the OpenAlgo trading ecosystem, multi-agent investment committees, AI evals, security guardrails, reliable deployment, and 10 real-world capstone blueprints.",
+  },
 ];
 
 const COURSE_LIST_LD = {
@@ -169,6 +183,8 @@ const COUNTS = {
   risk: RISK.length,
   psych: PSYCH.length,
   openscript: OSCRIPT.length,
+  agenticAiFoundations: AIF.length,
+  agenticDesk: AITD.length,
 };
 
 const TOTAL = Object.values(COUNTS).reduce((a, b) => a + b, 0);

@@ -680,7 +680,7 @@ const en = {
   // Open Varsity hub (/learn)
   'learn.title': "Open Varsity",
   'learn.badgeOpenSource': "Open source",
-  'learn.badgeCourses': "Fourteen free courses",
+  'learn.badgeCourses': "Sixteen free courses",
   'learn.chaptersCount': "{n} chapters",
   'learn.desc': "An open source learning portal for markets, trading, investing and quantitative finance. Practical, structured and honest, refreshed every three months with recent examples, and free of ads, gatekeeping and hype.",
   'learn.ourMission': "Our mission",
@@ -770,6 +770,16 @@ const en = {
   'course.openscript.p1': "Short lessons, runnable code",
   'course.openscript.p2': "Studies, indicators and backtested strategies",
   'course.openscript.p3': "46 chapters, every example compiled on 0.9.0",
+  "course.agenticAiFoundations.title": "Agentic AI for Finance — Part 1: Foundations & Engineering",
+  "course.agenticAiFoundations.blurb": "Build Your Own Digital Trading Desk (Parts 1–3): from how LLMs, tokens, attention and reasoning models work, through the Six AI Engineering Disciplines (Prompting, Context, RAG, Agents, Harnesses, Loops & Graphs), to APIs, MCP, vibe coding and n8n pre-market automation — concept-first for stock, F&O and systematic traders.",
+  "course.agenticAiFoundations.p1": "Concept-first, no heavy coding",
+  "course.agenticAiFoundations.p2": "The 6 AI Engineering Disciplines",
+  "course.agenticAiFoundations.p3": "30 chapters, 30 visual study cards",
+  "course.agenticDesk.title": "Agentic AI for Finance — Part 2: Your Digital Trading Desk",
+  "course.agenticDesk.blurb": "Build your own digital trading desk without heavy programming. Apply AI to fundamental analysis, technical market intelligence, options chains and Greeks, honest quantitative backtesting, the OpenAlgo trading ecosystem, multi-agent investment committees, AI evals, security guardrails, reliable deployment, and 10 real-world capstone blueprints.",
+  "course.agenticDesk.p1": "Fundamentals, technicals, options & quant",
+  "course.agenticDesk.p2": "OpenAlgo ecosystem & multi-agent desk",
+  "course.agenticDesk.p3": "Evals, security, ops & 10 capstones",
 
   // Open Varsity mission page
   'mission.h1': "Why {v} exists",

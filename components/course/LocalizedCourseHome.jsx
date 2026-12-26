@@ -21,6 +21,8 @@ const COURSE_KEYS = {
   "risk-management": "risk",
   "trading-psychology": "psych",
   openscript: "openscript",
+  "agentic-ai-foundations": "agenticAiFoundations",
+  "agentic-ai-trading-desk": "agenticDesk",
 }
 
 const LABELS = {

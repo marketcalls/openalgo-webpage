@@ -81,6 +81,16 @@ const COURSES = [
     curriculum: 'openscriptCurriculum.js',
     appDir: 'learn/openscript',
   },
+  {
+    course: 'agentic-ai-foundations',
+    source: 'agentic-ai-foundations',
+    curriculum: 'agenticAiFoundationsCurriculum.js',
+  },
+  {
+    course: 'agentic-ai-trading-desk',
+    source: 'agentic-ai-trading-desk',
+    curriculum: 'agenticAiTradingDeskCurriculum.js',
+  },
 ]
 
 function selectedValues(flag, allowed) {

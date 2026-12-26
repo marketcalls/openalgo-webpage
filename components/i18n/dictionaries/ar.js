@@ -703,7 +703,7 @@ const dict = {
   // Open Varsity hub (/learn)
   'learn.title': "Open Varsity",
   'learn.badgeOpenSource': "مفتوح المصدر",
-  'learn.badgeCourses': "أربع عشرة دورة مجانية",
+  'learn.badgeCourses': "ست عشرة دورة مجانية",
   'learn.chaptersCount': "{n} فصل",
   'learn.desc': "بوابة تعليمية مفتوحة المصدر للأسواق والتداول والاستثمار والتمويل الكمي. عملية ومنظمة وصادقة، تُحدَّث كل ثلاثة أشهر بأمثلة حديثة، وخالية من الإعلانات والحواجز والمبالغات.",
   'learn.ourMission': "مهمتنا",
@@ -793,6 +793,16 @@ const dict = {
   'course.openscript.p1': "دروس قصيرة وكود قابل للتشغيل",
   'course.openscript.p2': "الدراسات والمؤشرات والاستراتيجيات التي تم اختبارها",
   'course.openscript.p3': "46 فصلاً، كل مثال تم تجميعه في 0.9.0",
+  "course.agenticAiFoundations.title": "الذكاء الاصطناعي الوكيلي للتمويل — الجزء 1: الأساسيات والهندسة",
+  "course.agenticAiFoundations.blurb": "ابنِ مكتب التداول الرقمي الخاص بك (الأجزاء 1–3): بدءًا من كيفية عمل نماذج LLMs والتوكنز والانتباه ونماذج الاستدلال، مرورًا بالتخصصات الستة لهندسة الذكاء الاصطناعي (Prompting وContext وRAG وAgents وHarnesses وLoops وGraphs)، وصولًا إلى APIs وMCP وvibe coding وأتمتة ما قبل السوق عبر n8n — دورة مفاهيمية لمتداولي الأسهم والمشتقات والتداول المنهجي.",
+  "course.agenticAiFoundations.p1": "مفاهيمي أولًا، بلا برمجة ثقيلة",
+  "course.agenticAiFoundations.p2": "التخصصات الستة لهندسة الذكاء الاصطناعي",
+  "course.agenticAiFoundations.p3": "30 فصلًا، 30 بطاقة دراسية مرئية",
+  "course.agenticDesk.title": "الذكاء الاصطناعي الوكيلي للتمويل — الجزء 2: مكتب التداول الرقمي الخاص بك",
+  "course.agenticDesk.blurb": "ابنِ مكتب التداول الرقمي الخاص بك دون برمجة معقدة. طبّق الذكاء الاصطناعي في التحليل الأساسي، الذكاء الفني، سلاسل الخيارات واليونانيات، الاختبار الكمي النزيه، منظومة التداول الكاملة OpenAlgo، اللجان متعددة الوكلاء، التقييمات، الأمان و10 مخططات تطبيقية.",
+  "course.agenticDesk.p1": "أساسي، فني، خيارات وكمي",
+  "course.agenticDesk.p2": "منظومة OpenAlgo ومكتب متعدد الوكلاء",
+  "course.agenticDesk.p3": "تقييم، أمان، تشغيل و10 مشاريع",
 
   // Open Varsity mission page
   'mission.h1': "لماذا توجد {v}",
