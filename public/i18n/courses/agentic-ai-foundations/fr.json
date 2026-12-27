@@ -122,7 +122,7 @@
     {
       "id": "M4",
       "name": "Module 4 : Comment les modèles d'IA sont entraînés",
-      "desc": "Comment les données web brutes (Common Crawl et FineWeb) deviennent un assistant de raisonnement grâce au pré-entraînement, au SFT, au RL et au RLHF — ainsi que la psychologie des LLM et pourquoi l'IA progresse si vite en programmation, animation et jeux.",
+      "desc": "Comment les données web brutes (Common Crawl et FineWeb) deviennent un assistant de raisonnement grâce au pré-entraînement, au SFT, au RL et au RLHF : ainsi que la psychologie des LLM et pourquoi l'IA progresse si vite en programmation, animation et jeux.",
       "chapters": [
         {
           "n": 7,

@@ -7,10 +7,10 @@ import { CHAPTERS, PARTS, TAG_CLASS } from "@/lib/agenticAiFoundationsCurriculum
 
 const OG_IMAGE = "https://openalgo.in/learn/agentic-ai-foundations/fig-01-what-is-ai.webp";
 const LANDING_DESC =
-  "Build Your Own Digital Trading Desk — Part 1: Foundations & Engineering. A free, beginner-friendly 34-chapter Open Varsity course covering Understanding AI (Modules 1–5), Mastering the Six AI Engineering Disciplines (Modules 6–12), and Connecting AI with the Real World via APIs, MCP, Coding Agents, Workflow Automation, Live LLM Evaluation & Browser/Computer Use Agents (Modules 13–16).";
+  "Build Your Own Digital Trading Desk, Part 1: Foundations & Engineering. A free, beginner-friendly 34-chapter Open Varsity course covering Understanding AI (Modules 1–5), Mastering the Six AI Engineering Disciplines (Modules 6–12), and Connecting AI with the Real World via APIs, MCP, Coding Agents, Workflow Automation, Live LLM Evaluation & Browser/Computer Use Agents (Modules 13–16).";
 
 export const metadata = {
-  title: { absolute: "Agentic AI for Finance — Part 1: Foundations & Engineering | OpenAlgo" },
+  title: { absolute: "Agentic AI for Finance (Part 1): Foundations & Engineering | OpenAlgo" },
   description: LANDING_DESC,
   keywords: [
     "agentic ai for finance", "llm for traders", "ai trading desk", "prompt engineering finance",
@@ -21,14 +21,14 @@ export const metadata = {
   openGraph: {
     type: "website",
     url: "https://openalgo.in/agentic-ai-foundations",
-    title: "Agentic AI for Finance — Part 1: Foundations & Engineering",
+    title: "Agentic AI for Finance (Part 1): Foundations & Engineering",
     description: LANDING_DESC,
     siteName: "OpenAlgo",
     images: [{ url: OG_IMAGE, width: 864, height: 1152, alt: "Agentic AI for Finance Part 1 by OpenAlgo" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Agentic AI for Finance — Part 1: Foundations & Engineering",
+    title: "Agentic AI for Finance (Part 1): Foundations & Engineering",
     description: LANDING_DESC,
     images: [OG_IMAGE],
     creator: "@openalgoHQ",
@@ -43,7 +43,7 @@ function Tag({ t }) {
 const COURSE_LD = {
   "@context": "https://schema.org",
   "@type": "Course",
-  name: "Agentic AI for Finance — Part 1: Foundations & Engineering",
+  name: "Agentic AI for Finance (Part 1): Foundations & Engineering",
   description: LANDING_DESC,
   url: "https://openalgo.in/agentic-ai-foundations",
   inLanguage: "en",
@@ -88,7 +88,7 @@ export default function AgenticAiFoundationsHome() {
             <p className="reveal reveal-3 mt-5 max-w-2xl text-lg text-on-surface-variant">
               Build Your Own Digital Trading Desk. Learn how Large Language Models think, master the six core AI
               engineering disciplines (Prompt, Context, RAG, Agent, Harness, Loop &amp; Graph), and connect AI to
-              real market data through APIs, MCP, vibe coding and automated pre-market workflows — explained in plain
+              real market data through APIs, MCP, vibe coding and automated pre-market workflows: explained in plain
               language for traders.
             </p>
             <div className="reveal reveal-4 mt-8 flex flex-wrap gap-3">
@@ -128,7 +128,7 @@ export default function AgenticAiFoundationsHome() {
               Most AI courses assume you are a software engineer; most trading content treats AI as a magic black box.
               Part 1 bridges that gap completely: every concept from tokens and Transformers to RAG, MCP and n8n
               workflows is explained visually using NSE filings, NIFTY/BANKNIFTY research desks and systematic trading
-              analogies — preparing you to build autonomous digital traders in Part 2.
+              analogies, preparing you to build autonomous digital traders in Part 2.
             </p>
           </div>
         </div>
@@ -168,7 +168,7 @@ export default function AgenticAiFoundationsHome() {
             </section>
           ))}
           <p className="mt-14 border-t border-border pt-6 text-center text-sm text-on-surface-variant/70">
-            For education only — not investment advice. {CHAPTERS.length} conceptual chapters with 34+ custom editorial
+            For education only, not investment advice. {CHAPTERS.length} conceptual chapters with 34+ custom editorial
             study cards for traders.
           </p>
         </div>

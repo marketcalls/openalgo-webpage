@@ -806,12 +806,12 @@ const dict = {
   'course.openscript.p1': "छोटे धडे, चालणारा कोड",
   'course.openscript.p2': "अभ्यास, निर्देशक आणि बॅकटेस्टेड धोरणे",
   'course.openscript.p3': "46 अध्याय, 0.9.0 रोजी संकलित केलेले प्रत्येक उदाहरण",
-  "course.agenticAiFoundations.title": "फायनान्ससाठी एजेंटिक AI — भाग 1: मूलतत्त्वे आणि अभियांत्रिकी",
-  "course.agenticAiFoundations.blurb": "तुमचा स्वतःचा डिजिटल ट्रेडिंग डेस्क तयार करा (भाग 1–3): LLMs, टोकन, अटेंशन आणि रीझनिंग मॉडेल्स कसे काम करतात यापासून सहा AI अभियांत्रिकी शाखा (Prompting, Context, RAG, Agents, Harnesses, Loops व Graphs) आणि APIs, MCP, वाइब कोडिंग व n8n प्री-मार्केट ऑटोमेशनपर्यंत — स्टॉक, F&O आणि सिस्टेमॅटिक ट्रेडर्ससाठी संकल्पना-प्रथम अभ्यासक्रम.",
+  "course.agenticAiFoundations.title": "फायनान्ससाठी एजेंटिक AI, भाग 1: मूलतत्त्वे आणि अभियांत्रिकी",
+  "course.agenticAiFoundations.blurb": "तुमचा स्वतःचा डिजिटल ट्रेडिंग डेस्क तयार करा (भाग 1–3): LLMs, टोकन, अटेंशन आणि रीझनिंग मॉडेल्स कसे काम करतात यापासून सहा AI अभियांत्रिकी शाखा (Prompting, Context, RAG, Agents, Harnesses, Loops व Graphs) आणि APIs, MCP, वाइब कोडिंग व n8n प्री-मार्केट ऑटोमेशनपर्यंत: स्टॉक, F&O आणि सिस्टेमॅटिक ट्रेडर्ससाठी संकल्पना-प्रथम अभ्यासक्रम.",
   "course.agenticAiFoundations.p1": "संकल्पना-प्रथम, जड कोडिंग नाही",
   "course.agenticAiFoundations.p2": "6 AI अभियांत्रिकी शाखा",
   "course.agenticAiFoundations.p3": "34 प्रकरणे, 34+ व्हिज्युअल स्टडी कार्ड्स",
-  "course.agenticDesk.title": "वित्त क्षेत्रासाठी एजेंटिक AI — भाग 2: तुमचा डिजिटल ट्रेडिंग डेस्क",
+  "course.agenticDesk.title": "वित्त क्षेत्रासाठी एजेंटिक AI, भाग 2: तुमचा डिजिटल ट्रेडिंग डेस्क",
   "course.agenticDesk.blurb": "जड प्रोग्रामिंगशिवाय तुमचा डिजिटल ट्रेडिंग डेस्क तयार करा. फंडामेंटल विश्लेषण, टेक्निकल मार्केट इंटेलिजन्स, ऑप्शन चेन व ग्रीक्स, प्रामाणिक क्वांट बॅकटेस्टिंग, OpenAlgo ट्रेडिंग इकोसिस्टम, मल्टी-एजंट गुंतवणूक समिती, AI मूल्यमापन, सुरक्षा आणि 10 कॅपस्टोन ब्लूप्रिंट शिका.",
   "course.agenticDesk.p1": "फंडामेंटल, टेक्निकल, ऑप्शन्स व क्वांट",
   "course.agenticDesk.p2": "OpenAlgo इकोसिस्टम व मल्टी-एजंट डेस्क",
@@ -2485,7 +2485,7 @@ const dict = {
   'courseHome.free': "मोफत",
   'courseHome.selfPaced': "स्वतःच्या गतीने शिकण्यासारखे",
   'courseHome.loading': "अभ्यासक्रम लोड होत आहे…",
-  'courseHome.disclaimer': "फक्त शिक्षणासाठी — गुंतवणुकीचा सल्ला नाही.",
+  'courseHome.disclaimer': "फक्त शिक्षणासाठी: गुंतवणुकीचा सल्ला नाही.",
 }
 
 export default dict

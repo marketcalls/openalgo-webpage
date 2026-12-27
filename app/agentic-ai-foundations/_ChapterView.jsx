@@ -15,7 +15,7 @@ export function chapterMeta(slug) {
   if (!ch) return {};
   const url = `https://openalgo.in/agentic-ai-foundations/${ch.slug}`;
   const title = `${ch.title} - Agentic AI for Finance (Part 1) | OpenAlgo`;
-  const description = `${ch.summary} Part of OpenAlgo's free Open Varsity course Agentic AI for Finance — Part 1: Foundations & Engineering.`;
+  const description = `${ch.summary} Part of OpenAlgo's free Open Varsity course Agentic AI for Finance (Part 1): Foundations & Engineering.`;
   const keywords = [
     ch.title.toLowerCase(),
     ...ch.learn.map((l) => l.toLowerCase()),
@@ -64,7 +64,7 @@ export default function ChapterView({ slug }) {
     publisher: { "@type": "Organization", name: "OpenAlgo", url: "https://openalgo.in" },
     isPartOf: {
       "@type": "Course",
-      name: "Agentic AI for Finance — Part 1: Foundations & Engineering",
+      name: "Agentic AI for Finance (Part 1): Foundations & Engineering",
       url: "https://openalgo.in/agentic-ai-foundations",
     },
     articleSection: ch.partName,
@@ -75,7 +75,7 @@ export default function ChapterView({ slug }) {
     "@type": "BreadcrumbList",
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "OpenAlgo", item: "https://openalgo.in" },
-      { "@type": "ListItem", position: 2, name: "Agentic AI for Finance — Part 1", item: "https://openalgo.in/agentic-ai-foundations" },
+      { "@type": "ListItem", position: 2, name: "Agentic AI for Finance, Part 1", item: "https://openalgo.in/agentic-ai-foundations" },
       { "@type": "ListItem", position: 3, name: ch.title, item: url },
     ],
   };

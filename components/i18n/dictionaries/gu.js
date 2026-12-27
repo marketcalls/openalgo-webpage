@@ -805,12 +805,12 @@ const dict = {
   'course.openscript.p1': "નાના પાઠ, ચાલતો કોડ",
   'course.openscript.p2': "અભ્યાસ, સૂચકાંકો અને બેકટેસ્ટેડ વ્યૂહરચના",
   'course.openscript.p3': "46 પ્રકરણો, 0.9.0 ના રોજ સંકલિત દરેક ઉદાહરણ",
-  "course.agenticAiFoundations.title": "ફાઇનાન્સ માટે એજન્ટિક AI — ભાગ 1: ફાઉન્ડેશન્સ અને એન્જિનિયરિંગ",
-  "course.agenticAiFoundations.blurb": "તમારો પોતાનો ડિજિટલ ટ્રેડિંગ ડેસ્ક બનાવો (ભાગ 1–3): LLMs, ટોકન્સ, અટેન્શન અને રીઝનિંગ મોડેલ્સ કેવી રીતે કામ કરે છે ત્યાંથી લઈને છ AI એન્જિનિયરિંગ શાખાઓ (Prompting, Context, RAG, Agents, Harnesses, Loops અને Graphs) તથા APIs, MCP, વાઇબ કોડિંગ અને n8n પ્રી-માર્કેટ ઓટોમેશન સુધી — સ્ટોક, F&O અને સિસ્ટેમેટિક ટ્રેડર્સ માટે કોન્સેપ્ટ-ફર્સ્ટ કોર્સ.",
+  "course.agenticAiFoundations.title": "ફાઇનાન્સ માટે એજન્ટિક AI, ભાગ 1: ફાઉન્ડેશન્સ અને એન્જિનિયરિંગ",
+  "course.agenticAiFoundations.blurb": "તમારો પોતાનો ડિજિટલ ટ્રેડિંગ ડેસ્ક બનાવો (ભાગ 1–3): LLMs, ટોકન્સ, અટેન્શન અને રીઝનિંગ મોડેલ્સ કેવી રીતે કામ કરે છે ત્યાંથી લઈને છ AI એન્જિનિયરિંગ શાખાઓ (Prompting, Context, RAG, Agents, Harnesses, Loops અને Graphs) તથા APIs, MCP, વાઇબ કોડિંગ અને n8n પ્રી-માર્કેટ ઓટોમેશન સુધી: સ્ટોક, F&O અને સિસ્ટેમેટિક ટ્રેડર્સ માટે કોન્સેપ્ટ-ફર્સ્ટ કોર્સ.",
   "course.agenticAiFoundations.p1": "કોન્સેપ્ટ-ફર્સ્ટ, ભારે કોડિંગ નહીં",
   "course.agenticAiFoundations.p2": "6 AI એન્જિનિયરિંગ શાખાઓ",
   "course.agenticAiFoundations.p3": "34 પ્રકરણો, 34+ વિઝ્યુઅલ સ્ટડી કાર્ડ્સ",
-  "course.agenticDesk.title": "ફાઇનાન્સ માટે એજન્ટિક AI — ભાગ 2: તમારું ડિજિટલ ટ્રેડિંગ ડેસ્ક",
+  "course.agenticDesk.title": "ફાઇનાન્સ માટે એજન્ટિક AI, ભાગ 2: તમારું ડિજિટલ ટ્રેડિંગ ડેસ્ક",
   "course.agenticDesk.blurb": "ભારે પ્રોગ્રામિંગ વિના તમારું ડિજિટલ ટ્રેડિંગ ડેસ્ક બનાવો. ફંડામેન્ટલ વિશ્લેષણ, ટેકનિકલ માર્કેટ ઇન્ટેલિજન્સ, ઓપ્શન ચેઇન અને ગ્રીક્સ, પ્રામાણિક ક્વોન્ટ બેકટેસ્ટિંગ, OpenAlgo ટ્રેડિંગ ઇકોસિસ્ટમ, મલ્ટી-એજન્ટ સમિતિ, AI મૂલ્યાંકન, સુરક્ષા અને 10 કેપસ્ટોન બ્લુપ્રિન્ટ શીખો.",
   "course.agenticDesk.p1": "ફંડામેન્ટલ, ટેકનિકલ, ઓપ્શન્સ અને ક્વોન્ટ",
   "course.agenticDesk.p2": "OpenAlgo ઇકોસિસ્ટમ અને મલ્ટી-એજન્ટ ડેસ્ક",
@@ -2484,7 +2484,7 @@ const dict = {
   'courseHome.free': "ફ્રી",
   'courseHome.selfPaced': "તમારી પોતાની ગતિએ શીખો (Self-paced)",
   'courseHome.loading': "અભ્યાસક્રમ લોડ થઈ રહ્યો છે…",
-  'courseHome.disclaimer': "ફક્ત શિક્ષણ માટે — રોકાણની સલાહ નથી.",
+  'courseHome.disclaimer': "ફક્ત શિક્ષણ માટે: રોકાણની સલાહ નથી.",
 }
 
 export default dict
