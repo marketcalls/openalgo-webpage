@@ -7,7 +7,7 @@ import { CHAPTERS, PARTS, TAG_CLASS } from "@/lib/agenticAiFoundationsCurriculum
 
 const OG_IMAGE = "https://openalgo.in/learn/agentic-ai-foundations/fig-01-what-is-ai.webp";
 const LANDING_DESC =
-  "Build Your Own Digital Trading Desk — Part 1: Foundations & Engineering. A free, beginner-friendly 34-chapter Open Varsity course covering Understanding AI (Modules 1–5), Mastering the Six AI Engineering Disciplines (Modules 6–12), and Connecting AI with the Real World via APIs, MCP, Vibe Coding and n8n Automation & Live LLM Evaluation (Modules 13–16).";
+  "Build Your Own Digital Trading Desk — Part 1: Foundations & Engineering. A free, beginner-friendly 34-chapter Open Varsity course covering Understanding AI (Modules 1–5), Mastering the Six AI Engineering Disciplines (Modules 6–12), and Connecting AI with the Real World via APIs, MCP, Coding Agents, Workflow Automation, Live LLM Evaluation & Browser/Computer Use Agents (Modules 13–16).";
 
 export const metadata = {
   title: { absolute: "Agentic AI for Finance — Part 1: Foundations & Engineering | OpenAlgo" },
@@ -79,7 +79,7 @@ export default function AgenticAiFoundationsHome() {
           <div className="relative px-6 sm:px-10 lg:px-14 py-16 sm:py-20">
             <span className="reveal reveal-1 inline-flex items-center gap-2 rounded-full border border-border surface-low px-4 py-1.5 font-label text-xs tracking-wide text-on-surface-variant">
               <Layers className="h-3.5 w-3.5 text-tertiary" />
-              {CHAPTERS.length} chapters &middot; 34+ editorial visuals & live benchmark captures &middot; zero programming prerequisites
+              {CHAPTERS.length} chapters &middot; 59 editorial visuals & live benchmark captures &middot; zero programming prerequisites
             </span>
             <h1 className="reveal reveal-2 mt-6 max-w-3xl text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.05] tracking-tight text-on-surface">
               Agentic AI for Finance{" "}
@@ -109,7 +109,7 @@ export default function AgenticAiFoundationsHome() {
               {[
                 [String(CHAPTERS.length), "Chapters"],
                 [String(PARTS.length), "Modules"],
-                ["150", "Core Topics"],
+                ["160+", "Core Topics"],
               ].map(([v, k]) => (
                 <div key={k}>
                   <div className="text-on-surface text-3xl font-bold">{v}</div>
