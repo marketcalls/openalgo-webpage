@@ -8,7 +8,7 @@ import { CHAPTERS, PARTS, SERIES_SUB, TAG_CLASS } from "@/lib/agenticAiTradingDe
 const COURSE_LD = {
   "@context": "https://schema.org",
   "@type": "Course",
-  name: "Agentic AI for Finance — Part 2: Your Digital Trading Desk",
+  name: "Agentic AI for Finance (Part 2): Your Digital Trading Desk",
   description: SERIES_SUB,
   url: "https://openalgo.in/agentic-ai-trading-desk",
   provider: { "@type": "Organization", name: "OpenAlgo", sameAs: "https://openalgo.in" },
@@ -18,7 +18,7 @@ const COURSE_LD = {
 };
 
 export const metadata = {
-  title: "Agentic AI for Finance — Part 2: Your Digital Trading Desk | OpenAlgo",
+  title: "Agentic AI for Finance (Part 2): Your Digital Trading Desk | OpenAlgo",
   description: SERIES_SUB,
   alternates: { canonical: "/agentic-ai-trading-desk" },
 };

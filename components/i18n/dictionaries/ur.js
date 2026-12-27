@@ -795,12 +795,12 @@ const dict = {
   'course.openscript.p1': "مختصر اسباق، چلنے والا کوڈ",
   'course.openscript.p2': "مطالعہ، اشارے اور بیک ٹیسٹ شدہ حکمت عملی",
   'course.openscript.p3': "46 ابواب، ہر مثال 0.9.0 کو مرتب کی گئی۔",
-  "course.agenticAiFoundations.title": "فنانس کے لیے ایجنٹک AI — حصہ 1: بنیادیں اور انجینئرنگ",
-  "course.agenticAiFoundations.blurb": "اپنا ڈیجیٹل ٹریڈنگ ڈیسک بنائیں (حصے 1–3): LLMs، ٹوکنز، اٹینشن اور ریزننگ ماڈلز کے کام کرنے کے طریقے سے لے کر چھ AI انجینئرنگ شعبوں (Prompting، Context، RAG، Agents، Harnesses، Loops اور Graphs) اور APIs، MCP، وائب کوڈنگ اور n8n پری مارکیٹ آٹومیشن تک — اسٹاک، F&O اور سسٹمیٹک ٹریڈرز کے لیے تصور پر مبنی کورس۔",
+  "course.agenticAiFoundations.title": "فنانس کے لیے ایجنٹک AI، حصہ 1: بنیادیں اور انجینئرنگ",
+  "course.agenticAiFoundations.blurb": "اپنا ڈیجیٹل ٹریڈنگ ڈیسک بنائیں (حصے 1–3): LLMs، ٹوکنز، اٹینشن اور ریزننگ ماڈلز کے کام کرنے کے طریقے سے لے کر چھ AI انجینئرنگ شعبوں (Prompting، Context، RAG، Agents، Harnesses، Loops اور Graphs) اور APIs، MCP، وائب کوڈنگ اور n8n پری مارکیٹ آٹومیشن تک: اسٹاک، F&O اور سسٹمیٹک ٹریڈرز کے لیے تصور پر مبنی کورس۔",
   "course.agenticAiFoundations.p1": "تصور پر مبنی، بھاری کوڈنگ نہیں",
   "course.agenticAiFoundations.p2": "6 AI انجینئرنگ شعبے",
   "course.agenticAiFoundations.p3": "34 ابواب، 34+ بصری اسٹڈی کارڈز",
-  "course.agenticDesk.title": "فنانس کے لیے ایجنٹک AI — حصہ 2: آپ کا ڈیجیٹل ٹریڈنگ ڈیسک",
+  "course.agenticDesk.title": "فنانس کے لیے ایجنٹک AI، حصہ 2: آپ کا ڈیجیٹل ٹریڈنگ ڈیسک",
   "course.agenticDesk.blurb": "بھاری پروگرامنگ کے بغیر اپنا ڈیجیٹل ٹریڈنگ ڈیسک بنائیں۔ فنڈامنٹل تجزیہ، ٹیکنیکل مارکیٹ انٹیلیجنس، آپشن چین اور گریکس، دیانتدار کوانٹ بیک ٹیسٹنگ، OpenAlgo ٹریڈنگ ایکوسسٹم، ملٹی ایجنٹ کمیٹی، AI ایویلوایشن، سیکیورٹی اور 10 کیپ اسٹون بلیو پرنٹس سیکھیں۔",
   "course.agenticDesk.p1": "فنڈامنٹل، ٹیکنیکل، آپشنز اور کوانٹ",
   "course.agenticDesk.p2": "OpenAlgo ایکوسسٹم اور ملٹی ایجنٹ ڈیسک",
@@ -2469,7 +2469,7 @@ const dict = {
   'courseHome.free': "مفت",
   'courseHome.selfPaced': "اپنی رفتار سے سیکھیں (Self-paced)",
   'courseHome.loading': "نصاب لوڈ ہو رہا ہے…",
-  'courseHome.disclaimer': "صرف تعلیمی مقصد کے لیے — سرمایہ کاری کا مشورہ نہیں۔",
+  'courseHome.disclaimer': "صرف تعلیمی مقصد کے لیے: سرمایہ کاری کا مشورہ نہیں۔",
 }
 
 export default dict

@@ -36,7 +36,7 @@ const LABELS = {
     free: "मुफ़्त",
     selfPaced: "अपनी गति से",
     loading: "पाठ्यक्रम लोड हो रहा है…",
-    disclaimer: "केवल शिक्षा के लिए — निवेश सलाह नहीं।",
+    disclaimer: "केवल शिक्षा के लिए: निवेश सलाह नहीं।",
   },
   ta: {
     chapters: "அத்தியாயங்கள்",
@@ -48,7 +48,7 @@ const LABELS = {
     free: "இலவசம்",
     selfPaced: "சுய வேகப் பயிற்சி",
     loading: "பாடத்திட்டம் ஏற்றப்படுகிறது…",
-    disclaimer: "கல்விக்காக மட்டுமே — முதலீட்டு ஆலோசனை அல்ல.",
+    disclaimer: "கல்விக்காக மட்டுமே: முதலீட்டு ஆலோசனை அல்ல.",
   },
   te: {
     chapters: "అధ్యాయాలు",
@@ -60,7 +60,7 @@ const LABELS = {
     free: "ఉచితం",
     selfPaced: "మీ వేగంతో",
     loading: "పాఠ్యక్రమం లోడ్ అవుతోంది…",
-    disclaimer: "విద్య కోసం మాత్రమే — పెట్టుబడి సలహా కాదు.",
+    disclaimer: "విద్య కోసం మాత్రమే: పెట్టుబడి సలహా కాదు.",
   },
   ml: {
     chapters: "അധ്യായങ്ങൾ",
@@ -72,7 +72,7 @@ const LABELS = {
     free: "സൗജന്യം",
     selfPaced: "സ്വന്തം വേഗത്തിൽ",
     loading: "പാഠ്യപദ്ധതി ലോഡ് ചെയ്യുന്നു…",
-    disclaimer: "വിദ്യാഭ്യാസ ആവശ്യങ്ങൾക്ക് മാത്രം — നിക്ഷേപ ഉപദേശമല്ല.",
+    disclaimer: "വിദ്യാഭ്യാസ ആവശ്യങ്ങൾക്ക് മാത്രം: നിക്ഷേപ ഉപദേശമല്ല.",
   },
 }
 
@@ -104,7 +104,7 @@ export default function LocalizedCourseHome({
     free: tr("courseHome.free", fallback.free || "Free"),
     selfPaced: tr("courseHome.selfPaced", fallback.selfPaced || "Self-paced"),
     loading: tr("courseHome.loading", fallback.loading || "Loading curriculum…"),
-    disclaimer: tr("courseHome.disclaimer", fallback.disclaimer || t("learn.edNote") || "For education only — not investment advice."),
+    disclaimer: tr("courseHome.disclaimer", fallback.disclaimer || t("learn.edNote") || "For education only, not investment advice."),
   }
   const courseKey = COURSE_KEYS[course]
   const base = basePath || `/${course}`

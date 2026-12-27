@@ -841,12 +841,12 @@ const dict = {
   'course.openscript.p1': "ছোট পাঠ, চলমান কোড",
   'course.openscript.p2': "অধ্যয়ন, সূচক এবং ব্যাকটেস্টেড কৌশল",
   'course.openscript.p3': "46টি অধ্যায়, প্রতিটি উদাহরণ 0.9.0 এ সংকলিত",
-  "course.agenticAiFoundations.title": "ফাইন্যান্সের জন্য এজেন্টিক AI — পর্ব ১: ভিত্তি ও ইঞ্জিনিয়ারিং",
-  "course.agenticAiFoundations.blurb": "আপনার নিজস্ব ডিজিটাল ট্রেডিং ডেস্ক তৈরি করুন (অংশ ১–৩): LLMs, টোকেন, অ্যাটেনশন ও রিজনিং মডেল কীভাবে কাজ করে তা থেকে শুরু করে ছয়টি AI ইঞ্জিনিয়ারিং শাখা (Prompting, Context, RAG, Agents, Harnesses, Loops ও Graphs) এবং APIs, MCP, ভাইব কোডিং ও n8n প্রি-মার্কেট অটোমেশন — স্টক, F&O ও সিস্টেম্যাটিক ট্রেডারদের জন্য কনসেপ্ট-ফার্স্ট কোর্স।",
+  "course.agenticAiFoundations.title": "ফাইন্যান্সের জন্য এজেন্টিক AI, পর্ব ১: ভিত্তি ও ইঞ্জিনিয়ারিং",
+  "course.agenticAiFoundations.blurb": "আপনার নিজস্ব ডিজিটাল ট্রেডিং ডেস্ক তৈরি করুন (অংশ ১–৩): LLMs, টোকেন, অ্যাটেনশন ও রিজনিং মডেল কীভাবে কাজ করে তা থেকে শুরু করে ছয়টি AI ইঞ্জিনিয়ারিং শাখা (Prompting, Context, RAG, Agents, Harnesses, Loops ও Graphs) এবং APIs, MCP, ভাইব কোডিং ও n8n প্রি-মার্কেট অটোমেশন: স্টক, F&O ও সিস্টেম্যাটিক ট্রেডারদের জন্য কনসেপ্ট-ফার্স্ট কোর্স।",
   "course.agenticAiFoundations.p1": "কনসেপ্ট-ফার্স্ট, ভারী কোডিং নয়",
   "course.agenticAiFoundations.p2": "৬টি AI ইঞ্জিনিয়ারিং শাখা",
   "course.agenticAiFoundations.p3": "৩৪টি অধ্যায়, ৩৪+ ভিজ্যুয়াল স্টাডি কার্ড",
-  "course.agenticDesk.title": "ফাইন্যান্সের জন্য এজেন্টিক AI — পর্ব ২: আপনার ডিজিটাল ট্রেডিং ডেস্ক",
+  "course.agenticDesk.title": "ফাইন্যান্সের জন্য এজেন্টিক AI, পর্ব ২: আপনার ডিজিটাল ট্রেডিং ডেস্ক",
   "course.agenticDesk.blurb": "ভারী প্রোগ্রামিং ছাড়াই আপনার ডিজিটাল ট্রেডিং ডেস্ক তৈরি করুন। ফান্ডামেন্টাল বিশ্লেষণ, টেকনিক্যাল ইন্টেলিজেন্স, অপশন চেইন ও গ্রিকস, সৎ কোয়ান্ট ব্যাকটেস্টিং, OpenAlgo ট্রেডিং ইকোসিস্টেম, মাল্টি-এজেন্ট কমিটি, AI মূল্যায়ন, নিরাপত্তা ও ১০টি ক্যাপস্টোন ব্লুপ্রিন্ট শিখুন।",
   "course.agenticDesk.p1": "ফান্ডামেন্টাল, টেকনিক্যাল, অপশনস ও কোয়ান্ট",
   "course.agenticDesk.p2": "OpenAlgo ইকোসিস্টেম ও মাল্টি-এজেন্ট ডেস্ক",
@@ -2519,7 +2519,7 @@ const dict = {
   'courseHome.free': "ফ্রি",
   'courseHome.selfPaced': "সেলফ-পেসড",
   'courseHome.loading': "পাঠ্যক্রম লোড হচ্ছে…",
-  'courseHome.disclaimer': "শুধুমাত্র শিক্ষার উদ্দেশ্যে — বিনিয়োগের পরামর্শ নয়।",
+  'courseHome.disclaimer': "শুধুমাত্র শিক্ষার উদ্দেশ্যে: বিনিয়োগের পরামর্শ নয়।",
 }
 
 export default dict

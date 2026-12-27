@@ -122,7 +122,7 @@
     {
       "id": "M4",
       "name": "Módulo 4: Como os modelos de IA são treinados",
-      "desc": "Como os dados brutos da web (Common Crawl e FineWeb) se tornam um assistente de raciocínio por meio de pré-treinamento, SFT, RL e RLHF — além da psicologia dos LLMs e por que a IA está avançando tão rápido em programação, animação e jogos.",
+      "desc": "Como os dados brutos da web (Common Crawl e FineWeb) se tornam um assistente de raciocínio por meio de pré-treinamento, SFT, RL e RLHF: além da psicologia dos LLMs e por que a IA está avançando tão rápido em programação, animação e jogos.",
       "chapters": [
         {
           "n": 7,

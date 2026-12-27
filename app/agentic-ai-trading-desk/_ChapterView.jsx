@@ -15,7 +15,7 @@ export function chapterMeta(slug) {
   if (!ch) return {};
   const url = `https://openalgo.in/agentic-ai-trading-desk/${ch.slug}`;
   const title = `${ch.title} - Agentic AI for Finance Part 2 | OpenAlgo`;
-  const description = `${ch.summary} Part 2 of OpenAlgo's free, beginner-friendly Agentic AI for Finance course — conceptual deep dives with visual study cards and verified Indian market data.`;
+  const description = `${ch.summary} Part 2 of OpenAlgo's free, beginner-friendly Agentic AI for Finance course: conceptual deep dives with visual study cards and verified Indian market data.`;
   const keywords = [
     ch.title.toLowerCase(),
     ...ch.learn.map((l) => l.toLowerCase()),
@@ -62,7 +62,7 @@ export default function ChapterView({ slug }) {
     image: OG_IMAGE,
     author: { "@type": "Organization", name: "OpenAlgo" },
     publisher: { "@type": "Organization", name: "OpenAlgo", url: "https://openalgo.in" },
-    isPartOf: { "@type": "Course", name: "Agentic AI for Finance — Part 2: Your Digital Trading Desk", url: "https://openalgo.in/agentic-ai-trading-desk" },
+    isPartOf: { "@type": "Course", name: "Agentic AI for Finance (Part 2): Your Digital Trading Desk", url: "https://openalgo.in/agentic-ai-trading-desk" },
     articleSection: ch.partName,
     keywords: ch.learn.join(", "),
   };
@@ -71,7 +71,7 @@ export default function ChapterView({ slug }) {
     "@type": "BreadcrumbList",
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "OpenAlgo", item: "https://openalgo.in" },
-      { "@type": "ListItem", position: 2, name: "Agentic AI for Finance — Part 2", item: "https://openalgo.in/agentic-ai-trading-desk" },
+      { "@type": "ListItem", position: 2, name: "Agentic AI for Finance, Part 2", item: "https://openalgo.in/agentic-ai-trading-desk" },
       { "@type": "ListItem", position: 3, name: ch.title, item: url },
     ],
   };

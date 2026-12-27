@@ -792,12 +792,12 @@ const dict = {
   'course.openscript.p1': "Leçons courtes, code exécutable",
   'course.openscript.p2': "Études, indicateurs et stratégies backtestées",
   'course.openscript.p3': "46 chapitres, chaque exemple compilé sur 0.9.0",
-  "course.agenticAiFoundations.title": "IA Agentique pour la Finance — Partie 1 : Fondamentaux & Ingénierie",
-  "course.agenticAiFoundations.blurb": "Construisez votre propre desk de trading numérique (Parties 1–3) : du fonctionnement des LLMs, tokens, mécanismes d'attention et modèles de raisonnement, aux Six Disciplines de l'Ingénierie IA (Prompting, Contexte, RAG, Agents, Harnesses, Boucles et Graphes), jusqu'aux APIs, MCP, vibe coding et automatisation pré-marché avec n8n — un cours axé sur les concepts pour les traders actions, dérivés et systématiques.",
+  "course.agenticAiFoundations.title": "IA Agentique pour la Finance, Partie 1 : Fondamentaux & Ingénierie",
+  "course.agenticAiFoundations.blurb": "Construisez votre propre desk de trading numérique (Parties 1–3) : du fonctionnement des LLMs, tokens, mécanismes d'attention et modèles de raisonnement, aux Six Disciplines de l'Ingénierie IA (Prompting, Contexte, RAG, Agents, Harnesses, Boucles et Graphes), jusqu'aux APIs, MCP, vibe coding et automatisation pré-marché avec n8n : un cours axé sur les concepts pour les traders actions, dérivés et systématiques.",
   "course.agenticAiFoundations.p1": "Axé concepts, sans programmation lourde",
   "course.agenticAiFoundations.p2": "Les 6 disciplines d'ingénierie IA",
   "course.agenticAiFoundations.p3": "34 chapitres, 34+ fiches visuelles",
-  "course.agenticDesk.title": "IA Agentique pour la Finance — Partie 2 : Votre Desk de Trading Numérique",
+  "course.agenticDesk.title": "IA Agentique pour la Finance, Partie 2 : Votre Desk de Trading Numérique",
   "course.agenticDesk.blurb": "Construisez votre propre desk de trading numérique sans programmation lourde. Appliquez l'IA à l'analyse fondamentale, l'intelligence technique, les chaînes d'options et Grecques, le backtesting quantitatif honnête, l'écosystème de trading OpenAlgo, les comités multi-agents, les évaluations, la sécurité et 10 plans de projets.",
   "course.agenticDesk.p1": "Fondamental, technique, options et quant",
   "course.agenticDesk.p2": "Écosystème OpenAlgo et desk multi-agents",
@@ -2469,7 +2469,7 @@ const dict = {
   'courseHome.free': "Gratuit",
   'courseHome.selfPaced': "À votre rythme",
   'courseHome.loading': "Chargement du programme…",
-  'courseHome.disclaimer': "À titre éducatif uniquement — ne constitue pas un conseil en investissement.",
+  'courseHome.disclaimer': "À titre éducatif uniquement : ne constitue pas un conseil en investissement.",
 }
 
 export default dict

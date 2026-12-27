@@ -794,12 +794,12 @@ const dict = {
   'course.openscript.p1': "छोटे पाठ, चलने वाला कोड",
   'course.openscript.p2': "अध्ययन, संकेतक और बैकटेस्टेड रणनीतियाँ",
   'course.openscript.p3': "46 अध्याय, प्रत्येक उदाहरण 0.9.0 पर संकलित",
-  "course.agenticAiFoundations.title": "वित्त के लिए एजेंटिक AI — भाग 1: फाउंडेशंस और इंजीनियरिंग",
-  "course.agenticAiFoundations.blurb": "अपना डिजिटल ट्रेडिंग डेस्क बनाएँ (भाग 1–3): LLMs, टोकन, अटेंशन और रीज़निंग मॉडल्स कैसे काम करते हैं, छह AI इंजीनियरिंग अनुशासन (Prompting, Context, RAG, Agents, Harnesses, Loops व Graphs), और APIs, MCP, वाइब कोडिंग व n8n प्री-मार्केट ऑटोमेशन — स्टॉक, F&O और सिस्टेमैटिक ट्रेडर्स के लिए अवधारणा-आधारित कोर्स।",
+  "course.agenticAiFoundations.title": "वित्त के लिए एजेंटिक AI, भाग 1: फाउंडेशंस और इंजीनियरिंग",
+  "course.agenticAiFoundations.blurb": "अपना डिजिटल ट्रेडिंग डेस्क बनाएँ (भाग 1–3): LLMs, टोकन, अटेंशन और रीज़निंग मॉडल्स कैसे काम करते हैं, छह AI इंजीनियरिंग अनुशासन (Prompting, Context, RAG, Agents, Harnesses, Loops व Graphs), और APIs, MCP, वाइब कोडिंग व n8n प्री-मार्केट ऑटोमेशन: स्टॉक, F&O और सिस्टेमैटिक ट्रेडर्स के लिए अवधारणा-आधारित कोर्स।",
   "course.agenticAiFoundations.p1": "अवधारणा-प्रथम, भारी कोडिंग नहीं",
   "course.agenticAiFoundations.p2": "छह AI इंजीनियरिंग अनुशासन",
   "course.agenticAiFoundations.p3": "34 अध्याय, 34+ विज़ुअल स्टडी कार्ड्स",
-  "course.agenticDesk.title": "वित्त के लिए एजेंटिक AI — भाग 2: आपका डिजिटल ट्रेडिंग डेस्क",
+  "course.agenticDesk.title": "वित्त के लिए एजेंटिक AI, भाग 2: आपका डिजिटल ट्रेडिंग डेस्क",
   "course.agenticDesk.blurb": "भारी प्रोग्रामिंग के बिना अपना डिजिटल ट्रेडिंग डेस्क बनाएं। फंडामेंटल विश्लेषण, टेक्निकल मार्केट इंटेलिजेंस, ऑप्शन चेन और ग्रीक्स, ईमानदार क्वांट बैकटेस्टिंग, OpenAlgo ट्रेडिंग इकोसिस्टम, मल्टी-एजेंट इन्वेस्टमेंट कमेटी, AI इवैल्यूएशन, सुरक्षा नियम और 10 कैपस्टोन ब्लूप्रिंट सीखें।",
   "course.agenticDesk.p1": "फंडामेंटल, टेक्निकल, ऑप्शंस और क्वांट",
   "course.agenticDesk.p2": "OpenAlgo इकोसिस्टम और मल्टी-एजेंट डेस्क",
@@ -2469,7 +2469,7 @@ const dict = {
   'courseHome.free': "निःशुल्क",
   'courseHome.selfPaced': "अपनी गति से सीखें (Self-paced)",
   'courseHome.loading': "पाठ्यक्रम लोड हो रहा है…",
-  'courseHome.disclaimer': "केवल शिक्षा के लिए — निवेश सलाह नहीं।",
+  'courseHome.disclaimer': "केवल शिक्षा के लिए: निवेश सलाह नहीं।",
 }
 
 export default dict
