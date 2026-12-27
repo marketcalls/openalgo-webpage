@@ -620,6 +620,29 @@
           ]
         }
       ]
+    },
+    {
+      "id": "M16",
+      "name": "ماڈیول 16: LLM کی جانچ اور بینچ مارکنگ",
+      "desc": "Arena پر لائیو کراؤڈ سورسڈ بلائنڈ انسانی ترجیحی رینکنگ اور Artificial Analysis پر مستند انجینئرنگ میٹرکس — Intelligence Index، Cost per Task، tokens/sec اور TTFT — استعمال کرتے ہوئے فرنٹیئر اور کفایتی LLMs کی جانچ کیسے کریں۔",
+      "chapters": [
+        {
+          "n": 33,
+          "slug": "evaluating-llms-arena-and-artificial-analysis",
+          "title": "LLMs کی جانچ: Arena اور Artificial Analysis میٹرکس",
+          "summary": "جامد مارکیٹنگ بینچ مارکس کیوں گمراہ کرتے ہیں، Arena بلائنڈ Elo رینکنگ، 95% اعتماد کے وقفے اور جوڑے وار جیت کی شرح کیسے پڑھیں، اور ٹریڈنگ ورک فلو کے لیے درست ماڈل منتخب کرنے کے لیے Artificial Analysis Intelligence Index، Cost per Task، پیریٹو فرنٹیئر، tokens/sec اور TTFT کیسے استعمال کریں۔",
+          "learn": [
+            "جامد مارکیٹنگ بینچ مارکس بلڈرز کو کیوں گمراہ کرتے ہیں",
+            "Arena بلائنڈ Elo رینکنگ، 95% اعتماد کے وقفے اور جوڑے وار جیت کی شرح",
+            "Artificial Analysis Intelligence Index بمقابلہ Cost per Task اور پیریٹو فرنٹیئر",
+            "آؤٹ پٹ رفتار (tokens/sec)، Time to First Token (TTFT) اور 1M کانٹیکسٹ کے توازن",
+            "حقیقی ٹریڈنگ ڈیسک اور OpenAlgo ورک لوڈز کے ساتھ LLM میٹرکس کی مطابقت"
+          ],
+          "tags": [
+            "جانچ"
+          ]
+        }
+      ]
     }
   ]
 }

@@ -620,6 +620,29 @@
           ]
         }
       ]
+    },
+    {
+      "id": "M16",
+      "name": "মডিউল ১৬: LLM মূল্যায়ন ও বেঞ্চমার্কিং",
+      "desc": "Arena-তে লাইভ ক্রাউডসোর্সড ব্লাইন্ড মানব পছন্দ র‍্যাঙ্কিং এবং Artificial Analysis-এ নির্ভুল ইঞ্জিনিয়ারিং মেট্রিক্স — Intelligence Index, Cost per Task, tokens/sec ও TTFT — ব্যবহার করে ফ্রন্টিয়ার এবং সাশ্রয়ী LLM কীভাবে মূল্যায়ন করবেন।",
+      "chapters": [
+        {
+          "n": 33,
+          "slug": "evaluating-llms-arena-and-artificial-analysis",
+          "title": "LLM মূল্যায়ন: Arena ও Artificial Analysis মেট্রিক্স",
+          "summary": "স্থির মার্কেটিং বেঞ্চমার্ক কেন বিভ্রান্ত করে, Arena ব্লাইন্ড Elo র‍্যাঙ্কিং, 95% কনফিডেন্স ইন্টারভাল ও পেয়ারওয়াইজ উইন রেট কীভাবে পড়বেন, এবং ট্রেডিং ওয়ার্কফ্লোর জন্য সঠিক মডেল বাছতে Artificial Analysis Intelligence Index, Cost per Task, প্যারেটো ফ্রন্টিয়ার, tokens/sec ও TTFT কীভাবে ব্যবহার করবেন।",
+          "learn": [
+            "স্থির মার্কেটিং বেঞ্চমার্ক কেন নির্মাতাদের বিভ্রান্ত করে",
+            "Arena ব্লাইন্ড Elo র‍্যাঙ্কিং, 95% কনফিডেন্স ইন্টারভাল ও পেয়ারওয়াইজ উইন রেট",
+            "Artificial Analysis Intelligence Index বনাম Cost per Task ও প্যারেটো ফ্রন্টিয়ার",
+            "আউটপুট স্পিড (tokens/sec), Time to First Token (TTFT) ও 1M কনটেক্সট ট্রেড-অফ",
+            "বাস্তব ট্রেডিং ডেস্ক এবং OpenAlgo ওয়ার্কলোডের সাথে LLM মেট্রিক্সের সামঞ্জস্য"
+          ],
+          "tags": [
+            "মূল্যায়ন"
+          ]
+        }
+      ]
     }
   ]
 }

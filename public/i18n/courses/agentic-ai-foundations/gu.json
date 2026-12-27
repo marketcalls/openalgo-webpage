@@ -620,6 +620,29 @@
           ]
         }
       ]
+    },
+    {
+      "id": "M16",
+      "name": "મોડ્યુલ 16: LLM નું મૂલ્યાંકન અને બેન્ચમાર્કિંગ",
+      "desc": "Arena પર લાઇવ ક્રાઉડસોર્સ્ડ બ્લાઇન્ડ માનવ પસંદગી રેન્કિંગ અને Artificial Analysis પર સચોટ એન્જિનિયરિંગ મેટ્રિક્સ — Intelligence Index, Cost per Task, tokens/sec અને TTFT — નો ઉપયોગ કરીને ફ્રન્ટિયર અને કાર્યક્ષમ LLM નું મૂલ્યાંકન કેવી રીતે કરવું.",
+      "chapters": [
+        {
+          "n": 33,
+          "slug": "evaluating-llms-arena-and-artificial-analysis",
+          "title": "LLM મૂલ્યાંકન: Arena અને Artificial Analysis મેટ્રિક્સ",
+          "summary": "સ્થિર માર્કેટિંગ બેન્ચમાર્ક શા માટે ગેરમાર્ગે દોરે છે, Arena બ્લાઇન્ડ Elo રેન્કિંગ, 95% કોન્ફિડન્સ ઇન્ટરવલ અને પેરવાઇઝ વિન રેટ કેવી રીતે વાંચવા, અને ટ્રેડિંગ વર્કફ્લો માટે યોગ્ય મોડેલ પસંદ કરવા Artificial Analysis Intelligence Index, Cost per Task, પેરેટો ફ્રન્ટિયર, tokens/sec અને TTFT નો ઉપયોગ કેવી રીતે કરવો.",
+          "learn": [
+            "સ્થિર માર્કેટિંગ બેન્ચમાર્ક બિલ્ડરોને શા માટે ગેરમાર્ગે દોરે છે",
+            "Arena બ્લાઇન્ડ Elo રેન્કિંગ, 95% કોન્ફિડન્સ ઇન્ટરવલ અને પેરવાઇઝ વિન રેટ",
+            "Artificial Analysis Intelligence Index વિ. Cost per Task અને પેરેટો ફ્રન્ટિયર",
+            "આઉટપુટ સ્પીડ (tokens/sec), Time to First Token (TTFT) અને 1M કોન્ટેક્સ્ટ ટ્રેડ-ઓફ",
+            "વાસ્તવિક ટ્રેડિંગ ડેસ્ક અને OpenAlgo વર્કલોડ સાથે LLM મેટ્રિક્સનો મેળ"
+          ],
+          "tags": [
+            "મૂલ્યાંકન"
+          ]
+        }
+      ]
     }
   ]
 }

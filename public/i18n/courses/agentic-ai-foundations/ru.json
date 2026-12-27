@@ -620,6 +620,29 @@
           ]
         }
       ]
+    },
+    {
+      "id": "M16",
+      "name": "Модуль 16: Оценка и бенчмаркинг LLM",
+      "desc": "Как оценивать передовые и экономичные LLM с помощью живых слепых рейтингов предпочтений людей на Arena и строгих инженерных метрик — Intelligence Index, Cost per Task, tokens/sec и TTFT — на Artificial Analysis.",
+      "chapters": [
+        {
+          "n": 33,
+          "slug": "evaluating-llms-arena-and-artificial-analysis",
+          "title": "Оценка LLM: метрики Arena и Artificial Analysis",
+          "summary": "Почему статичные маркетинговые бенчмарки вводят в заблуждение, как читать слепые рейтинги Elo на Arena, 95%-ные доверительные интервалы и матрицы парных побед, а также как использовать Intelligence Index, Cost per Task, границу Парето, tokens/sec и TTFT на Artificial Analysis для выбора модели под торговые задачи.",
+          "learn": [
+            "Почему статичные маркетинговые бенчмарки вводят разработчиков в заблуждение",
+            "Слепые рейтинги Elo на Arena, 95%-ные доверительные интервалы и парные победы",
+            "Artificial Analysis Intelligence Index против Cost per Task и граница Парето",
+            "Скорость генерации (tokens/sec), Time to First Token (TTFT) и контекст 1M",
+            "Сопоставление метрик LLM с реальными задачами торгового деска и OpenAlgo"
+          ],
+          "tags": [
+            "Оценка"
+          ]
+        }
+      ]
     }
   ]
 }

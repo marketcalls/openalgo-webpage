@@ -620,6 +620,29 @@
           ]
         }
       ]
+    },
+    {
+      "id": "M16",
+      "name": "Módulo 16: Avaliação e Benchmarking de LLMs",
+      "desc": "Como avaliar LLMs de fronteira e eficientes usando rankings ao vivo de preferência humana às cegas na Arena e métricas de engenharia rígidas — Intelligence Index, Cost per Task, tokens/sec e TTFT — na Artificial Analysis.",
+      "chapters": [
+        {
+          "n": 33,
+          "slug": "evaluating-llms-arena-and-artificial-analysis",
+          "title": "Avaliando LLMs: Métricas da Arena e Artificial Analysis",
+          "summary": "Por que benchmarks estáticos de marketing enganam, como interpretar os rankings Elo às cegas da Arena, intervalos de confiança de 95% e matrizes de vitórias pareadas, e como usar Intelligence Index, Cost per Task, fronteiras de Pareto, tokens/sec e TTFT da Artificial Analysis para escolher o modelo certo para fluxos de trading.",
+          "learn": [
+            "Por que benchmarks estáticos de marketing enganam quem constrói sistemas",
+            "Rankings Elo às cegas da Arena, intervalos de confiança de 95% e vitórias pareadas",
+            "Artificial Analysis Intelligence Index vs Cost per Task e fronteiras de Pareto",
+            "Velocidade de saída (tokens/sec), Time to First Token (TTFT) e contexto de 1M",
+            "Alinhando métricas de LLMs a cargas reais de mesa de trading e do OpenAlgo"
+          ],
+          "tags": [
+            "Avaliação"
+          ]
+        }
+      ]
     }
   ]
 }
