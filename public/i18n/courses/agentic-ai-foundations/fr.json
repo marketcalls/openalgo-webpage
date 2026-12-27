@@ -620,6 +620,29 @@
           ]
         }
       ]
+    },
+    {
+      "id": "M16",
+      "name": "Module 16 : Évaluation et Benchmarking des LLM",
+      "desc": "Comment évaluer les LLM de pointe et économiques grâce aux classements collaboratifs en aveugle d'Arena et aux métriques d'ingénierie d'Artificial Analysis : Intelligence Index, Cost per Task, tokens/sec et TTFT.",
+      "chapters": [
+        {
+          "n": 33,
+          "slug": "evaluating-llms-arena-and-artificial-analysis",
+          "title": "Évaluer les LLM : Métriques Arena & Artificial Analysis",
+          "summary": "Pourquoi les benchmarks marketing statiques induisent en erreur, comment lire les classements Elo en aveugle d'Arena, les intervalles de confiance à 95 % et les matrices de duels, et comment exploiter l'Intelligence Index, le Cost per Task, la frontière de Pareto, les tokens/sec et le TTFT d'Artificial Analysis pour choisir le bon modèle en trading.",
+          "learn": [
+            "Pourquoi les benchmarks marketing statiques induisent les développeurs en erreur",
+            "Classements Elo en aveugle d'Arena, intervalles de confiance à 95 % et taux de victoire en duel",
+            "Intelligence Index d'Artificial Analysis vs Cost per Task et frontières de Pareto",
+            "Vitesse de génération (tokens/sec), Time to First Token (TTFT) et contexte 1M",
+            "Adapter les métriques LLM aux charges réelles d'un desk de trading et d'OpenAlgo"
+          ],
+          "tags": [
+            "Évaluation"
+          ]
+        }
+      ]
     }
   ]
 }

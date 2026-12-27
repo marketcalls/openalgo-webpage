@@ -620,6 +620,29 @@
           ]
         }
       ]
+    },
+    {
+      "id": "M16",
+      "name": "ମଡ୍ୟୁଲ୍ ୧୬: LLM ମୂଲ୍ୟାଙ୍କନ ଏବଂ ବେଞ୍ଚମାର୍କିଂ",
+      "desc": "Arena ରେ ଲାଇଭ୍ କ୍ରାଉଡ୍‌ସୋର୍ସଡ୍ ବ୍ଲାଇଣ୍ଡ୍ ମାନବ ପସନ୍ଦ ରାଙ୍କିଂ ଏବଂ Artificial Analysis ରେ ସଠିକ୍ ଇଞ୍ଜିନିୟରିଂ ମେଟ୍ରିକ୍ସ — Intelligence Index, Cost per Task, tokens/sec ଏବଂ TTFT — ବ୍ୟବହାର କରି ଫ୍ରଣ୍ଟିଅର୍ ଏବଂ ଦକ୍ଷ LLM କିପରି ମୂଲ୍ୟାଙ୍କନ କରିବେ।",
+      "chapters": [
+        {
+          "n": 33,
+          "slug": "evaluating-llms-arena-and-artificial-analysis",
+          "title": "LLM ମୂଲ୍ୟାଙ୍କନ: Arena ଏବଂ Artificial Analysis ମେଟ୍ରିକ୍ସ",
+          "summary": "ସ୍ଥିର ମାର୍କେଟିଂ ବେଞ୍ଚମାର୍କ କାହିଁକି ବିଭ୍ରାନ୍ତ କରେ, Arena ବ୍ଲାଇଣ୍ଡ୍ Elo ରାଙ୍କିଂ, 95% କନ୍ଫିଡେନ୍ସ ଇଣ୍ଟରଭାଲ୍ ଏବଂ ପେୟାର୍‌ୱାଇଜ୍ ଜିତ୍ ହାର କିପରି ପଢ଼ିବେ, ଏବଂ ଟ୍ରେଡିଂ ୱାର୍କଫ୍ଲୋ ପାଇଁ ସଠିକ୍ ମଡେଲ୍ ବାଛିବାକୁ Artificial Analysis Intelligence Index, Cost per Task, ପାରେଟୋ ଫ୍ରଣ୍ଟିଅର୍, tokens/sec ଏବଂ TTFT କିପରି ବ୍ୟବହାର କରିବେ।",
+          "learn": [
+            "ସ୍ଥିର ମାର୍କେଟିଂ ବେଞ୍ଚମାର୍କ କାହିଁକି ନିର୍ମାତାମାନଙ୍କୁ ବିଭ୍ରାନ୍ତ କରେ",
+            "Arena ବ୍ଲାଇଣ୍ଡ୍ Elo ରାଙ୍କିଂ, 95% କନ୍ଫିଡେନ୍ସ ଇଣ୍ଟରଭାଲ୍ ଏବଂ ପେୟାର୍‌ୱାଇଜ୍ ଜିତ୍ ହାର",
+            "Artificial Analysis Intelligence Index ବନାମ Cost per Task ଏବଂ ପାରେଟୋ ଫ୍ରଣ୍ଟିଅର୍",
+            "ଆଉଟପୁଟ୍ ସ୍ପିଡ୍ (tokens/sec), Time to First Token (TTFT) ଏବଂ 1M କଣ୍ଟେକ୍ସଟ୍ ସନ୍ତୁଳନ",
+            "ବାସ୍ତବ ଟ୍ରେଡିଂ ଡେସ୍କ ଏବଂ OpenAlgo ୱାର୍କଲୋଡ୍ ସହିତ LLM ମେଟ୍ରିକ୍ସର ମେଳ"
+          ],
+          "tags": [
+            "ମୂଲ୍ୟାଙ୍କନ"
+          ]
+        }
+      ]
     }
   ]
 }

@@ -620,6 +620,29 @@
           ]
         }
       ]
+    },
+    {
+      "id": "M16",
+      "name": "मॉड्यूल 16: LLM चे मूल्यांकन आणि बेंचमार्किंग",
+      "desc": "Arena वरील लाइव्ह क्राउडसोर्स्ड ब्लाइंड मानवी पसंती क्रमवारी आणि Artificial Analysis वरील अचूक अभियांत्रिकी मेट्रिक्स — Intelligence Index, Cost per Task, tokens/sec आणि TTFT — वापरून फ्रंटियर व किफायतशीर LLM चे मूल्यांकन कसे करावे.",
+      "chapters": [
+        {
+          "n": 33,
+          "slug": "evaluating-llms-arena-and-artificial-analysis",
+          "title": "LLM मूल्यांकन: Arena आणि Artificial Analysis मेट्रिक्स",
+          "summary": "स्थिर मार्केटिंग बेंचमार्क का दिशाभूल करतात, Arena ब्लाइंड Elo रँकिंग, 95% कॉन्फिडन्स इंटरव्हल आणि पेअरवाइज विन रेट कसे वाचावे, आणि ट्रेडिंग वर्कफ्लोसाठी योग्य मॉडेल निवडण्यासाठी Artificial Analysis Intelligence Index, Cost per Task, पॅरेटो फ्रंटियर, tokens/sec आणि TTFT कसे वापरावे.",
+          "learn": [
+            "स्थिर मार्केटिंग बेंचमार्क बिल्डर्सची दिशाभूल का करतात",
+            "Arena ब्लाइंड Elo रँकिंग, 95% कॉन्फिडन्स इंटरव्हल आणि पेअरवाइज विन रेट",
+            "Artificial Analysis Intelligence Index विरुद्ध Cost per Task आणि पॅरेटो फ्रंटियर",
+            "आउटपुट स्पीड (tokens/sec), Time to First Token (TTFT) आणि 1M कॉन्टेक्स्ट ट्रेड-ऑफ",
+            "प्रत्यक्ष ट्रेडिंग डेस्क आणि OpenAlgo वर्कलोडशी LLM मेट्रिक्सची जुळणी"
+          ],
+          "tags": [
+            "मूल्यांकन"
+          ]
+        }
+      ]
     }
   ]
 }
