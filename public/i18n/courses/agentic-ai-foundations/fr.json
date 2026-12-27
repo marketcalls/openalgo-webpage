@@ -623,8 +623,8 @@
     },
     {
       "id": "M16",
-      "name": "Module 16 : Évaluation et Benchmarking des LLM",
-      "desc": "Comment évaluer les LLM de pointe et économiques grâce aux classements collaboratifs en aveugle d'Arena et aux métriques d'ingénierie d'Artificial Analysis : Intelligence Index, Cost per Task, tokens/sec et TTFT.",
+      "name": "Module 16 : Évaluation des LLM et Agents GUI Autonomes",
+      "desc": "Comment évaluer les LLM grâce aux métriques en direct d'Arena et d'Artificial Analysis, et comment déployer en toute sécurité des agents Browser Use et Computer Use en l'absence d'API structurée.",
       "chapters": [
         {
           "n": 33,
@@ -640,6 +640,23 @@
           ],
           "tags": [
             "Évaluation"
+          ]
+        },
+        {
+          "n": 34,
+          "slug": "browser-use-and-computer-use-agents",
+          "title": "Agents Browser Use et Computer Use",
+          "summary": "Quand les API ne suffisent pas : fonctionnement des agents Browser Use (DOM) et Computer Use (pixels), l'échelle d'escalade en 4 niveaux et les garde-fous indispensables en trading.",
+          "learn": [
+            "Pourquoi les API ne suffisent pas toujours pour les portails et logiciels anciens",
+            "Agents Browser Use : automatisation via DOM et arbre d'accessibilité",
+            "Agents Computer Use : captures d'écran par vision et contrôle OS",
+            "L'échelle d'escalade en 4 niveaux : d'API/MCP à Computer Use",
+            "Défense contre l'injection de prompts, sandboxing et validation humaine"
+          ],
+          "tags": [
+            "Automatisation",
+            "Agents IA"
           ]
         }
       ]
