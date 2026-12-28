@@ -3,7 +3,7 @@
 import { Button } from "@/components/ui/button"
 import { useI18n } from "@/components/i18n/LanguageProvider"
 import {
-  Network, Globe, Sliders, FlaskConical, Users, MousePointerClick, Bot,
+  Network, Globe, Sliders, FlaskConical, Cpu, MousePointerClick, Bot,
   Workflow, Store, Blocks, TrendingDown, Microscope, Code2, ChartCandlestick, Monitor, SquareTerminal, Gauge, GitPullRequest, ScanSearch
 } from "lucide-react"
 
@@ -14,7 +14,7 @@ const features = [
   { title: 'road.f15t', description: 'road.f15d', icon: Sliders, category: 'road.catTrading' },
   { title: 'road.f6t', description: 'road.f6d', icon: Network, category: 'road.catIntegration' },
   { title: 'road.f19t', description: 'road.f19d', icon: FlaskConical, category: 'road.catDevex', inProgress: true },
-  { title: 'road.f20t', description: 'road.f20d', icon: Users, category: 'road.catCommunity' },
+  { title: 'road.f20t', description: 'road.f20d', icon: Cpu, category: 'road.catAi' },
   { title: 'road.f21t', description: 'road.f21d', icon: MousePointerClick, category: 'road.catAi' },
   { title: 'road.f22t', description: 'road.f22d', icon: Bot, category: 'road.catAi' },
   { title: 'road.f23t', description: 'road.f23d', icon: Workflow, category: 'road.catAi' },
@@ -39,7 +39,6 @@ const categories = [
   { name: 'road.catDevex', color: "text-primary bg-primary/10" },
   { name: 'road.catPerformance', color: "text-tertiary bg-tertiary/10" },
   { name: 'road.catAi', color: "text-secondary bg-secondary/10" },
-  { name: 'road.catCommunity', color: "text-tertiary bg-tertiary/10" }
 ]
 
 export default function RoadmapPage() {
