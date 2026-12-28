@@ -279,7 +279,7 @@ const dict = {
   'road.f19t': "Motor de backtesting",
   'road.f19d': "Construir un motor de backtesting para probar estrategias con datos históricos del mercado, con métricas claras de rendimiento y riesgo antes de que una estrategia pase a producción.",
   'road.f20t': "Construir una sociedad de traders digitales",
-  'road.f20d': "Construir una sociedad de traders digitales que compartan estrategias, investigación y flujos de trabajo, y aprendan unos de otros en la comunidad de OpenAlgo.",
+  'road.f20d': "Equipos coordinados de agentes de trading digitales especializados dentro de OpenAlgo Agents, que colaboran en investigación, análisis, gestión de riesgo y ejecución para completar juntos trabajos de trading complejos.",
   'road.f21t': "Dar uso del navegador y uso del ordenador a los agentes",
   'road.f21d': "Dar a los agentes de IA capacidades de uso del navegador y uso del ordenador, para que puedan navegar por las pantallas de trading, leer lo que aparece en pantalla y completar tareas en el navegador y el escritorio.",
   'road.f22t': "Trading agéntico con IA autónoma",

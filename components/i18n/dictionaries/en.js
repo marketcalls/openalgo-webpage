@@ -291,7 +291,7 @@ const en = {
   'road.f19t': "Backtesting Engine",
   'road.f19d': "Building a backtesting engine to test strategies against historical market data, with clear performance and risk metrics before a strategy goes live.",
   'road.f20t': "Building a Society of Digital Traders",
-  'road.f20d': "Building a society of digital traders who share strategies, research, and workflows, and learn from one another across the OpenAlgo community.",
+  'road.f20d': "Coordinated teams of specialized digital trading agents inside OpenAlgo Agents that collaborate across research, analysis, risk management, and execution to get complex trading work done together.",
   'road.f21t': "Providing Browser Use and Computer Use to Agents",
   'road.f21d': "Giving AI agents browser use and computer use capabilities, so they can navigate trading screens, read what is on screen, and complete tasks across the browser and desktop.",
   'road.f22t': "Self Autonomous AI Agentic Trading",
