@@ -71,7 +71,7 @@ const SECTIONS = [
   { slug: "script-roadmap", label: "Roadmap", title: ["OpenScript", "roadmap."],
     desc: "From 0.8 to 1.0 and beyond: Go and Java engines, the standard, and contributor tasks sized for one person working with an agent.",
     stats: () => roadmapStats("scripts.json") },
-  { slug: "roadmap", label: "Roadmap", title: ["OpenAlgo", "roadmap 2026."],
+  { slug: "roadmap", label: "Roadmap", title: ["OpenAlgo", "roadmap 2027."],
     desc: "Where the platform is heading: a desktop app, more markets and brokers, advanced order types and execution algorithms.",
     stats: [["18", "Planned features"], ["8", "Areas"]] },
   { slug: "learn", label: VARSITY, title: [VARSITY + ".", "Learn to trade, properly."],

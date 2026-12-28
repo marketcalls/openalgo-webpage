@@ -228,8 +228,8 @@ const dict = {
   'faq.ctaSub': "La comunidad responde la mayoría de las preguntas en cuestión de minutos.",
   'faq.ctaJoin': "Únete a Discord",
 
-  'road.title': "Hoja de ruta 2026",
-  'road.desc': "Construyendo el futuro del trading algorítmico. Nuestra hoja de ruta 2026 se centra en el rendimiento, la expansión global y en dar a los traders nuevas capacidades poderosas.",
+  'road.title': "Hoja de ruta 2027",
+  'road.desc': "Construyendo el futuro del trading algorítmico. Nuestra hoja de ruta 2027 se centra en el rendimiento, la expansión global y en dar a los traders nuevas capacidades poderosas.",
   'road.catPlatform': "Plataforma",
   'road.catTrading': "Trading",
   'road.catIntegration': "Integración",
