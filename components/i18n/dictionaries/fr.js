@@ -229,8 +229,8 @@ const dict = {
   'faq.ctaJoin': "Rejoindre Discord",
 
   // Roadmap page
-  'road.title': "Feuille de route 2026",
-  'road.desc': "Construire l'avenir du trading algorithmique. Notre feuille de route 2026 se concentre sur la performance, l'expansion mondiale et de nouvelles capacités puissantes pour les traders.",
+  'road.title': "Feuille de route 2027",
+  'road.desc': "Construire l'avenir du trading algorithmique. Notre feuille de route 2027 se concentre sur la performance, l'expansion mondiale et de nouvelles capacités puissantes pour les traders.",
   'road.catPlatform': "Plateforme",
   'road.catTrading': "Trading",
   'road.catIntegration': "Intégration",

@@ -240,8 +240,8 @@ const en = {
   'faq.ctaJoin': "Join Discord",
 
   // Roadmap page
-  'road.title': "Roadmap 2026",
-  'road.desc': "Building the future of algorithmic trading. Our 2026 roadmap focuses on performance, global expansion, and empowering traders with powerful new capabilities.",
+  'road.title': "Roadmap 2027",
+  'road.desc': "Building the future of algorithmic trading. Our 2027 roadmap focuses on performance, global expansion, and empowering traders with powerful new capabilities.",
   'road.catPlatform': "Platform",
   'road.catTrading': "Trading",
   'road.catIntegration': "Integration",
