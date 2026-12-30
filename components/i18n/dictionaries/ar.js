@@ -623,7 +623,7 @@ const dict = {
   'dl.title': "التحميلات",
   "dl.oadSub": "OpenAlgo على حاسوبك الخاص. ثبّته، وسجّل الدخول، واربط وسيطك وتداول. لا خادم لتشغيله ولا شيء آخر لتثبيته.",
   "dl.oadMacHint": "لا تعرف أي Mac لديك؟ افتح قائمة Apple ثم About This Mac: تعني \"Chip: Apple M...\" معالج Apple Silicon، وتعني \"Processor: Intel\" معالج Intel.",
-  "dl.oadUnsigned": "المثبّتات غير موقّعة رقميًا بعد، لذلك يعرض Windows وmacOS تحذيرًا عند فتح التطبيق أول مرة.",
+  "dl.oadUnsigned": "مثبّت Windows غير موقّع رقميًا بعد، لذلك يعرض Windows تحذيرًا عند فتحه أول مرة. أما تطبيق Mac فهو موقّع وفحصته Apple.",
   "dl.oadFirstOpen": "كيف تفتحه أول مرة",
   "dl.oadChecksums": "جميع ملفات هذا الإصدار ومجاميع SHA256 الخاصة بها",
   "dl.oadServer": "هل تريد أن يستمر في العمل وحاسوبك مطفأ؟ يمكن تثبيت التطبيق نفسه أيضًا على خادم Linux الخاص بك (Ubuntu أو Debian أو Docker)، مع نطاقك وHTTPS.",

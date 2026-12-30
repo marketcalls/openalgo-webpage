@@ -215,7 +215,7 @@ export default function DownloadPage() {
 
             <div className="mt-6 p-4 rounded-xl surface-container text-sm text-on-surface-variant">
               {t('dl.oadUnsigned')}{" "}
-              <a href={`${desktopRepo}#opening-the-app-the-first-time-unsigned-installers`} target="_blank" rel="noopener noreferrer"
+              <a href={`${desktopRepo}#opening-the-app-the-first-time`} target="_blank" rel="noopener noreferrer"
                  className="text-primary hover:underline font-label">
                 {t('dl.oadFirstOpen')} &rarr;
               </a>

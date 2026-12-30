@@ -627,7 +627,7 @@ const dict = {
   'dl.title': 'Downloads',
   "dl.oadSub": "OpenAlgo no seu próprio computador. Instale, entre, conecte sua corretora e opere. Sem servidor para manter e nada mais para instalar.",
   "dl.oadMacHint": "Não sabe qual Mac você tem? Abra o menu Apple e depois About This Mac: \"Chip: Apple M...\" significa Apple Silicon, \"Processor: Intel\" significa Intel.",
-  "dl.oadUnsigned": "Os instaladores ainda não têm assinatura de código, por isso o Windows e o macOS mostram um aviso na primeira vez que você abre o app.",
+  "dl.oadUnsigned": "O instalador do Windows ainda não tem assinatura de código, por isso o Windows mostra um aviso na primeira vez que você o abre. O app para Mac é assinado e verificado pela Apple.",
   "dl.oadFirstOpen": "Como abrir pela primeira vez",
   "dl.oadChecksums": "Todos os arquivos e somas SHA256 desta versão",
   "dl.oadServer": "Quer que continue funcionando com o computador desligado? O mesmo aplicativo também é instalado no seu próprio servidor Linux (Ubuntu, Debian ou Docker), com seu domínio e HTTPS.",

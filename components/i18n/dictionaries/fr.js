@@ -623,7 +623,7 @@ const dict = {
   'dl.title': "Téléchargements",
   "dl.oadSub": "OpenAlgo sur votre propre ordinateur. Installez-le, connectez-vous, reliez votre courtier et tradez. Aucun serveur à faire tourner, rien d'autre à installer.",
   "dl.oadMacHint": "Vous ne savez pas quel Mac vous avez ? Ouvrez le menu Apple, puis About This Mac : \"Chip: Apple M...\" signifie Apple Silicon, \"Processor: Intel\" signifie Intel.",
-  "dl.oadUnsigned": "Les installateurs ne sont pas encore signés, donc Windows et macOS affichent un avertissement la première fois que vous ouvrez l'application.",
+  "dl.oadUnsigned": "L'installateur Windows n'est pas encore signé, donc Windows affiche un avertissement la première fois que vous l'ouvrez. L'application Mac est signée et vérifiée par Apple.",
   "dl.oadFirstOpen": "Comment l'ouvrir la première fois",
   "dl.oadChecksums": "Tous les fichiers et sommes SHA256 de cette version",
   "dl.oadServer": "Vous voulez qu'il continue de tourner quand votre ordinateur est éteint ? La même application s'installe aussi sur votre propre serveur Linux (Ubuntu, Debian ou Docker), avec votre domaine et HTTPS.",
