@@ -79,7 +79,7 @@ export default function AgenticAiFoundationsHome() {
           <div className="relative px-6 sm:px-10 lg:px-14 py-16 sm:py-20">
             <span className="reveal reveal-1 inline-flex items-center gap-2 rounded-full border border-border surface-low px-4 py-1.5 font-label text-xs tracking-wide text-on-surface-variant">
               <Layers className="h-3.5 w-3.5 text-tertiary" />
-              {CHAPTERS.length} chapters &middot; 59 editorial visuals & live benchmark captures &middot; zero programming prerequisites
+              {CHAPTERS.length} chapters &middot; 60 editorial visuals & live benchmark captures &middot; zero programming prerequisites
             </span>
             <h1 className="reveal reveal-2 mt-6 max-w-3xl text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.05] tracking-tight text-on-surface">
               Agentic AI for Finance{" "}
