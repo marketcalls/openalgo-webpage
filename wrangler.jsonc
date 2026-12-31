@@ -10,5 +10,8 @@
   },
   "observability": {
     "enabled": true
-  }
+  },
+  // Cloudflare refuses a deploy whose source maps are over 60 MiB (error 10021),
+  // and the site's passed that on 31 December 2026.
+  "upload_source_maps": false
 }
