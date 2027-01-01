@@ -48,7 +48,7 @@ const structuredData = {
       name: 'OpenAlgo',
       applicationCategory: 'FinanceApplication',
       operatingSystem: 'Windows, macOS, Linux',
-      softwareVersion: '2.0.4.2',
+      softwareVersion: '3.0.0.0',
       license: 'https://github.com/marketcalls/openalgo/blob/main/License.md',
       url: 'https://openalgo.in',
       downloadUrl: 'https://github.com/marketcalls/openalgo',
