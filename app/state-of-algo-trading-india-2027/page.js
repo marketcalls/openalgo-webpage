@@ -2,11 +2,11 @@ import Image from 'next/image'
 import { Download, FileText, FileSpreadsheet, BarChart3, Info } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import sources from './sources'
-import { SITE, PAGE_PATH, PDF_PATH, CSV_PATH, OG_PATH, csvInfo, pdfInfo, imageInfo } from './reportMeta'
+import { SITE, PAGE_PATH, PDF_PATH, CSV_PATH, RELEASES_PATH, OG_PATH, csvInfo, pdfInfo, imageInfo } from './reportMeta'
 
 const TITLE = 'State of Algo Trading in India 2027: Retail Market, Platforms, Costs, MCPs and TAM'
 const DESCRIPTION =
-  'OpenAlgo research report on retail algo trading in India in 2027 across 37 platforms and 150 brokers: demat growth, SEBI rules, desktop providers, broker APIs, MCPs, CLIs, AI agent skills, costs and retail TAM. Free PDF and CSV.'
+  "OpenAlgo report on retail algo trading in India 2027: 42 platforms (30 stock and 12 crypto), 17 retail options platforms, 2 official CLIs, 7 brokers with official AI agent skills, and 66 brokers with public APIs covering 92.7% of NSE active clients."
 
 export const metadata = {
   title: { absolute: 'State of Algo Trading in India 2027 | OpenAlgo Research Report' },
@@ -33,23 +33,27 @@ export const metadata = {
 }
 
 const IMG = {
-  cover: "sm-cover-hero",
-  retail: "01-india-retail-growth-2020-2026",
-  fo: "02-sebi-retail-fo-reality",
-  vendors: "03-nse-empanelled-vendors-shift",
-  pypi: "04-pypi-sdk-downloads-jan2027",
-  cost: "05-monthly-cost-stacks",
-  crypto: "06-crypto-india-fees-api",
-  mcp: "07-agentic-mcp-scorecard",
-  tam: "08-revenue-and-retail-tam",
+  "cover": "sm-cover-hero",
+  "retail": "01-india-retail-growth-2020-2026",
+  "fo": "02-sebi-retail-fo-reality",
+  "vendors": "03-nse-empanelled-vendors-shift",
+  "pypi": "04-pypi-sdk-downloads-jan2027",
+  "cost": "05-monthly-cost-stacks",
+  "crypto": "06-crypto-india-fees-api",
+  "mcp": "07-agentic-mcp-scorecard",
+  "tam": "08-revenue-and-retail-tam",
   "11-nse-empanelled-vendors-full-list": "11-nse-empanelled-vendors-full-list",
-  chart_coverage_by_band: "chart_coverage_by_band",
+  "chart_coverage_by_band": "chart_coverage_by_band",
   "13-desktop-algo-providers": "13-desktop-algo-providers",
   "09-open-source-wave": "09-open-source-wave",
-  chart_releases_by_category: "chart_releases_by_category",
+  "chart_releases_by_category": "chart_releases_by_category",
   "12-release-timeline-1": "12-release-timeline-1",
   "12-release-timeline-2": "12-release-timeline-2",
   "10-pure-play-revenue": "10-pure-play-revenue",
+  "chart-regulation-timeline": "chart-regulation-timeline",
+  "chart-options-platforms": "chart-options-platforms",
+  "chart-charting-scripting": "chart-charting-scripting",
+  "chart-ai-assistants": "chart-ai-assistants",
 }
 
 function Figure({ name, alt, caption, priority }) {
@@ -88,10 +92,10 @@ function Bullets({ items, ordered }) {
   )
 }
 
-function DownloadButton({ pdfMeta, csvMeta, className = '' }) {
+function DownloadButton({ pdfMeta, csvMeta, releasesMeta, className = '' }) {
   return (
-    <div className={'flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 ' + className}>
-      <Button size="lg" asChild className="h-auto min-h-12 rounded-3xl py-3">
+    <div className={'flex flex-col md:flex-row md:flex-wrap items-stretch md:items-center justify-center gap-3 ' + className}>
+      <Button size="lg" asChild className="h-auto min-h-12 rounded-3xl py-3 px-4">
         <a href={PDF_PATH} download className="inline-flex items-center justify-center gap-3">
           <Download className="h-5 w-5 shrink-0" aria-hidden="true" />
           <span className="flex flex-col items-start leading-tight">
@@ -100,12 +104,21 @@ function DownloadButton({ pdfMeta, csvMeta, className = '' }) {
           </span>
         </a>
       </Button>
-      <Button size="lg" variant="outline" asChild className="h-auto min-h-12 rounded-3xl py-3 border-outline-variant">
+      <Button size="lg" variant="outline" asChild className="h-auto min-h-12 rounded-3xl py-3 px-4 border-outline-variant">
         <a href={CSV_PATH} download type="text/csv" className="inline-flex items-center justify-center gap-3">
           <FileSpreadsheet className="h-5 w-5 shrink-0" aria-hidden="true" />
           <span className="flex flex-col items-start leading-tight">
             <span>Download broker matrix (CSV)</span>
             {csvMeta ? <span className="text-xs font-normal mt-1 text-on-surface-variant">{csvMeta}</span> : null}
+          </span>
+        </a>
+      </Button>
+      <Button size="lg" variant="outline" asChild className="h-auto min-h-12 rounded-3xl py-3 px-4 border-outline-variant">
+        <a href={RELEASES_PATH} download type="text/csv" className="inline-flex items-center justify-center gap-3">
+          <FileSpreadsheet className="h-5 w-5 shrink-0" aria-hidden="true" />
+          <span className="flex flex-col items-start leading-tight">
+            <span>Download releases (CSV)</span>
+            {releasesMeta ? <span className="text-xs font-normal mt-1 text-on-surface-variant">{releasesMeta}</span> : null}
           </span>
         </a>
       </Button>
@@ -170,10 +183,10 @@ function linkify(text) {
       out.push(<span key={'t' + last}>{linkifyPlain(text.slice(last, m.index))}</span>)
     }
     const href = m[2]
-    const local = href === SITE + CSV_PATH
+    const localPath = [CSV_PATH, RELEASES_PATH].find((path) => href === SITE + path || href === path)
     out.push(
-      local ? (
-        <a key={'l' + m.index} href={CSV_PATH} download className="text-primary underline underline-offset-2 hover:no-underline break-all">{m[1]}</a>
+      localPath ? (
+        <a key={'l' + m.index} href={localPath} download className="text-primary underline underline-offset-2 hover:no-underline break-all">{m[1]}</a>
       ) : href.startsWith('http') ? (
         <a key={'l' + m.index} href={href} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-all">{m[1]}</a>
       ) : (
@@ -187,6 +200,29 @@ function linkify(text) {
   return out
 }
 
+const KEY_STATS = [
+  [
+    "42",
+    "Platforms reviewed (30 stock and 12 crypto)"
+  ],
+  [
+    "17",
+    "Retail options platforms reviewed"
+  ],
+  [
+    "2",
+    "Official CLIs (Kite CLI and Pocketful CLI)"
+  ],
+  [
+    "7",
+    "Brokers that ship official AI agent skills"
+  ],
+  [
+    "66",
+    "Brokers with a public retail API, covering 92.7% of NSE active clients"
+  ]
+]
+
 const TOC = [
   ["headline-findings", "11 Headline Findings"],
   ["retail-base", "1. India's Retail Trading Base"],
@@ -196,10 +232,15 @@ const TOC = [
   ["broker-matrix", "Broker API coverage across the NSE top 150"],
   ["no-code", "5. No-Code Platforms and Open Source"],
   ["desktop", "5A. Desktop Algo Providers"],
+  ["broker-native", "5B. Broker-Native Algo Platforms (30 Offerings)"],
+  ["broker-infra", "5C. Broker Trading Infrastructure & New Platform Additions"],
+  ["options", "5D. Options Trading Platforms (17 Platforms)"],
   ["crypto", "6. Crypto Platforms"],
   ["adoption", "7. Developer Adoption and MCP Scorecard"],
   ["ai-skills", "AI Agent Skills Published by Brokers"],
   ["recent-releases", "Retail Algo Product Releases: October 2026 to January 2027"],
+  ["charting", "7A. In-House Broker Charting & Scripting Languages"],
+  ["ai-assistants", "7B. AI Assistants in Broker Apps, Cross-Platform AI Matrix & Buyer's Guide"],
   ["cost", "8. Monthly Cost to Run"],
   ["tam", "9. Revenue and Retail TAM"],
   ["strengths", "10. Strengths and Weaknesses"],
@@ -211,6 +252,8 @@ export default function ReportPage() {
   const pdf = pdfInfo()
   const csv = csvInfo()
   const csvMeta = csv.size
+  const releases = csvInfo(RELEASES_PATH)
+  const releasesMeta = releases.size
   const pdfMeta = [pdf.pages ? pdf.pages + ' pages' : null, pdf.size ? 'PDF, ' + pdf.size : 'PDF'].filter(Boolean).join(', ')
 
   const jsonLd = {
@@ -250,28 +293,58 @@ export default function ReportPage() {
         encodingFormat: 'text/csv',
         ...(csv.bytes ? { contentSize: csv.size } : {}),
       },
+      {
+        '@type': 'MediaObject',
+        name: 'State of Algo Trading in India 2027 product releases (CSV)',
+        contentUrl: SITE + RELEASES_PATH,
+        encodingFormat: 'text/csv',
+        ...(releases.bytes ? { contentSize: releases.size } : {}),
+      },
     ],
+    additionalProperty: KEY_STATS.map(([value, label]) => ({
+      '@type': 'PropertyValue',
+      name: label,
+      value,
+    })),
     associatedMedia: [
+      { '@type': 'MediaObject', contentUrl: SITE + RELEASES_PATH, encodingFormat: 'text/csv' },
       { '@type': 'MediaObject', contentUrl: SITE + PDF_PATH, encodingFormat: 'application/pdf' },
       { '@type': 'MediaObject', contentUrl: SITE + CSV_PATH, encodingFormat: 'text/csv' },
     ],
-    hasPart: {
-      '@type': 'Dataset',
-      '@id': SITE + PAGE_PATH + '#broker-matrix',
-      name: 'State of Algo Trading in India 2027: Broker Matrix',
-      description: 'Comparison of APIs, WebSocket data, MCP servers, cloud platforms, command-line tools and AI agent skills across the top 150 NSE brokers by active clients.',
-      url: SITE + PAGE_PATH + '#broker-matrix',
-      creator: { '@type': 'Person', name: 'Rajandran R' },
-      datePublished: '2027-01-02',
-      distribution: [
-        {
+    hasPart: [
+  {
+        '@type': 'Dataset',
+        '@id': SITE + PAGE_PATH + '#broker-matrix',
+        name: 'State of Algo Trading in India 2027: Broker Matrix',
+        description: 'Comparison of APIs, WebSocket data, MCP servers, cloud platforms, command-line tools and AI agent skills across the top 150 NSE brokers by active clients.',
+        url: SITE + PAGE_PATH + '#broker-matrix',
+        creator: { '@type': 'Person', name: 'Rajandran R' },
+        datePublished: '2027-01-02',
+        distribution: [
+          {
+            '@type': 'DataDownload',
+            encodingFormat: 'text/csv',
+            contentUrl: SITE + CSV_PATH,
+            ...(csv.bytes ? { contentSize: csv.size } : {}),
+          },
+        ],
+      },
+      {
+        '@type': 'Dataset',
+        '@id': SITE + PAGE_PATH + '#releases-data',
+        name: 'State of Algo Trading in India 2027: Product Releases',
+        description: 'Retail algo trading product releases by brokers and platforms from 2 October 2026 to 2 January 2027, with source URLs.',
+        url: SITE + PAGE_PATH + '#recent-releases',
+        creator: { '@type': 'Person', name: 'Rajandran R' },
+        datePublished: '2027-01-02',
+        distribution: [{
           '@type': 'DataDownload',
           encodingFormat: 'text/csv',
-          contentUrl: SITE + CSV_PATH,
-          ...(csv.bytes ? { contentSize: csv.size } : {}),
-        },
-      ],
-    },
+          contentUrl: SITE + RELEASES_PATH,
+          ...(releases.bytes ? { contentSize: releases.size } : {}),
+        }],
+      },
+    ],
   }
 
   return (
@@ -287,7 +360,7 @@ export default function ReportPage() {
         <p className="text-lg text-on-surface-variant max-w-2xl mx-auto">Retail Market, Platforms, Costs, MCPs and TAM</p>
         <p className="font-label text-label-md text-on-surface-variant mt-3">OpenAlgo (openalgo.in) | Data snapshot: 2 January 2027</p>
         <p className="text-sm text-on-surface-variant mt-2">Published by OpenAlgo in collaboration with Marketcalls Agentic Bots</p>
-        <DownloadButton pdfMeta={pdfMeta} csvMeta={csvMeta} className="mt-7" />
+        <DownloadButton pdfMeta={pdfMeta} csvMeta={csvMeta} releasesMeta={releasesMeta} className="mt-7" />
       </header>
 
       <Figure
@@ -299,18 +372,13 @@ export default function ReportPage() {
       <div className="rounded-xl p-5 mb-10 ghost-border surface-low flex items-start gap-3">
         <Info className="h-5 w-5 text-primary mt-0.5 shrink-0" aria-hidden="true" />
         <p className="text-on-surface-variant leading-relaxed text-sm">
-          <B>Disclosure and scope:</B> OpenAlgo is open source, created by Rajandran R (Marketcalls). All figures in this report are strictly retail-only (institutional, prop, FPI and colocation turnover excluded), with sources listed at the end. Educational research only; not investment or tax advice.
+          <B>Disclosure and scope:</B> OpenAlgo is open source, created by Rajandran R (Marketcalls). All figures in this report are strictly retail-only (institutional, prop, FPI and colocation turnover excluded), with sources listed at the end. Educational research only; not investment or tax advice. <B>Stock screener platforms are not covered in this report.</B>
         </p>
       </div>
 
-      <dl className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-12">
-        {[
-          ['37', 'Platforms reviewed (28 stock and 9 crypto)'],
-          ['24.65 Cr', 'Demat accounts (Nov 2026), 4.95x since Dec 2020'],
-          ['19', 'Official broker MCP servers in the NSE top 150, plus 5 community ones'],
-          ['Rs 1,448 Cr', 'Estimated retail TAM per year (approx.)'],
-        ].map(([v, l]) => (
-          <div key={l} className="rounded-xl ghost-border surface-low p-5 text-center">
+      <dl className="grid grid-cols-2 md:grid-cols-6 gap-4 mb-12">
+        {KEY_STATS.map(([v, l], i) => (
+          <div key={l} className={'rounded-xl ghost-border surface-low p-4 text-center ' + (i < 3 ? 'md:col-span-2' : i === 3 ? 'md:col-span-3' : 'col-span-2 md:col-span-3')}>
             <dt className="sr-only">{l}</dt>
             <dd className="text-2xl md:text-3xl font-extrabold text-on-surface tracking-tight whitespace-nowrap">{v}</dd>
             <dd className="mt-2 text-sm text-on-surface-variant leading-snug">{l}</dd>
@@ -410,6 +478,8 @@ export default function ReportPage() {
             ]}
           />
 
+          <Figure name={IMG["chart-regulation-timeline"]} alt={"Timeline of Indian algo trading regulation: institutional DMA in April 2008, first algo guidelines in March 2012, SEBI retail algo circular on 4 February 2025, and full enforcement from 1 April 2026"} />
+
           <h3 className="scroll-mt-24 text-lg font-semibold text-on-surface mt-8 mb-4">{"Full list of NSE-empanelled algo providers"}</h3>
 
           <Figure name={IMG["11-nse-empanelled-vendors-full-list"]} alt={"Full list of 22 NSE-empanelled algo providers with White Box and Black Box approvals and current status"} />
@@ -479,7 +549,7 @@ export default function ReportPage() {
             <>{"Each broker cloud trades only through that broker. Self-hosted platforms such as OpenAlgo and Volrix Trade leave the user to provide a server and a static IP."}</>,
           ]} />
 
-          <p className="text-on-surface-variant leading-relaxed mb-4 break-words">{"This report now covers "}<B>{"37 platforms (28 stock and 9 crypto)"}</B>{". Adding Nubra Cloud raises the count from 36; Kite CLI is an additional Zerodha tool, and Groww Cloud is recorded as discontinued Sep 2026 (LinkedIn-only user report; no official notice found)."}</p>
+          <p className="text-on-surface-variant leading-relaxed mb-4 break-words">{"This report now covers "}<B>{"42 platforms (30 stock and 12 crypto)"}</B>{", plus 1 upcoming AI trading terminal (Tradomate Lojic, Q2 2027). Stock screener platforms are not covered in this report. Adding Nubra Cloud raises the count from 36; Kite CLI is an additional Zerodha tool, and Groww Cloud is recorded as discontinued Sep 2026 (LinkedIn-only user report; no official notice found)."}</p>
 
           <p className="text-on-surface-variant leading-relaxed mb-4 break-words"><B>{"Platform churn:"}</B>{" Streak shut down in Dec 2026 and Groww Cloud was discontinued Sep 2026 (LinkedIn-only user report; no official notice found), in the same year that brokers added hosted clouds and agent tools. Keep an exportable copy of strategy code and settings, and check how hard it would be to move to another broker or a self-hosted platform."}</p>
 
@@ -521,6 +591,38 @@ export default function ReportPage() {
           <p className="text-on-surface-variant leading-relaxed mb-4 break-words"><a href={"https://github.com/marketcalls/openalgo-desktop"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words"><B>{"OpenAlgo Desktop"}</B></a>{" is open source under AGPL-3.0 and built with Rust and Tauri 2. Its current version is "}<B>{"v1.0.16"}</B>{", released on 31 Dec 2026. Since that release, the Mac build for Apple Silicon and Intel has been signed and notarized; the Windows installers are not code-signed. macOS 13.3 or later has been required since v1.0.15, and v1.0.14 added the ability to run on a Linux server."}</p>
 
           <p className="text-on-surface-variant leading-relaxed mb-4 break-words">{"GitHub lists "}<B>{"17 releases"}</B>{", dated in IST during 2026: "}<a href={"https://github.com/marketcalls/openalgo-desktop/releases/tag/v1.0.0"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.0"}</a>{" 23 Oct; "}<a href={"https://github.com/marketcalls/openalgo-desktop/releases/tag/v1.0.1"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.1"}</a>{" 23 Oct; "}<a href={"https://github.com/marketcalls/openalgo-desktop/releases/tag/v1.0.2"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.2"}</a>{" 24 Oct; "}<a href={"https://github.com/marketcalls/openalgo-desktop/releases/tag/v1.0.3"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.3"}</a>{" 27 Oct; "}<a href={"https://github.com/marketcalls/openalgo-desktop/releases/tag/v1.0.4"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.4"}</a>{" 29 Oct; "}<a href={"https://github.com/marketcalls/openalgo-desktop/releases/tag/v1.0.5"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.5"}</a>{" 31 Oct; "}<a href={"https://github.com/marketcalls/openalgo-desktop/releases/tag/v1.0.6"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.6"}</a>{" 8 Nov; "}<a href={"https://github.com/marketcalls/openalgo-desktop/releases/tag/v1.0.7"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.7"}</a>{" 10 Nov; "}<a href={"https://github.com/marketcalls/openalgo-desktop/releases/tag/v1.0.8"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.8"}</a>{" 13 Nov; "}<a href={"https://github.com/marketcalls/openalgo-desktop/releases/tag/v1.0.9"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.9"}</a>{" 18 Nov; "}<a href={"https://github.com/marketcalls/openalgo-desktop/releases/tag/v1.0.10"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.10"}</a>{" 27 Nov; "}<a href={"https://github.com/marketcalls/openalgo-desktop/releases/tag/v1.0.11"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.11"}</a>{" 7 Dec; "}<a href={"https://github.com/marketcalls/openalgo-desktop/releases/tag/v1.0.12"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.12"}</a>{" 9 Dec; "}<a href={"https://github.com/marketcalls/openalgo-desktop/releases/tag/v1.0.13"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.13"}</a>{" 18 Dec; "}<a href={"https://github.com/marketcalls/openalgo-desktop/releases/tag/v1.0.14"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.14"}</a>{" 23 Dec; "}<a href={"https://github.com/marketcalls/openalgo-desktop/releases/tag/v1.0.15"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.15"}</a>{" 26 Dec; "}<a href={"https://github.com/marketcalls/openalgo-desktop/releases/tag/v1.0.16"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.16"}</a>{" 31 Dec."}</p>
+
+        </Section>
+
+        <Section id="broker-native" title={"5B. Broker-Native Algo Platforms (30 Offerings)"}>
+
+          <p className="text-on-surface-variant leading-relaxed mb-4 break-words">{"We mapped "}<B>{"30 broker-native algo offerings"}</B>{" across Indian brokers (including Firstock and Arrow outside the NSE top 150): "}<B>{"25 active"}</B>{", "}<B>{"3 shut down"}</B>{" (Groww Cloud on 2 Sep 2026 via LinkedIn/Groww Support reply, and Streak at Zerodha and inside Angel One on 10 Dec 2026), "}<B>{"1 coming soon"}</B>{" (Arrow), and "}<B>{"1 at RFP stage"}</B>{" (SBI Securities). Active offerings span no-code builders (FYERS Automate, Definedge Algostra, Kotak Neo Strategy Bot, Alice Blue 1LyAlgos, Firstock Algos launched 7 Oct 2026, Lemonn Smart Invest), strategy marketplaces (Upstox Algoverse, Flattrade Qubit, 5paisa AlgoSpace, Motilal Oswal STRATX, IIFL Capital Algo Marketplace, HDFC Securities White Box Algos powered by AlgoBulls, Zebu Algo, mastertrust mtAlgoZ), and hosted Python clouds (Dhan Cloud, ICICI Direct Spring, Nubra Cloud)."}</p>
+
+        </Section>
+
+        <Section id="broker-infra" title={"5C. Broker Trading Infrastructure & New Platform Additions"}>
+
+          <p className="text-on-surface-variant leading-relaxed mb-4 break-words">{"Few Indian brokers sell trading infrastructure directly to retail traders. "}<B>{"Arrow (iRage)"}</B>{" parks scheduled orders in colo and offers a compressed binary WebSocket feed (10 req/sec; higher rates need exchange approval, which Arrow arranges). "}<B>{"Nubra Cloud"}</B>{" runs Python strategies free with a static IP included (not inside the exchange cage). "}<B>{"Globe Capital"}</B>{" and "}<B>{"BOB Capital"}</B>{" offer co-location, DMA and FIX strictly to institutional clients. Across the 73 top-150 API brokers, "}<B>{"17"}</B>{" offer a sandbox/UAT (Zerodha Kite docs carry sandbox.kite.trade while a 26 Sep 2025 support article still says none), "}<B>{"7"}</B>{" offer expired F&O contract data plus "}<B>{"1 partial"}</B>{" (Zerodha daily expired futures only), "}<B>{"19"}</B>{" publish order rate limits (mostly 10 orders/sec; m.Stock and TradeSmart publish 30/sec, Arihant 25/sec, Nirmal Bang not rate-limited), and "}<B>{"1"}</B>{" publishes 1-second historical candles (ICICI Breeze). No speed, latency or outage figures are used, and no data from openbroker.in or fastestbroker.in is used."}</p>
+
+          <p className="text-on-surface-variant leading-relaxed mb-4 break-words"><B>{"Platforms becoming brokers (Tradomate):"}</B>{" Tradomate's subsidiary "}<B>{"Tradomate Broking Pvt Ltd"}</B>{" received SEBI stockbroker registration ("}<B>{"INZ000339735"}</B>{") effective 30 Nov 2026 and announced a "}<B>{"$2.5M (~Rs 23.4 cr) seed round"}</B>{" led by Roots Ventures with Antler on 26 Dec 2026 (company claims 80,000 registered users and 35,000 MAU). Tradomate says it is building "}<B>{"Lojic"}</B>{", an AI trading terminal due in Q2 2027 (labelled upcoming; not counted as an API broker)."}</p>
+
+          <p className="text-on-surface-variant leading-relaxed mb-4 break-words"><B>{"Expanded platform landscape (42 live platforms: 30 stock + 12 crypto):"}</B></p>
+
+          <Bullets items={[
+            <><B>{"QuantPower"}</B>{" (quantpower.tech, Wisdom Tree Ventures, Noida; web + Android, not a desktop app): 102 brokers on homepage, white-box only, Arth.live charts (214 indicators), Arth Script, QuantyGPT (voice/text/video in 25 languages), Connect AI (MCP). Standard free in Beta (Rs 299/mo after), Pro Rs 499/mo; tokens Rs 1 each (live algo 200/28d, forward test 100, backtest 2 with 10 free/wk; +GST)."}</>,
+            <><B>{"StockMock"}</B>{" (stockmock.in, since 2020): Options backtesting and analytics only. "}<B>{"No automated/algo execution and no forward testing"}</B>{"; manual orders only via 8 brokers; terms ban scripts and automation; not SEBI-registered. Analytics Rs 349/30d, Rs 1,599/180d, Rs 2,599/360d; Backtest Rs 449/7d, Rs 1,299/28d, Rs 2,999/84d (+18% GST)."}</>,
+            <><B>{"Mirrorpip"}</B>{" (mirrorpip.com, Mirrorpip Pvt Ltd): Crypto copy trading (\"Mirror Leaders\" into user's own exchange account, non-custodial) plus TradingView/Pine/webhook bots across Delta, Pi42, Bybit, CoinSwitch and Mudrex (up to 8 accounts); free; Web/iOS/Android; company claims 120K+ active users, 150+ leaders, $450M+ trades copied."}</>,
+            <><B>{"Vecktor"}</B>{" (vecktor.in, founded by Kirubakaran Rajendran): AI strategy engine for Indian crypto derivatives (open beta, Delta Exchange India, non-custodial); plain-English strategy composer, 1-6 leg options, net-of-fees/funding/slippage backtests, walk-forward, Monte Carlo, AI analyst, scheduled bots, server-side kill switch; free sign-up with 500 AI credits/mo, backtests and bots free."}</>,
+            <><B>{"CryptoBot"}</B>{" (cryptobot.in, "}<B>{"Simply Algo Fintech Pvt Ltd, maker of QuantMan"}</B>{"): Sister no-code crypto backtesting (4 years of data) and live deployment product; 7-day free trial (no card), Basic and Premium plans (exact INR prices and exchange list behind login)."}</>,
+          ]} />
+
+        </Section>
+
+        <Section id="options" title={"5D. Options Trading Platforms (17 Platforms)"}>
+
+          <Figure name={IMG["chart-options-platforms"]} alt={"Comparison of 17 retail options platforms: 16 send orders to a broker, 5 support automated execution, 11 offer an ongoing free tier and 7 document AI features"} />
+
+          <p className="text-on-surface-variant leading-relaxed mb-4 break-words">{"Of "}<B>{"17 retail options platforms"}</B>{" reviewed, "}<B>{"16"}</B>{" send orders to a broker while "}<B>{"Hedgewall"}</B>{" is analytics only. "}<B>{"Five"}</B>{" support automated execution: "}<B>{"OpenAlgo, Quantsapp, AlgoTest, FNOTrader and FYERS Options Analytics & Strategy Builder"}</B>{"; "}<B>{"11"}</B>{" offer analytics plus manual execution. "}<B>{"Eleven"}</B>{" provide an ongoing free tier (including free with a broker account) and "}<B>{"seven"}</B>{" document AI features. "}<B>{"Sensibull"}</B>{", backed by Zerodha's Rainmatter (no acquisition), is free for Zerodha users; Dhan, Definedge (Opstra), FYERS, ICICI Direct and Kotak Neo bundle their own tools. IOURING's NxtOption and Simply Algo's InstaOptions both reach users via HDFC SKY; FYERS ended InstaOptions on 1 April 2026 citing SEBI's retail algo rules. "}<B>{"OpenAlgo"}</B>{", a complete open-source trading ecosystem, includes built-in options tools in both web (20 tools) and desktop (17 tools): Option Chain, Greeks, OI Tracker, Max Pain, IV Smile, Vol Surface, GEX Dashboard, Straddle Chart, Strategy Builder (live Greeks, payoff and basket execution), Analyzer Mode and Flow."}</p>
 
         </Section>
 
@@ -642,6 +744,28 @@ export default function ReportPage() {
 
           <Figure name={IMG["12-release-timeline-2"]} alt={"Timeline of highlighted retail algo releases, December 2026"} />
 
+          <p className="text-on-surface-variant leading-relaxed mb-4 break-words"><a href={RELEASES_PATH} download className="text-primary underline underline-offset-2 hover:no-underline break-words">{"Download product releases (CSV)"}</a></p>
+
+        </Section>
+
+        <Section id="charting" title={"7A. In-House Broker Charting & Scripting Languages"}>
+
+          <Figure name={IMG["chart-charting-scripting"]} alt={"Chart showing six Indian brokers with in-house charting engines, four of which offer their own scripting languages, alongside OpenAlgo OpenScript and QuantPower Arth Script"} />
+
+          <p className="text-on-surface-variant leading-relaxed mb-4 break-words"><B>{"Six Indian brokers"}</B>{" now ship in-house charting engines: "}<B>{"Groww Charts"}</B>{" (Aug 2025), "}<B>{"Charting by Firstock"}</B>{" (Sep 2026, outside top 150), "}<B>{"FYERS Smart Charts"}</B>{" (Oct 2026), "}<B>{"Dhan TradingCharts"}</B>{" (Nov 2026), "}<B>{"Pocketful Photon"}</B>{" (web + mobile 30 Nov 2026), and "}<B>{"Sahi Charts"}</B>{". Four pair them with proprietary scripting languages: "}<B>{"Dhan ChartScript"}</B>{" (Pine v6 syntax compatible), "}<B>{"Sahi SAHI Script"}</B>{", "}<B>{"FYERS Smart Script"}</B>{", and "}<B>{"Pocketful ChartScript"}</B>{". "}<B>{"OpenAlgo"}</B>{" ships open-source "}<B>{"OpenAlgo Charts"}</B>{" (Apache-2.0, v2.7.5) and "}<B>{"OpenScript"}</B>{" (340 names in v1 ref; free course at https://openalgo.in/learn/openscript). "}<B>{"QuantPower"}</B>{" ships "}<B>{"Arth Script"}</B>{". Caveats: Upstox Chart 360 is not counted as in-house, and charting engines are not identified for 55 of the 73 top-150 API brokers."}</p>
+
+        </Section>
+
+        <Section id="ai-assistants" title={"7B. AI Assistants in Broker Apps, Cross-Platform AI Matrix & Buyer's Guide"}>
+
+          <Figure name={IMG["chart-ai-assistants"]} alt={"Chart comparing eight broker in-app AI chatbots, OpenAlgo Agents and QuantPower QuantyGPT; none of the verified assistants places autonomous live orders"} />
+
+          <p className="text-on-surface-variant leading-relaxed mb-4 break-words"><B>{"Eight top-150 brokers"}</B>{" ship an in-app AI market chatbot: "}<B>{"FYERS FIA"}</B>{", "}<B>{"Sahi Kyro"}</B>{", "}<B>{"Dhan fuzz (AskFuzz)"}</B>{", "}<B>{"Groww GR-1"}</B>{", "}<B>{"Angel One Ask Angel"}</B>{", "}<B>{"INDmoney mIND"}</B>{", "}<B>{"Kotak Neo NEOME"}</B>{" (caveat: sourced from staff LinkedIn posts and a COO interview; no official product page located), and "}<B>{"Pocketful GPT"}</B>{"; plus "}<B>{"OpenAlgo Agents"}</B>{" (orders only after explicit approval per call), "}<B>{"QuantPower QuantyGPT"}</B>{", and upcoming "}<B>{"Tradomate Lojic"}</B>{" (Q2 2027). Zero verified broker chatbots place autonomous live orders."}</p>
+
+          <p className="text-on-surface-variant leading-relaxed mb-4 break-words"><B>{"Cross-platform AI & static IP highlights:"}</B>{" OpenAlgo pairs OpenAlgo Agents with an official MCP (40 brokers, explicit approval per order); AlgoTest offers Signals AI, Agent 920 and a free market-data/backtest MCP (paid VEE for static IP); Tradetron offers Cookie AI and an official MCP restricted to Live Offline only (paid virtual server for static IP); uTrade Algos offers uTrade Intelligence (2 credits/message); QuantPower offers QuantyGPT (voice in 25 languages) and Connect AI (MCP)."}</p>
+
+          <p className="text-on-surface-variant leading-relaxed mb-4 break-words"><B>{"Choosing a platform (4 checks):"}</B>{" verify broker support and expired data charges first; count every extra app (TradingView, bridge, data feed, VPS); check who provides the static IP and its cost; and check who runs \"free\" software. Run a "}<B>{"2-week test checklist"}</B>{" (days 1-3 sandbox/UAT & static IP; days 4-7 backtests with realistic costs; days 8-11 paper/forward tests on live ticks; days 12-14 1-lot live test with a hard daily loss kill-switch) before paying for an annual plan."}</p>
+
         </Section>
 
         <Section id="cost" title={"8. Monthly Cost to Run"}>
@@ -659,10 +783,10 @@ export default function ReportPage() {
 
         <Section id="tam" title={"9. Revenue and Retail TAM"}>
 
-          <Figure name={IMG["tam"]} alt={"Chart of disclosed FY25 revenues of five independent algo platforms totalling Rs 43.88 crore, beside the bottom-up retail estimate of about Rs 1,448 crore TAM, Rs 360 crore SAM and Rs 43.88 crore SOM baseline"} />
+          <Figure name={IMG["tam"]} alt={"Chart of disclosed FY25 revenues of six independent algo platforms totalling Rs 44.92 crore, beside the bottom-up retail estimate of about Rs 1,448 crore TAM, Rs 360 crore SAM and Rs 44.92 crore SOM baseline"} />
 
           <Bullets items={[
-            <>{"Five disclosed independent algo platforms earned Rs 43.88 crore combined in FY25. Tradetron's Rs 11.9 crore is secondary-sourced."}</>,
+            <>{"Six disclosed independent algo platforms earned Rs 44.92 crore combined in FY25 (including Modern Algos at Rs 1.04 crore). Tradetron's Rs 11.9 crore is secondary-sourced."}</>,
             <>{"uTrade Solutions also sells to institutional and proprietary desks, so its Rs 17.7 crore is not purely retail."}</>,
             <>{"TAM and SAM are estimates. The 10% and 1.5% adoption rates, the ARPU figures and the SAM user counts are assumptions."}</>,
           ]} />
@@ -692,12 +816,20 @@ export default function ReportPage() {
             <><B><a href={"https://tracxn.com/d/companies/stratzy/__6c5ZMGa-oE8mfVW3Rw3VBkXe84Qquu72CZvSffQ6alI"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"Stratzy"}</a></B>{" (acquired by Dhan's parent): Filed / reported: no separate figure found. "}<B>{"Tracxn estimate: Rs 0 to 10 cr for each of two Indian legal entities (FY25)"}</B>{". Founded 2021. Total funding $800K in 1 round; latest round Seed, 9 Nov 2021; amount not shown publicly. Employees: 20 (31 May 2026)."}</>,
             <><B><a href={"https://tracxn.com/d/companies/algobaba/__JUO-YZaEKIz3LOa39bYPBcxZndkLrX2Z7gS0mbgZKuk"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"Stoxxo (AlgoBaba)"}</a></B>{": Filed / reported: no separate figure found. "}<B>{"Tracxn estimate: Rs 0 to 10 cr (FY25)"}</B>{". Founded 2020. Tracxn lists it as unfunded, with no funding round. Employees: not shown publicly."}</>,
             <><B><a href={"https://tracxn.com/d/companies/streak/__h-f3MGvuygnbBI1lCTWkCqyhQaZvk7ZRIgv4CMqP6OQ"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"Streak"}</a></B>{" (closed 10 Dec 2026): Filed / reported: Rs 6.80 cr (FY25, Inc42). "}<B>{"Tracxn estimate: Rs 0 to 10 cr (FY26)"}</B>{". Founded 2017. Total funding $1.35M in 3 rounds; latest round Seed, 27 Jul 2021; amount not shown publicly. Employees: 19 (30 Sep 2026)."}</>,
-            <>{" "}<p className="mt-2 first:mt-0"><B><a href={"https://tracxn.com/d/companies/algobulls/__9Rd9Zq0nBpd7R_LUQcDTG7UuU7rk95ZrCQA91zjWi00"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"AlgoBulls"}</a></B>{" (consolidated; excluded from totals; see footnote below): Filed / reported: Rs 356.30 cr (FY25, Inc42, consolidated). "}<B>{"Tracxn estimate: Rs 100 to 500 cr (FY25)"}</B>{". Founded 2019. Total funding $2.82M in 3 rounds; latest round Seed, 10 May 2023; amount not shown publicly. Employees: 29 (30 Sep 2026)."}</p>{" "}</>,
-            <>{" "}<p className="mt-2 first:mt-0"><B>{"Revised current capture: Rs 44.92 crore."}</B>{" The previous Rs 43.88 crore across five platforms plus Modern Algos' Rs 1.04 crore, reported by Tracxn for FY25. This is 12.5% of the Rs 360 crore SAM, leaving Rs 315.08 crore; SAM is 8.0x this revenue."}</p>{" "}</>,
+            <><B><a href={"https://tracxn.com/d/companies/algobulls/__9Rd9Zq0nBpd7R_LUQcDTG7UuU7rk95ZrCQA91zjWi00"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"AlgoBulls"}</a></B>{" (consolidated; excluded from totals; see footnote below): Filed / reported: Rs 356.30 cr (FY25, Inc42, consolidated). "}<B>{"Tracxn estimate: Rs 100 to 500 cr (FY25)"}</B>{". Founded 2019. Total funding $2.82M in 3 rounds; latest round Seed, 10 May 2023; amount not shown publicly. Employees: 29 (30 Sep 2026)."}</>,
+          ]} />
+
+          <Bullets items={[
+            <><B>{"Revised current capture: Rs 44.92 crore."}</B>{" The previous Rs 43.88 crore across five platforms plus Modern Algos' Rs 1.04 crore, reported by Tracxn for FY25. This is 12.5% of the Rs 360 crore SAM, leaving Rs 315.08 crore; SAM is 8.0x this revenue."}</>,
             <><B>{"Illustrative range: Rs 44.92 to under Rs 54.92 crore."}</B>{" Adds Stoxxo's Tracxn estimate of Rs 0 to under 10 crore for FY25. No midpoint is assumed. The remaining SAM gap is over Rs 305.08 to Rs 315.08 crore."}</>,
             <><B>{"Historical FY25: Rs 51.72 crore."}</B>{" Adds Streak's Rs 6.80 crore. Streak closed in December 2026, so it is excluded from current capture."}</>,
-            <>{" "}<p className="mt-2 first:mt-0">{"Stratzy is excluded from the totals because Tracxn gives its company-level range for FY24 and lists separate FY25 ranges for two Indian entities. "}</p>{" "}<blockquote className="mt-3 border-l-4 border-outline-variant pl-4 text-sm">{" "}<B>{"Footnote, AlgoBulls:"}</B>{" Its Rs 356.3 cr consolidated FY25 revenue (Inc42) looks too high for a pure algo platform. It probably includes broking or other business, although the published figure does not break this down. Entrackr also reported that cost of materials was nearly 98% of its FY24 expenses. AlgoBulls is excluded from the revenue totals."}{" "}</blockquote>{" "}</>,
-            <>{" "}<p className="mt-2 first:mt-0">{"Each platform is counted once. Quantiply's earlier figure already came from Tracxn, so Tracxn is not an independent check for that company. The totals are a partial view of company revenue and are not purely retail. TAM and SAM are unchanged. Sensibull and Quantsapp (options analytics) and Quantra/QuantInsti (education) are outside this pure-play set."}</p>{" "}</>,
+            <>{"Stratzy is excluded from the totals because Tracxn gives its company-level range for FY24 and lists separate FY25 ranges for two Indian entities."}</>,
+          ]} />
+
+          <blockquote className="my-5 border-l-4 border-outline-variant pl-4 text-sm text-on-surface-variant"><B>{"Footnote, AlgoBulls:"}</B>{" Its Rs 356.3 cr consolidated FY25 revenue (Inc42) looks too high for a pure algo platform. It probably includes broking or other business, although the published figure does not break this down. Entrackr also reported that cost of materials was nearly 98% of its FY24 expenses. AlgoBulls is excluded from the revenue totals."}</blockquote>
+
+          <Bullets items={[
+            <>{"Each platform is counted once. Quantiply's earlier figure already came from Tracxn, so Tracxn is not an independent check for that company. The totals are a partial view of company revenue and are not purely retail. TAM and SAM are unchanged. Sensibull and Quantsapp (options analytics) and Quantra/QuantInsti (education) are outside this pure-play set."}</>,
           ]} />
 
         </Section>
@@ -767,11 +899,11 @@ export default function ReportPage() {
           </div>
         </Section>
 
-        <div className="rounded-xl ghost-border surface-low p-8 text-center">
+        <div className="rounded-xl ghost-border surface-low p-6 md:p-6 text-center">
           <FileText className="h-8 w-8 text-primary mx-auto mb-3" aria-hidden="true" />
           <p className="text-lg font-semibold text-on-surface mb-1">Get the full report</p>
-          <p className="text-on-surface-variant mb-5">The PDF has the complete research, charts and source list. The CSV has the full broker matrix for 150 brokers.</p>
-          <DownloadButton pdfMeta={pdfMeta} csvMeta={csvMeta} />
+          <p className="text-on-surface-variant mb-5">The PDF has the complete research, charts and source list. The CSV files contain the full broker matrix for 150 brokers and the list of product releases.</p>
+          <DownloadButton pdfMeta={pdfMeta} csvMeta={csvMeta} releasesMeta={releasesMeta} />
         </div>
       </article>
     </div>
