@@ -97,16 +97,14 @@ function Bullets({ items, ordered }) {
 
 function DownloadButton({ pdfMeta, className = '' }) {
   return (
-    <div className={'flex flex-col md:flex-row md:flex-wrap items-stretch md:items-center justify-center gap-3 ' + className}>
-      <Button size="lg" asChild className="h-auto min-h-12 rounded-3xl py-3 px-4">
-        <a href={PDF_PATH} download className="inline-flex items-center justify-center gap-3">
-          <Download className="h-5 w-5 shrink-0" aria-hidden="true" />
-          <span className="flex flex-col items-start leading-tight">
-            <span className="text-base font-bold">Download PDF</span>
-            <span className="text-xs font-normal mt-1">{pdfMeta}</span>
-          </span>
+    <div className={'flex flex-col sm:flex-row sm:flex-wrap items-center justify-center gap-3 sm:gap-4 ' + className}>
+      <Button asChild size="lg">
+        <a href={PDF_PATH} download>
+          <Download className="mr-2 h-4 w-4" aria-hidden="true" />
+          Download PDF
         </a>
       </Button>
+      {pdfMeta ? <p className="text-sm text-on-surface-variant whitespace-nowrap">{pdfMeta}</p> : null}
     </div>
   )
 }
@@ -239,7 +237,7 @@ const TOC = [
 
 export default function ReportPage() {
   const pdf = pdfInfo()
-  const pdfMeta = [pdf.pages ? pdf.pages + ' pages' : null, pdf.size ? 'PDF, ' + pdf.size : 'PDF'].filter(Boolean).join(', ')
+  const pdfMeta = [pdf.pages ? pdf.pages + ' pages' : null, pdf.size].filter(Boolean).join(', ')
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -540,7 +538,7 @@ export default function ReportPage() {
 
           <p className="text-on-surface-variant leading-relaxed mb-4 break-words"><a href={"https://docs.openalgo.in/openalgo-desktop/openalgo-desktop"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words"><B>{"OpenAlgo Desktop"}</B></a>{" is open source under AGPL-3.0 and built with Rust and Tauri 2. Its current version is "}<B>{"v1.0.16"}</B>{", released on 31 Dec 2026. Since that release, the Mac build for Apple Silicon and Intel has been signed and notarized; the Windows installers are not code-signed. macOS 13.3 or later has been required since v1.0.15, and v1.0.14 added the ability to run on a Linux server."}</p>
 
-          <p className="text-on-surface-variant leading-relaxed mb-4 break-words">{"GitHub lists "}<B>{"17 releases"}</B>{", dated in IST during 2026: "}<a href={"https://openalgo.in/download"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.0"}</a>{" 23 Oct; "}<a href={"https://openalgo.in/download"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.1"}</a>{" 23 Oct; "}<a href={"https://openalgo.in/download"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.2"}</a>{" 24 Oct; "}<a href={"https://openalgo.in/download"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.3"}</a>{" 27 Oct; "}<a href={"https://openalgo.in/download"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.4"}</a>{" 29 Oct; "}<a href={"https://openalgo.in/download"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.5"}</a>{" 31 Oct; "}<a href={"https://openalgo.in/download"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.6"}</a>{" 8 Nov; "}<a href={"https://openalgo.in/download"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.7"}</a>{" 10 Nov; "}<a href={"https://openalgo.in/download"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.8"}</a>{" 13 Nov; "}<a href={"https://openalgo.in/download"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.9"}</a>{" 18 Nov; "}<a href={"https://openalgo.in/download"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.10"}</a>{" 27 Nov; "}<a href={"https://openalgo.in/download"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.11"}</a>{" 7 Dec; "}<a href={"https://openalgo.in/download"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.12"}</a>{" 9 Dec; "}<a href={"https://openalgo.in/download"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.13"}</a>{" 18 Dec; "}<a href={"https://openalgo.in/download"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.14"}</a>{" 23 Dec; "}<a href={"https://openalgo.in/download"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.15"}</a>{" 26 Dec; "}<a href={"https://openalgo.in/download"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.16"}</a>{" 31 Dec."}</p>
+          <p className="text-on-surface-variant leading-relaxed mb-4 break-words">{"You can get the current version from the "}<a href={"https://openalgo.in/download"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"OpenAlgo download page"}</a>{"."}</p>
 
         </Section>
 

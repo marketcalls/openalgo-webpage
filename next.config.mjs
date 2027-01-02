@@ -2,6 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { initOpenNextCloudflareForDev } from '@opennextjs/cloudflare'
+import { readReportFiles } from './lib/report-file-metadata.mjs'
 
 // Enables Cloudflare bindings (env, ctx, caches) during `next dev`; no-op in production builds
 initOpenNextCloudflareForDev()
@@ -46,7 +47,16 @@ const securityHeaders = [
 ]
 
 /** @type {import('next').NextConfig} */
+const reportFiles = readReportFiles()
+if (!reportFiles.pdf.pages || !reportFiles.pdf.size) {
+  throw new Error('Could not read the size and page count of the report PDF.')
+}
+
 const nextConfig = {
+  env: {
+    // Embed PDF size, page count and image dimensions for runtime rendering.
+    REPORT_FILE_METADATA: JSON.stringify(reportFiles),
+  },
   // NOTE: experimental.inlineCss is intentionally NOT enabled. It embeds the full
   // CSS into the server bundle for runtime inlining, which adds ~760 KB (gzipped)
   // to the Cloudflare Worker and pushes it past the free-plan 3 MiB limit. The
