@@ -205,6 +205,13 @@ const KEY_STATS = [
   ]
 ]
 
+const BROKER_STATS = [
+  ['56', 'Broker-native algo offerings (50 active)'],
+  ['50', 'Active broker-native algo offerings'],
+  ['45', 'Brokers in the NSE top 150 with an active no-code or algo offering'],
+  ['282', 'Sources cited'],
+]
+
 const TOC = [
   ["headline-findings", "11 Headline Findings"],
   ["retail-base", "1. India's Retail Trading Base"],
@@ -214,7 +221,7 @@ const TOC = [
   ["broker-matrix", "Broker API coverage across the NSE top 150"],
   ["no-code", "5. No-Code Platforms and Open Source"],
   ["desktop", "5A. Desktop Algo Providers"],
-  ["broker-native", "5B. Broker-Native Algo Platforms (57 Offerings)"],
+  ["broker-native", "5B. Broker-Native Algo Platforms (56 Offerings)"],
   ["broker-infra", "5C. Broker Trading Infrastructure & New Platform Additions"],
   ["options", "5D. Options Trading Platforms (18 Platforms)"],
   ["crypto", "6. Crypto Platforms"],
@@ -265,7 +272,7 @@ export default function ReportPage() {
         ...(pdf.bytes ? { contentSize: pdf.size } : {}),
       },
     ],
-    additionalProperty: KEY_STATS.map(([value, label]) => ({
+    additionalProperty: [...KEY_STATS, ...BROKER_STATS].map(([value, label]) => ({
       '@type': 'PropertyValue',
       name: label,
       value,
@@ -326,7 +333,7 @@ export default function ReportPage() {
 
           <Bullets ordered items={[
             <><B>{"24.65 crore demat accounts"}</B>{" (CDSL + NSDL, Nov 2026), "}<B>{"4.95x"}</B>{" the 4.98 crore of Dec 2020. NSE active clients: "}<B>{"4.69 crore"}</B>{"."}</>,
-            <><B>{"87.5 lakh"}</B>{" individual F&O traders in FY26, down 17.6% from 106.2 lakh, yet "}<B>{"87.7%"}</B>{" lost money (Rs 91,685 crore in total)."}</>,
+            <><B>{"87.71 lakh"}</B>{" individual F&O traders market-wide in FY26, down 17.5% from 106.30 lakh, and 1.71x the 51.35 lakh in FY22. In SEBI's 15-broker sample of 78.60 lakh individuals, "}<B>{"87.7%"}</B>{" lost money (Rs 91,685 crore in total, averaging Rs 1.17 lakh per sampled trader)."}</>,
             <><B>{"Platform churn in 2026:"}</B>{" "}<B>{"Zerodha Streak shut down"}</B>{" at 4:00 PM on 10 Dec 2026 (apps, website and Kite tools). "}<B>{"Groww Cloud"}</B>{": discontinued Sep 2026, according only to a LinkedIn user post; no official notice found."}</>,
             <><B>{"20 effective NSE-empanelled algo vendors"}</B>{" on 1 Jan 2027 (22 listed, 2 revoked on 31 Dec 2026): 17 Final, 3 Provisional."}</>,
             <><B>{"19 official broker MCP servers"}</B>{" in the NSE top 150, "}<B>{"plus 5 community ones"}</B>{". Delta Exchange and Mudrex (crypto), OpenAlgo and Volrix Trade are counted separately. Zerodha added "}<B>{"Kite CLI"}</B>{" on 22 Dec 2026, a free tool for scripts and AI agents that "}<B>{"needs no static IP"}</B>{". "}<B>{"OpenAlgo"}</B>{" had 3,262 GitHub stars and 105 contributors on 2 Jan 2027."}</>,
@@ -359,7 +366,7 @@ export default function ReportPage() {
               ["CDSL + NSDL demat accounts", "4.98 cr (Dec 2020)", "24.65 cr (Nov 2026)", "4.95x"],
               ["NSE active clients", "1.60 cr (Dec 2020)", "4.69 cr (Nov 2026)", "2.93x"],
               ["NSE unique investors", "n/a", "14.0+ cr (Dec 2026)", "Crossed 14 cr on 17 Dec 2026"],
-              ["Individual F&O traders", "42.7 lakh (FY22)", "87.5 lakh (FY26)", "2.05x"],
+              ["Individual F&O traders (market-wide, SEBI Table 2)", "51.35 lakh (FY22)", "87.71 lakh (FY26)", "1.71x"],
               ["FIU-IND KYC crypto accounts", "3.93 cr (May 2026)", "~4.42 cr (Oct 2026, secondary)", "Up"],
             ]}
           />
@@ -368,11 +375,11 @@ export default function ReportPage() {
 
         <Section id="retail-fo" title={"2. Retail F&O: Fewer Traders, Still Heavy Losses"}>
 
-          <Figure name={IMG["fo"]} alt={"Chart of unique individual F&O traders from FY22 to FY26: traders fell 17.6% to 87.5 lakh in FY26, yet 87.7% lost money, with aggregate net losses of Rs 91,685 crore"} />
+          <Figure name={IMG["fo"]} alt={"Chart of market-wide individual F&O traders from FY22 to FY26: traders grew 1.71x from 51.35 lakh in FY22 to 87.71 lakh in FY26, falling 17.5% from FY25. In SEBI's 15-broker sample, 87.7% lost money in FY26, with aggregate net losses of Rs 91,685 crore"} />
 
           <Bullets items={[
-            <>{"Individual F&O traders fell from 106.2 lakh (FY25) to 87.5 lakh (FY26)."}</>,
-            <>{"87.7% lost money in FY26 (90.9% in FY25). Aggregate net loss: Rs 91,685 crore, averaging Rs 1.17 lakh per trader."}</>,
+            <>{"Market-wide, individual F&O traders fell from 106.30 lakh (FY25) to 87.71 lakh (FY26). They grew 1.71x from 51.35 lakh in FY22 (SEBI Table 2, actual counts)."}</>,
+            <>{"In SEBI's 15-broker sample of 78.60 lakh individuals, 87.7% lost money in FY26 (90.9% in FY25). The sample's aggregate net loss: Rs 91,685 crore, averaging Rs 1.17 lakh per sampled trader."}</>,
             <>{"Only 15% of 84.2 lakh individual NSE F&O traders had an algo-tagged order. SEBI says this overstates real algo use because broker auto square-offs carry algo tags."}</>,
           ]} />
 
@@ -464,7 +471,7 @@ export default function ReportPage() {
 
           <Figure name={IMG["chart_coverage_by_band"]} alt={"Broker API, WebSocket, MCP, cloud, CLI and OpenAlgo coverage by NSE broker rank band"} />
 
-          <p className="text-on-surface-variant leading-relaxed mb-4 break-words">{"Nine of the top 10 brokers offer a public retail API. Among the 73 brokers with a public or partner API, "}<B>{"7 brokers ship official AI agent skills"}</B>{", 5 have community skills only, and none were found for 61."}</p>
+          <p className="text-on-surface-variant leading-relaxed mb-4 break-words">{"Nine of the top 10 brokers offer a public retail API. Among the 73 brokers with a public or partner API, "}<B>{"7 brokers ship official AI agent skills"}</B>{", 5 have community skills only, and none were found for 61. The full broker matrix is summarised in the appendix tables of the "}<a href={PDF_PATH} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"PDF report"}</a>{"."}</p>
 
           <p className="text-on-surface-variant leading-relaxed mb-4 break-words"><B>{"Footnote on client shares:"}</B>{" The denominator is the 46,106,131 active clients of all 246 NSE brokers in dbbot's Nov 2026 dataset."}</p>
 
@@ -537,13 +544,13 @@ export default function ReportPage() {
 
         </Section>
 
-        <Section id="broker-native" title={"5B. Broker-Native Algo Platforms (57 Offerings)"}>
+        <Section id="broker-native" title={"5B. Broker-Native Algo Platforms (56 Offerings)"}>
 
-          <p className="text-on-surface-variant leading-relaxed mb-4 break-words">{"We mapped "}<B>{"57 broker-native algo offerings"}</B>{" across Indian brokers (including Firstock and Arrow outside the NSE top 150): "}<B>{"51 active"}</B>{", "}<B>{"3 shut down"}</B>{" (Groww Cloud on 2 Sep 2026 via LinkedIn/Groww Support reply, and Streak at Zerodha and inside Angel One on 10 Dec 2026), "}<B>{"2 coming or launching soon"}</B>{" (Arrow, Navia Algo), and "}<B>{"1 at RFP stage"}</B>{" (SBI Securities). Active offerings span no-code builders (FYERS Automate, Definedge Algostra, Kotak Neo Strategy Bot, Alice Blue 1LyAlgos, Firstock Algos launched 7 Oct 2026, Lemonn Smart Invest, TradeSmart SmartAlgo), strategy marketplaces (Upstox Algoverse, Flattrade Qubit, 5paisa AlgoSpace, Motilal Oswal STRATX, IIFL Capital Algo Marketplace, HDFC Securities White Box Algos powered by AlgoBulls, Zebu Algo, mastertrust mtAlgoZ), and hosted Python clouds (Dhan Cloud, ICICI Direct Spring, Nubra Cloud)."}</p>
+          <p className="text-on-surface-variant leading-relaxed mb-4 break-words">{"We mapped "}<B>{"56 broker-native algo offerings"}</B>{" across Indian brokers (including Firstock and Arrow outside the NSE top 150): "}<B>{"50 active"}</B>{", "}<B>{"3 shut down"}</B>{" (Groww Cloud on 2 Sep 2026 via LinkedIn/Groww Support reply, and Streak at Zerodha and inside Angel One on 10 Dec 2026), "}<B>{"2 coming or launching soon"}</B>{" (Arrow, Navia Algo), and "}<B>{"1 at RFP stage"}</B>{" (SBI Securities). Active offerings span no-code builders (FYERS Automate, Definedge Algostra, Kotak Neo Strategy Bot, Alice Blue 1LyAlgos, Firstock Algos launched 7 Oct 2026, Lemonn Smart Invest, TradeSmart SmartAlgo), strategy marketplaces (Upstox Algoverse, Flattrade Qubit, 5paisa AlgoSpace, Motilal Oswal STRATX, IIFL Capital Algo Marketplace, HDFC Securities White Box Algos powered by AlgoBulls, Zebu Algo, mastertrust mtAlgoZ), and hosted Python clouds (Dhan Cloud, ICICI Direct Spring, Nubra Cloud)."}</p>
 
           <p className="text-on-surface-variant leading-relaxed mb-4 break-words"><B>{"TradeSmart SmartAlgo (#89):"}</B>{" "}<a href={"https://tradesmartonline.in/platforms/smart-algo/"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"TradeSmart SmartAlgo"}</a>{" is a web-based, no-code platform with AI-assisted strategy creation (describe your idea), TradingView alert automation, 40+ ready-made strategies, an options platform with multi-leg payoff analytics, Practice Mode (paper trading) and live deployment, plus entry, exit and risk rules. Users do not need to set up a VPS, static IP or servers. Currently there are no platform charges. SmartAlgo trades have zero brokerage for 1 year, excluding MA/AP-referred clients and unlimited plans; statutory charges apply."}</p>
 
-          <p className="text-on-surface-variant leading-relaxed mb-4 break-words">{"A sweep of the official websites of all 150 brokers in the NSE top 150 (2 Jan 2027) found "}<B>{"46 of 150 brokers"}</B>{" with an active no-code or algo offering. The sweep added 26 offerings to this list: 22 at brokers not previously listed, plus 4 extra products at brokers already listed (Dhan Algos, 5paisa partner pages, mastertrust mtQuant, Globe Capital AI Algo)."}</p>
+          <p className="text-on-surface-variant leading-relaxed mb-4 break-words">{"A sweep of the official websites of all 150 brokers in the NSE top 150 (2 Jan 2027) found "}<B>{"45 of 150 brokers"}</B>{" with an active no-code or algo offering. The sweep added 25 offerings to this list: 21 at brokers not previously listed, plus 4 extra products at brokers already listed (Dhan Algos, 5paisa partner pages, mastertrust mtQuant, Globe Capital AI Algo)."}</p>
 
           <Table
             head={["Broker", "Platform", "Type", "Powered by", "Pricing", "Status"]}
@@ -573,7 +580,6 @@ export default function ReportPage() {
               ["#117 Mansukh (Moneysukh)", <><a href={"https://www.moneysukh.com/Quantman"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"Trade Radar, FoxTrader, Quantman, AlgoBulls"}</a></>, "Partner algo tools", "Partners", "Not published", "Active"],
               ["#123 ProStocks (Sunlight Broking)", <><a href={"https://www.prostocks.com/fox-trader.html"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"FoxTrader"}</a></>, "Desktop strategy automation, no code", "FoxTrader (partner)", "Paid subscription; 7-day trial", "Active"],
               ["#131 RMoney (Raghunandan Capital)", <><a href={"https://rmoneyindia.com/marketplace/"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"TradeTron, AlgoTest, Market Maya, Stoxxo"}</a></>, "Partner marketplace", "Partners", "Not published", "Active"],
-              ["#137 India Advantage", <><a href={"https://indiaadvantage.co.in/algo-trading"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"Algofox"}</a></>, "No-code automation, TradingView/Chartink", "Algofox (partner)", "Not published", "Active"],
             ]}
           />
 
@@ -705,7 +711,7 @@ export default function ReportPage() {
             <><a href={"https://github.com/zanshash/nubra-options-backtest-claude-skills"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words"><B>{"Nubra"}</B></a>{" (rank 129): Community skill for options backtesting with the Nubra API."}</>,
           ]} />
 
-          <p className="text-on-surface-variant leading-relaxed mb-4 break-words">{"No broker-specific skill was found for the other 61 of the 73 brokers with a public or partner API. The remaining 77 of the 150 brokers, for which no public or partner API was found, were not individually checked. "}<a href={"https://docs.openalgo.in/skills"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words"><B>{"OpenAlgo"}</B></a>{" also publishes official agent skills; as a platform, it is counted separately. General multi-broker packs were not counted for each broker they support, and unrelated skills, such as Groww's web interface skills and Paytm's payment skills, were excluded. \"None found\" is not proof of absence."}</p>
+          <p className="text-on-surface-variant leading-relaxed mb-4 break-words">{"No broker-specific skill was found for the other 61 of the 73 brokers with a public or partner API. The remaining 77 of the 150 brokers, for which no public or partner API was found, were not individually checked. "}<a href={"https://docs.openalgo.in/skills"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words"><B>{"OpenAlgo"}</B></a>{" also publishes official agent skills; as a platform, it is counted separately. General multi-broker packs were not counted for each broker they support, and unrelated skills, such as Groww's web interface skills and Paytm's payment skills, were excluded. \"None found\" is not proof of absence. The results are summarised in Appendix A of the "}<a href={PDF_PATH} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"PDF report"}</a>{"."}</p>
 
           <h3 className="scroll-mt-24 text-lg font-semibold text-on-surface mt-8 mb-4">{"The Open-Source Wave"}</h3>
 

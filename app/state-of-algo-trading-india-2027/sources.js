@@ -1,7 +1,7 @@
-// Sources for the State of Algo Trading in India 2027 report, matching the 283 sources in the PDF (sources_pdf.py).
+// Sources for the State of Algo Trading in India 2027 report, matching the 282 sources in the PDF (sources_pdf.py).
 const sources = [
   {
-    "title": "Full source list (283)",
+    "title": "Full source list (282)",
     "blocks": [
       {
         "type": "list",
@@ -1116,26 +1116,22 @@ const sources = [
           },
           {
             "n": 278,
-            "text": "India Advantage Algofox: broker no-code or algo offering. Publisher: India Advantage. Date: Checked 2 Jan 2027. https://indiaadvantage.co.in/algo-trading"
-          },
-          {
-            "n": 279,
             "text": "Univest TradeZapp (described on a Univest blog; product page unavailable). Publisher: Univest. Date: Checked 2 Jan 2027. https://univest.in/blogs/best-algo-trading-platform-india"
           },
           {
-            "n": 280,
+            "n": 279,
             "text": "BlitzTrader Retail Algo: ready strategies. Publisher: Symphony Fintech. Date: Checked 2 Jan 2027. https://symphonyfintech.com/blitz_retail_algo/"
           },
           {
-            "n": 281,
+            "n": 280,
             "text": "BlitzTrader .NET SDK architecture. Publisher: QuantXpress. Date: Checked 2 Jan 2027. https://quantxpress.com/docs/Developer-Guide/blitztrader/introduction/sdk-architecture/"
           },
           {
-            "n": 282,
+            "n": 281,
             "text": "Symphony products and APIs. Publisher: Symphony Fintech. Date: Checked 2 Jan 2027. https://symphonyfintech.com/product-api-inner/"
           },
           {
-            "n": 283,
+            "n": 282,
             "text": "BlitzTrader product page. Publisher: QuantXpress. Date: Checked 2 Jan 2027. https://www.quantxpress.com/products/blitztrader"
           }
         ]
