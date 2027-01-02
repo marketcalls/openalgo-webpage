@@ -96,11 +96,11 @@ const sources = [
           },
           {
             "n": 23,
-            "text": "CDSL crossed 20 crore demat accounts (fact-check confirmation). Publisher: Zee Business. Date: 23 Dec 2026. URL not listed in factcheck.md"
+            "text": "CDSL becomes Asia's first listed depository to cross 20 crore demat accounts. Publisher: Zee Business. Date: 23 Dec 2026. https://www.zeebiz.com/market-news/news-cdsl-becomes-asias-first-listed-depository-to-cross-20-crore-demat-accounts-407570"
           },
           {
             "n": 24,
-            "text": "Combined demat accounts of 4.98 crore by Dec 2020 (fact-check of the baseline). Publisher: Times of India. Date: Dec 2020. URL not listed in factcheck.md"
+            "text": "Street Smart: Reaping Profits At 50,000 Peak (combined demat accounts of 4.98 crore by Dec 2020). Publisher: Times of India. Date: 22 Jan 2021. https://timesofindia.indiatimes.com/business/india-business/street-smart-reaping-profits-at-50000-peak-/articleshow/80395348.cms"
           },
           {
             "n": 25,
@@ -292,7 +292,7 @@ const sources = [
           },
           {
             "n": 72,
-            "text": "FY25 and FY26 platform and broker financials (uTrade, AlgoTest, AlgoBulls, Quantiply, QuantMan, Zerodha, Groww, Angel One, Upstox, Dhan). Publisher: Inc42, Tracxn, TheCompanyCheck, Entrackr, Moneycontrol, Groww FY26 Annual Report, Angel One investor presentation. Date: FY25 / FY26. No single URL listed in sources.md"
+            "text": "FY25 and FY26 platform and broker financials (uTrade, AlgoTest, AlgoBulls, Quantiply, QuantMan, Zerodha, Groww, Angel One, Upstox, Dhan). Publisher: Inc42, Tracxn, TheCompanyCheck, The Hindu BusinessLine, Groww, Angel One, Entrackr. Date: FY25 / FY26. Sources: [uTrade](https://inc42.com/company/utrade-solutions/financials/), [AlgoTest](https://inc42.com/company/algotest/financials/), [AlgoBulls](https://inc42.com/company/algobulls/financials/), [Quantiply](https://tracxn.com/d/legal-entities/india/quantiply-technologies-private-limited/__sq-w8NWDt7FLufMSVN8_MjJikqE7QnJwElxZwGspDSE), [QuantMan](https://www.thecompanycheck.com/company/b/quantman/a8d093798db743208), [Zerodha](https://www.thehindubusinessline.com/markets/stock-markets/zerodha-profit-rises-to-4283-crore-in-fy26-despite-flat-revenue/article71395099.ece), [Groww](https://resources.groww.in/web-assets/media-library/2026/7/Groww%20Annual%20Report%202025-26.pdf), [Angel One](https://nsearchives.nseindia.com/corporate/ANGEL8896_16042026200420_16042026PressRelease.pdf), [Upstox](https://entrackr.com/fintrackr/upstox-posts-rs-1208-cr-income-and-rs-215-cr-profit-in-fy25-11024275), [Dhan](https://entrackr.com/fintrackr/dhan-reports-rs-408-cr-pat-on-rs-877-cr-revenue-in-fy25-11069795), [FY26 broker comparison](https://entrackr.com/fintrackr/sahi-reports-rs-60-cr-revenue-in-fy26-spends-rs-61-cr-on-advertising-12970136)"
           },
           {
             "n": 73,

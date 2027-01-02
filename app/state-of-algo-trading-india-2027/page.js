@@ -411,7 +411,7 @@ export default function ReportPage() {
             <><B>{"0.05%"}</B>{" standard INR crypto futures taker fee, up to "}<B>{"10x"}</B>{" cheaper than 0.40% to 0.50% spot fees."}</>,
             <><B>{"Rs 44.92 crore"}</B>{": revised combined FY25 revenue of six active independent algo platforms (previously Rs 43.88 crore across five), vs an estimated "}<B>{"Rs 1,448 crore"}</B>{" retail TAM."}</>,
             <><B>{"Broker API coverage:"}</B>{" 66 of 150 brokers, covering "}<B>{"92.7% of NSE active clients"}</B>{" (see footnote on client shares), offer a public retail API. "}<B>{"43 of those 66 are free"}</B>{"; "}<B>{"50 offer WebSocket"}</B>{"; "}<B>{"16 run broker-hosted cloud algo platforms"}</B>{". "}<B>{"Zerodha Kite CLI"}</B>{" and "}<a href={"https://github.com/pocketful-tech/pocketful-cli"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words"><B>{"Pocketful CLI"}</B></a>{" (first released 29 Dec 2026) are "}<B>{"official CLIs"}</B>{". "}<B>{"OpenAlgo covers 30 of the 150, or 82% of clients"}</B>{" (see footnote on client shares). Data: NSE active clients, Nov 2026 (top 150 of 246 brokers); capabilities checked 2 Jan 2027."}</>,
-            <><B>{"73 algo releases from 19 companies:"}</B>{" Between 2 Oct 2026 and 2 Jan 2027, we recorded 73 algo releases from 19 companies. The headline releases were Kite CLI, Volrix Trade, the AlgoTest MCP upgrade, Dhan's new data APIs, the Sahi MCP, and OpenAlgo's desktop and agentic releases."}</>,
+            <><B>{"75 algo releases from 20 companies:"}</B>{" Between 2 Oct 2026 and 2 Jan 2027, we recorded 75 algo releases from 20 companies. The headline releases were Kite CLI, Volrix Trade, the AlgoTest MCP upgrade, Dhan's new data APIs, the Sahi MCP, and OpenAlgo's desktop and agentic releases."}</>,
             <><B>{"7 brokers ship official AI agent skills:"}</B>{" Zerodha, Upstox, Dhan, FYERS, Pocketful, Rupeezy and SMIFS publish official AI agent skills, covering "}<B>{"21.68% of NSE active clients"}</B>{" (see footnote on client shares). Five other brokers have community skills only, and none were found for 61 of the 73 brokers checked."}</>,
           ]} />
 
@@ -803,9 +803,9 @@ export default function ReportPage() {
 
           <h3 id="recent-releases" className="scroll-mt-24 text-lg font-semibold text-on-surface mt-8 mb-4">{"Retail Algo Product Releases: October 2026 to January 2027"}</h3>
 
-          <p className="text-on-surface-variant leading-relaxed mb-4 break-words"><B>{"73 algo releases from 19 companies"}</B>{" were recorded between 2 Oct 2026 and 2 Jan 2027. The headline releases were Kite CLI, Volrix Trade, the AlgoTest MCP upgrade, Dhan's new data APIs, the Sahi MCP, and OpenAlgo's desktop and agentic releases. OpenAlgo, the publisher of this report, had 19 of the 73 releases."}</p>
+          <p className="text-on-surface-variant leading-relaxed mb-4 break-words"><B>{"75 algo releases from 20 companies"}</B>{" were recorded between 2 Oct 2026 and 2 Jan 2027. The headline releases were Kite CLI, Volrix Trade, the AlgoTest MCP upgrade, Dhan's new data APIs, the Sahi MCP, and OpenAlgo's desktop and agentic releases. OpenAlgo, the publisher of this report, had 19 of the 75 releases."}</p>
 
-          <Figure name={IMG["chart_releases_by_category"]} alt={"Retail algo releases by category, 2 Oct 2026 to 2 Jan 2027"} />
+          <Figure name={IMG["chart_releases_by_category"]} alt={"75 retail algo releases from 20 companies by category, 2 Oct 2026 to 2 Jan 2027"} />
 
           <Figure name={IMG["12-release-timeline-1"]} alt={"Timeline of highlighted retail algo releases, October and November 2026"} />
 
