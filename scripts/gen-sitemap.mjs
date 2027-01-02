@@ -43,6 +43,11 @@ for (const d of walk(appDir)) {
   if (!existing.has(loc)) existing.set(loc, { changefreq: 'weekly', priority: '0.6' })
 }
 for (const loc of [...existing.keys()]) if (EXCLUDE.has(loc.slice(SITE.length))) existing.delete(loc)
+// The report PDF is a static file, not a route under app/, so list it by hand.
+const REPORT_PDF = SITE + '/reports/state-of-algo-trading-india-2027.pdf'
+if (fs.existsSync(path.join(root, 'public', 'reports', 'state-of-algo-trading-india-2027.pdf')) && !existing.has(REPORT_PDF)) {
+  existing.set(REPORT_PDF, { changefreq: 'monthly', priority: '0.5' })
+}
 
 // A shallow clone only knows its newest commits, so every git date in it is too
 // recent. There, keep the dates already in the file.
@@ -59,7 +64,7 @@ function lastmod(loc) {
   // The script library's own generator owns these dates (git date of each
   // study's source); keep what it wrote.
   if (loc.startsWith(SITE + '/script/library') && existing.get(loc)?.lastmod) return existing.get(loc).lastmod
-  const rel = loc === SITE ? 'app/page.js' : 'app' + loc.slice(SITE.length)
+  const rel = loc.startsWith(SITE + '/reports/') ? 'public' + loc.slice(SITE.length) : loc === SITE ? 'app/page.js' : 'app' + loc.slice(SITE.length)
   if (shallow && existing.get(loc)?.lastmod) return existing.get(loc).lastmod
   if (!fs.existsSync(path.join(root, rel))) return today
   try {

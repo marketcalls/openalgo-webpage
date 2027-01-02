@@ -23,6 +23,7 @@ const en = {
   'footer.tagline': 'Open source algo platform for everyone',
   'footer.privacy': 'Privacy Policy',
   'footer.licensing': "Licensing",
+  'footer.report2027': 'State of Algo Trading in India 2027',
   'footer.copyright': 'Copyright',
 
   // Hero
