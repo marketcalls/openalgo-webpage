@@ -1,7 +1,7 @@
-// Sources for the State of Algo Trading in India 2027 report, matching the 281 sources in the PDF (sources_pdf.py).
+// Sources for the State of Algo Trading in India 2027 report, matching the 286 sources in the PDF (sources_pdf.py).
 const sources = [
   {
-    "title": "Full source list (281)",
+    "title": "Full source list (286)",
     "blocks": [
       {
         "type": "list",
@@ -1129,6 +1129,26 @@ const sources = [
           {
             "n": 281,
             "text": "BlitzTrader product page. Publisher: QuantXpress. Date: Checked 2 Jan 2027. https://www.quantxpress.com/products/blitztrader"
+          },
+          {
+            "n": 282,
+            "text": "MyAlgoMate: company, products and operating system. Publisher: MyAlgoMate. Date: Checked 2 Jan 2027. https://myalgomate.com/about"
+          },
+          {
+            "n": 283,
+            "text": "MyAlgoMate pricing and static IP requirements. Publisher: MyAlgoMate. Date: Checked 2 Jan 2027. https://myalgomate.com/pricing"
+          },
+          {
+            "n": 284,
+            "text": "MyAlgoMate products and new launches. Publisher: MyAlgoMate. Date: Checked 2 Jan 2027. https://myalgomate.com/products"
+          },
+          {
+            "n": 285,
+            "text": "MyAlgoMate risk disclosure statement. Publisher: MyAlgoMate. Date: Checked 2 Jan 2027. https://myalgomate.com/risk-disclosure-statement"
+          },
+          {
+            "n": 286,
+            "text": "Myalgomate company profile. Publisher: Tracxn. Date: Checked 2 Jan 2027. https://tracxn.com/d/companies/myalgomate/__ViHZMLJEVfZ_0K5PnvYkLX7Qd0d9q7MqGZ1HIcvbHGw"
           }
         ]
       }
