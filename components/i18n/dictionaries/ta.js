@@ -18,7 +18,7 @@ const dict = {
   'nav.language': 'மொழி',
 
   // Footer
-  'footer.tagline': 'அனைவருக்குமான ஓப்பன் சோர்ஸ் அல்கோ பிளாட்ஃபார்ம்',
+  'footer.tagline': "அனைவருக்குமான ஓப்பன் சோர்ஸ் முழுமையான டிரெடிங் சூழலமைப்பு",
   'footer.privacy': 'தனியுரிமைக் கொள்கை',
   'footer.licensing': "உரிமம் வழங்கல்",
   'footer.copyright': 'பதிப்புரிமை',

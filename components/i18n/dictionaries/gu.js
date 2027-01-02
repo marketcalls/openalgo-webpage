@@ -18,7 +18,7 @@ const dict = {
   'nav.language': 'ભાષા',
 
   // Footer
-  'footer.tagline': 'સૌ માટે ઓપન સોર્સ અલ્ગો પ્લેટફોર્મ',
+  'footer.tagline': "સૌ માટે ઓપન સોર્સ સંપૂર્ણ ટ્રેડિંગ ઇકોસિસ્ટમ",
   'footer.privacy': 'પ્રાઇવસી પોલિસી',
   'footer.licensing': "લાઇસન્સિંગ",
   'footer.copyright': 'કૉપિરાઇટ',

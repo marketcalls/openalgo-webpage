@@ -42,6 +42,13 @@ export function Footer() {
             {t('footer.licensing')}
           </a>
           <span className="hidden md:inline text-outline-variant">|</span>
+          <a
+            href="/state-of-algo-trading-india-2027"
+            className="font-medium text-on-surface transition-colors hover:text-on-surface-variant"
+          >
+            {t('footer.report2027')}
+          </a>
+          <span className="hidden md:inline text-outline-variant">|</span>
           <span className="rounded-full border px-3 py-1 font-label text-label-md text-on-surface-variant">
             v3.0.0.0
           </span>

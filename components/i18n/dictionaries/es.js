@@ -16,7 +16,7 @@ const dict = {
   'nav.getStarted': 'Comenzar',
   'nav.language': 'Idioma',
 
-  'footer.tagline': 'Plataforma de trading algorítmico de código abierto para todos',
+  'footer.tagline': "Ecosistema de trading completo y de código abierto para todos",
   'footer.privacy': 'Política de privacidad',
   'footer.licensing': "Licencias",
   'footer.copyright': 'Copyright',

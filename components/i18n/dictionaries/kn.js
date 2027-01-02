@@ -18,7 +18,7 @@ const dict = {
   'nav.language': 'ಭಾಷೆ',
 
   // Footer
-  'footer.tagline': 'ಎಲ್ಲರಿಗಾಗಿ ಇರುವ ಓಪನ್ ಸೋರ್ಸ್ ಅಲ್ಗೋ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್',
+  'footer.tagline': "ಎಲ್ಲರಿಗಾಗಿ ಇರುವ ಓಪನ್ ಸೋರ್ಸ್ ಸಂಪೂರ್ಣ ಟ್ರೇಡಿಂಗ್ ಇಕೋಸಿಸ್ಟಮ್",
   'footer.privacy': 'ಗೌಪ್ಯತಾ ನೀತಿ',
   'footer.licensing': "ಪರವಾನಗಿ",
   'footer.copyright': 'ಕಾಪಿರೈಟ್',

@@ -16,7 +16,7 @@ const dict = {
   'nav.getStarted': 'شروع کریں',
   'nav.language': 'زبان',
 
-  'footer.tagline': 'سب کے لیے اوپن سورس الگو ٹریڈنگ پلیٹ فارم',
+  'footer.tagline': "سب کے لیے اوپن سورس مکمل ٹریڈنگ ایکو سسٹم",
   'footer.privacy': 'پرائیویسی پالیسی',
   'footer.licensing': "لائسنسنگ",
   'footer.copyright': 'کاپی رائٹ',

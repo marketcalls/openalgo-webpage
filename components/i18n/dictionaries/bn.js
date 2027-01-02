@@ -18,7 +18,7 @@ const dict = {
   'nav.language': 'ভাষা',
 
   // Footer
-  'footer.tagline': 'সবার জন্য ওপেন সোর্স অ্যালগো প্ল্যাটফর্ম',
+  'footer.tagline': "সবার জন্য ওপেন সোর্স সম্পূর্ণ ট্রেডিং ইকোসিস্টেম",
   'footer.privacy': 'প্রাইভেসি পলিসি',
   'footer.licensing': "লাইসেন্সিং",
   'footer.copyright': 'কপিরাইট',
