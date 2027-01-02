@@ -1,8 +1,8 @@
 import Image from 'next/image'
-import { Download, FileText, FileSpreadsheet, BarChart3, Info } from 'lucide-react'
+import { Download, FileText, BarChart3, Info } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import sources from './sources'
-import { SITE, PAGE_PATH, PDF_PATH, CSV_PATH, RELEASES_PATH, OG_PATH, csvInfo, pdfInfo, imageInfo } from './reportMeta'
+import { SITE, PAGE_PATH, PDF_PATH, OG_PATH, pdfInfo, imageInfo } from './reportMeta'
 
 const TITLE = 'State of Algo Trading in India 2027: Retail Market, Platforms, Costs, MCPs and TAM'
 const CREDIT = 'Published by OpenAlgo Agentic Research Bots'
@@ -95,7 +95,7 @@ function Bullets({ items, ordered }) {
   )
 }
 
-function DownloadButton({ pdfMeta, csvMeta, releasesMeta, className = '' }) {
+function DownloadButton({ pdfMeta, className = '' }) {
   return (
     <div className={'flex flex-col md:flex-row md:flex-wrap items-stretch md:items-center justify-center gap-3 ' + className}>
       <Button size="lg" asChild className="h-auto min-h-12 rounded-3xl py-3 px-4">
@@ -104,24 +104,6 @@ function DownloadButton({ pdfMeta, csvMeta, releasesMeta, className = '' }) {
           <span className="flex flex-col items-start leading-tight">
             <span className="text-base font-bold">Download PDF</span>
             <span className="text-xs font-normal mt-1">{pdfMeta}</span>
-          </span>
-        </a>
-      </Button>
-      <Button size="lg" variant="outline" asChild className="h-auto min-h-12 rounded-3xl py-3 px-4 border-outline-variant">
-        <a href={CSV_PATH} download type="text/csv" className="inline-flex items-center justify-center gap-3">
-          <FileSpreadsheet className="h-5 w-5 shrink-0" aria-hidden="true" />
-          <span className="flex flex-col items-start leading-tight">
-            <span>Download broker matrix (CSV)</span>
-            {csvMeta ? <span className="text-xs font-normal mt-1 text-on-surface-variant">{csvMeta}</span> : null}
-          </span>
-        </a>
-      </Button>
-      <Button size="lg" variant="outline" asChild className="h-auto min-h-12 rounded-3xl py-3 px-4 border-outline-variant">
-        <a href={RELEASES_PATH} download type="text/csv" className="inline-flex items-center justify-center gap-3">
-          <FileSpreadsheet className="h-5 w-5 shrink-0" aria-hidden="true" />
-          <span className="flex flex-col items-start leading-tight">
-            <span>Download releases (CSV)</span>
-            {releasesMeta ? <span className="text-xs font-normal mt-1 text-on-surface-variant">{releasesMeta}</span> : null}
           </span>
         </a>
       </Button>
@@ -186,11 +168,8 @@ function linkify(text) {
       out.push(<span key={'t' + last}>{linkifyPlain(text.slice(last, m.index))}</span>)
     }
     const href = m[2]
-    const localPath = [CSV_PATH, RELEASES_PATH].find((path) => href === SITE + path || href === path)
     out.push(
-      localPath ? (
-        <a key={'l' + m.index} href={localPath} download className="text-primary underline underline-offset-2 hover:no-underline break-all">{m[1]}</a>
-      ) : href.startsWith('http') ? (
+      href.startsWith('http') ? (
         <a key={'l' + m.index} href={href} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-all">{m[1]}</a>
       ) : (
         <span key={'l' + m.index}>{m[1]}</span>
@@ -253,10 +232,6 @@ const TOC = [
 
 export default function ReportPage() {
   const pdf = pdfInfo()
-  const csv = csvInfo()
-  const csvMeta = csv.size
-  const releases = csvInfo(RELEASES_PATH)
-  const releasesMeta = releases.size
   const pdfMeta = [pdf.pages ? pdf.pages + ' pages' : null, pdf.size ? 'PDF, ' + pdf.size : 'PDF'].filter(Boolean).join(', ')
 
   const jsonLd = {
@@ -289,20 +264,6 @@ export default function ReportPage() {
         encodingFormat: 'application/pdf',
         ...(pdf.bytes ? { contentSize: pdf.size } : {}),
       },
-      {
-        '@type': 'MediaObject',
-        name: 'State of Algo Trading in India 2027 broker matrix (CSV)',
-        contentUrl: SITE + CSV_PATH,
-        encodingFormat: 'text/csv',
-        ...(csv.bytes ? { contentSize: csv.size } : {}),
-      },
-      {
-        '@type': 'MediaObject',
-        name: 'State of Algo Trading in India 2027 product releases (CSV)',
-        contentUrl: SITE + RELEASES_PATH,
-        encodingFormat: 'text/csv',
-        ...(releases.bytes ? { contentSize: releases.size } : {}),
-      },
     ],
     additionalProperty: KEY_STATS.map(([value, label]) => ({
       '@type': 'PropertyValue',
@@ -310,45 +271,7 @@ export default function ReportPage() {
       value,
     })),
     associatedMedia: [
-      { '@type': 'MediaObject', contentUrl: SITE + RELEASES_PATH, encodingFormat: 'text/csv' },
       { '@type': 'MediaObject', contentUrl: SITE + PDF_PATH, encodingFormat: 'application/pdf' },
-      { '@type': 'MediaObject', contentUrl: SITE + CSV_PATH, encodingFormat: 'text/csv' },
-    ],
-    hasPart: [
-  {
-    '@type': 'Dataset',
-    creditText: CREDIT,
-        '@id': SITE + PAGE_PATH + '#broker-matrix',
-        name: 'State of Algo Trading in India 2027: Broker Matrix',
-        description: 'Comparison of APIs, WebSocket data, MCP servers, cloud platforms, command-line tools and AI agent skills across the top 150 NSE brokers by active clients.',
-        url: SITE + PAGE_PATH + '#broker-matrix',
-        creator: { '@type': 'Person', name: 'Rajandran R' },
-        datePublished: '2027-01-02',
-        distribution: [
-          {
-            '@type': 'DataDownload',
-            encodingFormat: 'text/csv',
-            contentUrl: SITE + CSV_PATH,
-            ...(csv.bytes ? { contentSize: csv.size } : {}),
-          },
-        ],
-      },
-      {
-        '@type': 'Dataset',
-        creditText: CREDIT,
-        '@id': SITE + PAGE_PATH + '#releases-data',
-        name: 'State of Algo Trading in India 2027: Product Releases',
-        description: 'Retail algo trading product releases by brokers and platforms from 2 October 2026 to 2 January 2027, with source URLs.',
-        url: SITE + PAGE_PATH + '#recent-releases',
-        creator: { '@type': 'Person', name: 'Rajandran R' },
-        datePublished: '2027-01-02',
-        distribution: [{
-          '@type': 'DataDownload',
-          encodingFormat: 'text/csv',
-          contentUrl: SITE + RELEASES_PATH,
-          ...(releases.bytes ? { contentSize: releases.size } : {}),
-        }],
-      },
     ],
   }
 
@@ -365,7 +288,7 @@ export default function ReportPage() {
         <p className="text-lg text-on-surface-variant max-w-2xl mx-auto">Retail Market, Platforms, Costs, MCPs and TAM</p>
         <p className="font-label text-label-md text-on-surface-variant mt-3">OpenAlgo (openalgo.in) | Data snapshot: 2 January 2027</p>
         <p className="text-sm text-on-surface-variant mt-2">Published by OpenAlgo Agentic Research Bots</p>
-        <DownloadButton pdfMeta={pdfMeta} csvMeta={csvMeta} releasesMeta={releasesMeta} className="mt-7" />
+        <DownloadButton pdfMeta={pdfMeta} className="mt-7" />
       </header>
 
       <Figure
@@ -541,7 +464,7 @@ export default function ReportPage() {
 
           <Figure name={IMG["chart_coverage_by_band"]} alt={"Broker API, WebSocket, MCP, cloud, CLI and OpenAlgo coverage by NSE broker rank band"} />
 
-          <p className="text-on-surface-variant leading-relaxed mb-4 break-words">{"Nine of the top 10 brokers offer a public retail API. Among the 73 brokers with a public or partner API, "}<B>{"7 brokers ship official AI agent skills"}</B>{", 5 have community skills only, and none were found for 61. "}<a href={CSV_PATH} download className="text-primary underline underline-offset-2 hover:no-underline break-words">{"Download the full broker matrix CSV"}</a>{", which lists all 150 brokers and the source URLs for each."}</p>
+          <p className="text-on-surface-variant leading-relaxed mb-4 break-words">{"Nine of the top 10 brokers offer a public retail API. Among the 73 brokers with a public or partner API, "}<B>{"7 brokers ship official AI agent skills"}</B>{", 5 have community skills only, and none were found for 61."}</p>
 
           <p className="text-on-surface-variant leading-relaxed mb-4 break-words"><B>{"Footnote on client shares:"}</B>{" The denominator is the 46,106,131 active clients of all 246 NSE brokers in dbbot's Nov 2026 dataset."}</p>
 
@@ -782,7 +705,7 @@ export default function ReportPage() {
             <><a href={"https://github.com/zanshash/nubra-options-backtest-claude-skills"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words"><B>{"Nubra"}</B></a>{" (rank 129): Community skill for options backtesting with the Nubra API."}</>,
           ]} />
 
-          <p className="text-on-surface-variant leading-relaxed mb-4 break-words">{"No broker-specific skill was found for the other 61 of the 73 brokers with a public or partner API. The remaining 77 of the 150 brokers, for which no public or partner API was found, were not individually checked. "}<a href={"https://docs.openalgo.in/skills"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words"><B>{"OpenAlgo"}</B></a>{" also publishes official agent skills; as a platform, it is counted separately. General multi-broker packs were not counted for each broker they support, and unrelated skills, such as Groww's web interface skills and Paytm's payment skills, were excluded. \"None found\" is not proof of absence. The full list and source URLs are in the "}<a href={CSV_PATH} download className="text-primary underline underline-offset-2 hover:no-underline break-words">{"broker matrix CSV"}</a>{"."}</p>
+          <p className="text-on-surface-variant leading-relaxed mb-4 break-words">{"No broker-specific skill was found for the other 61 of the 73 brokers with a public or partner API. The remaining 77 of the 150 brokers, for which no public or partner API was found, were not individually checked. "}<a href={"https://docs.openalgo.in/skills"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words"><B>{"OpenAlgo"}</B></a>{" also publishes official agent skills; as a platform, it is counted separately. General multi-broker packs were not counted for each broker they support, and unrelated skills, such as Groww's web interface skills and Paytm's payment skills, were excluded. \"None found\" is not proof of absence."}</p>
 
           <h3 className="scroll-mt-24 text-lg font-semibold text-on-surface mt-8 mb-4">{"The Open-Source Wave"}</h3>
 
@@ -810,8 +733,6 @@ export default function ReportPage() {
           <Figure name={IMG["12-release-timeline-1"]} alt={"Timeline of highlighted retail algo releases, October and November 2026"} />
 
           <Figure name={IMG["12-release-timeline-2"]} alt={"Timeline of highlighted retail algo releases, December 2026"} />
-
-          <p className="text-on-surface-variant leading-relaxed mb-4 break-words"><a href={RELEASES_PATH} download className="text-primary underline underline-offset-2 hover:no-underline break-words">{"Download product releases (CSV)"}</a></p>
 
         </Section>
 
@@ -971,8 +892,8 @@ export default function ReportPage() {
         <div className="rounded-xl ghost-border surface-low p-6 md:p-6 text-center">
           <FileText className="h-8 w-8 text-primary mx-auto mb-3" aria-hidden="true" />
           <p className="text-lg font-semibold text-on-surface mb-1">Get the full report</p>
-          <p className="text-on-surface-variant mb-5">The PDF has the complete research, charts and source list. The CSV files contain the full broker matrix for 150 brokers and the list of product releases.</p>
-          <DownloadButton pdfMeta={pdfMeta} csvMeta={csvMeta} releasesMeta={releasesMeta} />
+          <p className="text-on-surface-variant mb-5">The PDF has the complete research, charts and source list.</p>
+          <DownloadButton pdfMeta={pdfMeta} />
         </div>
       </article>
     </div>

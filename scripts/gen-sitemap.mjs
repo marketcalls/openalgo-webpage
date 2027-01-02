@@ -48,15 +48,6 @@ const REPORT_PDF = SITE + '/reports/state-of-algo-trading-india-2027.pdf'
 if (fs.existsSync(path.join(root, 'public', 'reports', 'state-of-algo-trading-india-2027.pdf')) && !existing.has(REPORT_PDF)) {
   existing.set(REPORT_PDF, { changefreq: 'monthly', priority: '0.5' })
 }
-const REPORT_CSV = SITE + '/reports/state-of-algo-trading-india-2027-broker-matrix.csv'
-if (fs.existsSync(path.join(root, 'public', 'reports', 'state-of-algo-trading-india-2027-broker-matrix.csv')) && !existing.has(REPORT_CSV)) {
-  existing.set(REPORT_CSV, { changefreq: 'monthly', priority: '0.5' })
-}
-const REPORT_RELEASES = SITE + '/reports/state-of-algo-trading-india-2027-releases.csv'
-if (fs.existsSync(path.join(root, 'public', 'reports', 'state-of-algo-trading-india-2027-releases.csv')) && !existing.has(REPORT_RELEASES)) {
-  existing.set(REPORT_RELEASES, { changefreq: 'monthly', priority: '0.5' })
-}
-
 // A shallow clone only knows its newest commits, so every git date in it is too
 // recent. There, keep the dates already in the file.
 const shallow = (() => {
