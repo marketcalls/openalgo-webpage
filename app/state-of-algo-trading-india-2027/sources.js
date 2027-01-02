@@ -1,7 +1,7 @@
-// Sources for the State of Algo Trading in India 2027 report, matching the 286 sources in the PDF (sources_pdf.py).
+// Sources for the State of Algo Trading in India 2027 report, matching the 298 sources in the PDF (sources_pdf.py).
 const sources = [
   {
-    "title": "Full source list (286)",
+    "title": "Full source list (298)",
     "blocks": [
       {
         "type": "list",
@@ -1149,6 +1149,54 @@ const sources = [
           {
             "n": 286,
             "text": "Myalgomate company profile. Publisher: Tracxn. Date: Checked 2 Jan 2027. https://tracxn.com/d/companies/myalgomate/__ViHZMLJEVfZ_0K5PnvYkLX7Qd0d9q7MqGZ1HIcvbHGw"
+          },
+          {
+            "n": 287,
+            "text": "Sensibull FY25 financials (Riskilla Software Technologies). Publisher: Inc42. Date: FY25; checked 2 Jan 2027. https://inc42.com/company/sensibull/financials/"
+          },
+          {
+            "n": 288,
+            "text": "Sensibull: revenue, funding and company profile. Publisher: Tracxn. Date: Checked 2 Jan 2027. https://tracxn.com/d/companies/sensibull/__GkZCFgiWMo-6jML1dgqQZFjZtD65JYNqTaXLaNb2Lew"
+          },
+          {
+            "n": 289,
+            "text": "Riskilla Software Technologies (Sensibull): legal entity revenue. Publisher: Tracxn. Date: FY25; checked 2 Jan 2027. https://tracxn.com/d/legal-entities/india/riskilla-software-technologies-private-limited/__5013gj2SyVJB3yBmsk8-xz6rOQCoYiG4ZCVXsHf4GDk"
+          },
+          {
+            "n": 290,
+            "text": "Quantsapp FY25 financials. Publisher: Inc42. Date: FY25; checked 2 Jan 2027. https://inc42.com/company/quantsapp/financials/"
+          },
+          {
+            "n": 291,
+            "text": "Quantsapp: revenue, funding and company profile. Publisher: Tracxn. Date: Checked 2 Jan 2027. https://tracxn.com/d/companies/quantsapp/__rtXsNmI16wqC2sDqttlFGKWBJOFMzjyDprucPMkh4h4"
+          },
+          {
+            "n": 292,
+            "text": "Options Scalping Private Limited (OI Pulse): legal entity revenue. Publisher: Tracxn. Date: FY25; checked 2 Jan 2027. https://tracxn.com/d/legal-entities/india/options-scalping-private-limited/__fX394nm_gEMWzPjTllEXOf8Esc6XSloBDlAjCyzM3kQ"
+          },
+          {
+            "n": 293,
+            "text": "Algomojo: web algo execution platform, features and pricing. Publisher: Algomojo (FinfoLab Technologies LLP). Date: Checked 2 Jan 2027. https://www.algomojo.com/"
+          },
+          {
+            "n": 294,
+            "text": "Algomojo FAQ: web-based algo strategy execution platform. Publisher: Algomojo docs. Date: Checked 2 Jan 2027. https://docs.algomojo.com/algomojo/faq"
+          },
+          {
+            "n": 295,
+            "text": "Algomojo release 1.0.3.7: static IP integration. Publisher: Algomojo docs. Date: 2026. https://docs.algomojo.com/releases/version-1.0.3.7-algomojo-integration-with-arrownect"
+          },
+          {
+            "n": 296,
+            "text": "FinfoLab: Algomojo as its algo execution product. Publisher: FinfoLab Technologies LLP. Date: Checked 2 Jan 2027. https://www.finfolab.com/"
+          },
+          {
+            "n": 297,
+            "text": "Definedge RZone: stock scanners and backtesting. Publisher: Definedge Securities. Date: Checked 2 Jan 2027. https://www.definedgesecurities.com/products/rzone/"
+          },
+          {
+            "n": 298,
+            "text": "Definedge RZone FAQ. Publisher: Definedge Securities. Date: Checked 2 Jan 2027. https://www.definedgesecurities.com/faqs/rzone/"
           }
         ]
       }
