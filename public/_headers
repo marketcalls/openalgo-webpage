@@ -7,13 +7,3 @@
   Content-Type: text/plain; charset=utf-8
 /server.sh
   Content-Type: text/plain; charset=utf-8
-
-# Serve the report's broker matrix as CSV and download it as a file.
-/reports/state-of-algo-trading-india-2027-broker-matrix.csv
-  Content-Type: text/csv; charset=utf-8
-  Content-Disposition: attachment; filename="state-of-algo-trading-india-2027-broker-matrix.csv"
-
-# Serve the report's product releases as CSV and download it as a file.
-/reports/state-of-algo-trading-india-2027-releases.csv
-  Content-Type: text/csv; charset=utf-8
-  Content-Disposition: attachment; filename="state-of-algo-trading-india-2027-releases.csv"

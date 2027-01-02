@@ -8,16 +8,12 @@ import path from 'node:path'
 //
 // Files to replace (keep the names):
 //   public/reports/state-of-algo-trading-india-2027.pdf
-//   public/reports/state-of-algo-trading-india-2027-broker-matrix.csv
-//   public/reports/state-of-algo-trading-india-2027-releases.csv
 //   public/assets/images/reports/2027/<name>.webp   (see IMAGES below)
 //   public/assets/og/state-of-algo-trading-india-2027.png   (1200x630 share card, optional)
 
 export const SITE = 'https://openalgo.in'
 export const PAGE_PATH = '/state-of-algo-trading-india-2027'
 export const PDF_PATH = '/reports/state-of-algo-trading-india-2027.pdf'
-export const CSV_PATH = '/reports/state-of-algo-trading-india-2027-broker-matrix.csv'
-export const RELEASES_PATH = '/reports/state-of-algo-trading-india-2027-releases.csv'
 export const OG_PATH = '/assets/og/state-of-algo-trading-india-2027.png'
 export const IMAGE_DIR = '/assets/images/reports/2027'
 
@@ -37,15 +33,6 @@ export function pdfInfo() {
     return { size: formatBytes(buf.length), bytes: buf.length, pages: pages || null }
   } catch {
     return { size: null, bytes: null, pages: null }
-  }
-}
-
-export function csvInfo(file = CSV_PATH) {
-  try {
-    const bytes = fs.statSync(path.join(PUBLIC, file)).size
-    return { size: formatBytes(bytes), bytes }
-  } catch {
-    return { size: null, bytes: null }
   }
 }
 

@@ -648,7 +648,7 @@ const sources = [
           },
           {
             "n": 161,
-            "text": "Retail algo product releases, 2 Oct 2026 to 2 Jan 2027: all X post URLs and other sources. Publisher: OpenAlgo Research. Date: 2 Jan 2027. [state-of-algo-trading-india-2027-releases.csv](/reports/state-of-algo-trading-india-2027-releases.csv)"
+            "text": "Retail algo product releases, 2 Oct 2026 to 2 Jan 2027: all X post URLs and other sources. Publisher: OpenAlgo Research. Date: 2 Jan 2027. Internal research data."
           },
           {
             "n": 162,
