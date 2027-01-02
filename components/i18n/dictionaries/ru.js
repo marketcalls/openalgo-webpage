@@ -16,7 +16,7 @@ const dict = {
   'nav.getStarted': 'Начать',
   'nav.language': 'Язык',
 
-  'footer.tagline': 'Открытая платформа для алготрейдинга - для всех',
+  'footer.tagline': "Полная торговая экосистема с открытым исходным кодом для всех",
   'footer.privacy': 'Политика конфиденциальности',
   'footer.licensing': "Лицензирование",
   'footer.copyright': 'Авторские права',

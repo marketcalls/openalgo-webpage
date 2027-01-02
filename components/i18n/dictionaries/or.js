@@ -16,7 +16,7 @@ const dict = {
   'nav.getStarted': 'ଆରମ୍ଭ କରନ୍ତୁ',
   'nav.language': 'ଭାଷା',
 
-  'footer.tagline': 'ସମସ୍ତଙ୍କ ପାଇଁ ଓପନ୍ ସୋର୍ସ ଆଲଗୋ ପ୍ଲାଟଫର୍ମ',
+  'footer.tagline': "ସମସ୍ତଙ୍କ ପାଇଁ ଓପନ୍ ସୋର୍ସ ସମ୍ପୂର୍ଣ୍ଣ ଟ୍ରେଡିଂ ଇକୋସିଷ୍ଟମ୍",
   'footer.privacy': 'ଗୋପନୀୟତା ନୀତି',
   'footer.licensing': "ଲାଇସେନ୍ସିଂ",
   'footer.copyright': 'କପିରାଇଟ୍',

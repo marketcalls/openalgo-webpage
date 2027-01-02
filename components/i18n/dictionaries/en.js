@@ -20,7 +20,7 @@ const en = {
   'nav.language': 'Language',
 
   // Footer
-  'footer.tagline': 'Open source algo platform for everyone',
+  'footer.tagline': "Open-source complete trading ecosystem for everyone",
   'footer.privacy': 'Privacy Policy',
   'footer.licensing': "Licensing",
   'footer.report2027': 'State of Algo Trading in India 2027',

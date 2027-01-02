@@ -18,7 +18,7 @@ const dict = {
   'nav.language': 'ഭാഷ',
 
   // Footer
-  'footer.tagline': 'എല്ലാവർക്കുമുള്ള ഓപ്പൺ സോഴ്സ് അൽഗോ പ്ലാറ്റ്ഫോം',
+  'footer.tagline': "എല്ലാവർക്കുമുള്ള ഓപ്പൺ സോഴ്സ് സമ്പൂർണ ട്രേഡിംഗ് ഇക്കോസിസ്റ്റം",
   'footer.privacy': 'സ്വകാര്യതാ നയം',
   'footer.licensing': "ലൈസൻസിംഗ്",
   'footer.copyright': 'പകർപ്പവകാശം',

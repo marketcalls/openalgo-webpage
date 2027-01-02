@@ -16,7 +16,7 @@ const dict = {
   'nav.getStarted': 'ابدأ الآن',
   'nav.language': 'اللغة',
 
-  'footer.tagline': 'منصة تداول خوارزمي مفتوحة المصدر للجميع',
+  'footer.tagline': "منظومة تداول متكاملة ومفتوحة المصدر للجميع",
   'footer.privacy': 'سياسة الخصوصية',
   'footer.licensing': "الترخيص",
   'footer.copyright': 'حقوق النشر',

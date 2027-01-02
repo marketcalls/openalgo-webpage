@@ -18,7 +18,7 @@ const dict = {
   'nav.language': 'భాష',
 
   // Footer
-  'footer.tagline': 'అందరి కోసం ఓపెన్ సోర్స్ అల్గో ప్లాట్‌ఫారమ్',
+  'footer.tagline': "అందరి కోసం ఓపెన్ సోర్స్ సంపూర్ణ ట్రేడింగ్ ఎకోసిస్టమ్",
   'footer.privacy': 'ప్రైవసీ పాలసీ',
   'footer.licensing': "లైసెన్సింగ్",
   'footer.copyright': 'కాపీరైట్',
