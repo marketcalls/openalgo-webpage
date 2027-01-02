@@ -97,16 +97,14 @@ function Bullets({ items, ordered }) {
 
 function DownloadButton({ pdfMeta, className = '' }) {
   return (
-    <div className={'flex flex-col md:flex-row md:flex-wrap items-stretch md:items-center justify-center gap-3 ' + className}>
-      <Button size="lg" asChild className="h-auto min-h-12 rounded-3xl py-3 px-4">
-        <a href={PDF_PATH} download className="inline-flex items-center justify-center gap-3">
-          <Download className="h-5 w-5 shrink-0" aria-hidden="true" />
-          <span className="flex flex-col items-start leading-tight">
-            <span className="text-base font-bold">Download PDF</span>
-            <span className="text-xs font-normal mt-1">{pdfMeta}</span>
-          </span>
+    <div className={'flex flex-col sm:flex-row sm:flex-wrap items-center justify-center gap-3 sm:gap-4 ' + className}>
+      <Button asChild size="lg">
+        <a href={PDF_PATH} download>
+          <Download className="mr-2 h-4 w-4" aria-hidden="true" />
+          Download PDF
         </a>
       </Button>
+      {pdfMeta ? <p className="text-sm text-on-surface-variant whitespace-nowrap">{pdfMeta}</p> : null}
     </div>
   )
 }
@@ -205,6 +203,13 @@ const KEY_STATS = [
   ]
 ]
 
+const BROKER_STATS = [
+  ['56', 'Broker-native algo offerings (50 active)'],
+  ['50', 'Active broker-native algo offerings'],
+  ['45', 'Brokers in the NSE top 150 with an active no-code or algo offering'],
+  ['281', 'Sources cited'],
+]
+
 const TOC = [
   ["headline-findings", "11 Headline Findings"],
   ["retail-base", "1. India's Retail Trading Base"],
@@ -214,7 +219,7 @@ const TOC = [
   ["broker-matrix", "Broker API coverage across the NSE top 150"],
   ["no-code", "5. No-Code Platforms and Open Source"],
   ["desktop", "5A. Desktop Algo Providers"],
-  ["broker-native", "5B. Broker-Native Algo Platforms (57 Offerings)"],
+  ["broker-native", "5B. Broker-Native Algo Platforms (56 Offerings)"],
   ["broker-infra", "5C. Broker Trading Infrastructure & New Platform Additions"],
   ["options", "5D. Options Trading Platforms (18 Platforms)"],
   ["crypto", "6. Crypto Platforms"],
@@ -232,7 +237,7 @@ const TOC = [
 
 export default function ReportPage() {
   const pdf = pdfInfo()
-  const pdfMeta = [pdf.pages ? pdf.pages + ' pages' : null, pdf.size ? 'PDF, ' + pdf.size : 'PDF'].filter(Boolean).join(', ')
+  const pdfMeta = [pdf.pages ? pdf.pages + ' pages' : null, pdf.size].filter(Boolean).join(', ')
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -265,7 +270,7 @@ export default function ReportPage() {
         ...(pdf.bytes ? { contentSize: pdf.size } : {}),
       },
     ],
-    additionalProperty: KEY_STATS.map(([value, label]) => ({
+    additionalProperty: [...KEY_STATS, ...BROKER_STATS].map(([value, label]) => ({
       '@type': 'PropertyValue',
       name: label,
       value,
@@ -326,7 +331,7 @@ export default function ReportPage() {
 
           <Bullets ordered items={[
             <><B>{"24.65 crore demat accounts"}</B>{" (CDSL + NSDL, Nov 2026), "}<B>{"4.95x"}</B>{" the 4.98 crore of Dec 2020. NSE active clients: "}<B>{"4.69 crore"}</B>{"."}</>,
-            <><B>{"87.5 lakh"}</B>{" individual F&O traders in FY26, down 17.6% from 106.2 lakh, yet "}<B>{"87.7%"}</B>{" lost money (Rs 91,685 crore in total)."}</>,
+            <><B>{"87.71 lakh"}</B>{" individual F&O traders market-wide in FY26, down 17.5% from 106.30 lakh, and 1.71x the 51.35 lakh in FY22. In SEBI's 15-broker sample of 78.60 lakh individuals, "}<B>{"87.7%"}</B>{" lost money (Rs 91,685 crore in total, averaging Rs 1.17 lakh per sampled trader)."}</>,
             <><B>{"Platform churn in 2026:"}</B>{" "}<B>{"Zerodha Streak shut down"}</B>{" at 4:00 PM on 10 Dec 2026 (apps, website and Kite tools). "}<B>{"Groww Cloud"}</B>{": discontinued Sep 2026, according only to a LinkedIn user post; no official notice found."}</>,
             <><B>{"20 effective NSE-empanelled algo vendors"}</B>{" on 1 Jan 2027 (22 listed, 2 revoked on 31 Dec 2026): 17 Final, 3 Provisional."}</>,
             <><B>{"19 official broker MCP servers"}</B>{" in the NSE top 150, "}<B>{"plus 5 community ones"}</B>{". Delta Exchange and Mudrex (crypto), OpenAlgo and Volrix Trade are counted separately. Zerodha added "}<B>{"Kite CLI"}</B>{" on 22 Dec 2026, a free tool for scripts and AI agents that "}<B>{"needs no static IP"}</B>{". "}<B>{"OpenAlgo"}</B>{" had 3,262 GitHub stars and 105 contributors on 2 Jan 2027."}</>,
@@ -359,7 +364,7 @@ export default function ReportPage() {
               ["CDSL + NSDL demat accounts", "4.98 cr (Dec 2020)", "24.65 cr (Nov 2026)", "4.95x"],
               ["NSE active clients", "1.60 cr (Dec 2020)", "4.69 cr (Nov 2026)", "2.93x"],
               ["NSE unique investors", "n/a", "14.0+ cr (Dec 2026)", "Crossed 14 cr on 17 Dec 2026"],
-              ["Individual F&O traders", "42.7 lakh (FY22)", "87.5 lakh (FY26)", "2.05x"],
+              ["Individual F&O traders (market-wide, SEBI Table 2)", "51.35 lakh (FY22)", "87.71 lakh (FY26)", "1.71x"],
               ["FIU-IND KYC crypto accounts", "3.93 cr (May 2026)", "~4.42 cr (Oct 2026, secondary)", "Up"],
             ]}
           />
@@ -368,11 +373,11 @@ export default function ReportPage() {
 
         <Section id="retail-fo" title={"2. Retail F&O: Fewer Traders, Still Heavy Losses"}>
 
-          <Figure name={IMG["fo"]} alt={"Chart of unique individual F&O traders from FY22 to FY26: traders fell 17.6% to 87.5 lakh in FY26, yet 87.7% lost money, with aggregate net losses of Rs 91,685 crore"} />
+          <Figure name={IMG["fo"]} alt={"Chart of market-wide individual F&O traders from FY22 to FY26: traders grew 1.71x from 51.35 lakh in FY22 to 87.71 lakh in FY26, falling 17.5% from FY25. In SEBI's 15-broker sample, 87.7% lost money in FY26, with aggregate net losses of Rs 91,685 crore"} />
 
           <Bullets items={[
-            <>{"Individual F&O traders fell from 106.2 lakh (FY25) to 87.5 lakh (FY26)."}</>,
-            <>{"87.7% lost money in FY26 (90.9% in FY25). Aggregate net loss: Rs 91,685 crore, averaging Rs 1.17 lakh per trader."}</>,
+            <>{"Market-wide, individual F&O traders fell from 106.30 lakh (FY25) to 87.71 lakh (FY26). They grew 1.71x from 51.35 lakh in FY22 (SEBI Table 2, actual counts)."}</>,
+            <>{"In SEBI's 15-broker sample of 78.60 lakh individuals, 87.7% lost money in FY26 (90.9% in FY25). The sample's aggregate net loss: Rs 91,685 crore, averaging Rs 1.17 lakh per sampled trader."}</>,
             <>{"Only 15% of 84.2 lakh individual NSE F&O traders had an algo-tagged order. SEBI says this overstates real algo use because broker auto square-offs carry algo tags."}</>,
           ]} />
 
@@ -464,7 +469,7 @@ export default function ReportPage() {
 
           <Figure name={IMG["chart_coverage_by_band"]} alt={"Broker API, WebSocket, MCP, cloud, CLI and OpenAlgo coverage by NSE broker rank band"} />
 
-          <p className="text-on-surface-variant leading-relaxed mb-4 break-words">{"Nine of the top 10 brokers offer a public retail API. Among the 73 brokers with a public or partner API, "}<B>{"7 brokers ship official AI agent skills"}</B>{", 5 have community skills only, and none were found for 61."}</p>
+          <p className="text-on-surface-variant leading-relaxed mb-4 break-words">{"Nine of the top 10 brokers offer a public retail API. Among the 73 brokers with a public or partner API, "}<B>{"7 brokers ship official AI agent skills"}</B>{", 5 have community skills only, and none were found for 61. The full broker matrix is summarised in the appendix tables of the "}<a href={PDF_PATH} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"PDF report"}</a>{"."}</p>
 
           <p className="text-on-surface-variant leading-relaxed mb-4 break-words"><B>{"Footnote on client shares:"}</B>{" The denominator is the 46,106,131 active clients of all 246 NSE brokers in dbbot's Nov 2026 dataset."}</p>
 
@@ -498,9 +503,9 @@ export default function ReportPage() {
 
         <Section id="desktop" title={"5A. Desktop Algo Providers"}>
 
-          <Figure name={IMG["13-desktop-algo-providers"]} alt={"Comparison of seven desktop algo trading providers"} />
+          <Figure name={IMG["13-desktop-algo-providers"]} alt={"Comparison of six desktop algo trading providers"} />
 
-          <p className="text-on-surface-variant leading-relaxed mb-4 break-words">{"We compared seven desktop trading terminals for Indian retail traders, checked on 2 Jan 2027. Volrix Trade is excluded because it is a self-hosted server application, not a desktop app. Stoxxo, TradeFlow and Quantower India are listed as closed because they are commercial products with no published open-source licence."}</p>
+          <p className="text-on-surface-variant leading-relaxed mb-4 break-words">{"We compared six desktop trading terminals for Indian retail traders, checked on 2 Jan 2027. Volrix Trade is excluded because it is a self-hosted server application, not a desktop app. Stoxxo, TradeFlow and Quantower India are listed as closed because they are commercial products with no published open-source licence."}</p>
 
           <Table
             head={["Desktop provider", "Operating system", "Licence", "Pricing"]}
@@ -508,7 +513,6 @@ export default function ReportPage() {
               ["Stoxxo", "Windows", "Closed", "Rs 750/month; 12-day free trial"],
               ["FYERS TradeFlow", "Windows", "Closed", "30-day free trial, then Rs 2,500 + GST/month"],
               ["OpenAlgo Desktop", "Windows 10/11 (x64, ARM64); macOS 13.3+ (Apple Silicon, Intel); Linux (x64, ARM64)", "Open source, AGPL-3.0", "Free"],
-              ["QuantGrid AlgoTrader", "Windows 10/11; macOS 13+ (Apple Silicon); Linux (x86-64)", "Open source, AGPL-3.0", "Rs 1,200 + GST per 30 days, per computer and broker account"],
               ["Vyuh", "Windows 10/11; macOS 13.3+ (Apple Silicon, Intel)", "Closed", "Rs 750 for 1 month; Rs 4,000 for 6 months; Rs 7,500 for 12 months"],
               ["Quantower India", "Windows 10/11", "Closed", "Free tier with 1 connection; Lite Rs 1,200/month; Advanced Rs 1,200 to Rs 3,000/month; paid plans + GST. One-week trial."],
               ["BlitzTrader", "Windows (installed app, .NET Framework 4.7.1)", "Closed", "Distributed through brokers; retail pricing not published"],
@@ -519,31 +523,28 @@ export default function ReportPage() {
             <><a href={"https://algobaba.com/"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words"><B>{"Stoxxo"}</B></a>{" (AlgoBaba). "}<B>{"Brokers:"}</B>{" 70+ brokers. "}<B>{"Key features:"}</B>{" Multi-leg options, time-based straddles, butterflies and iron condors; order slicing; risk management; multi-account trading; TradingView, Chartink and AmiBroker bridges. "}<B>{"Static IP:"}</B>{" Required for live orders through the user's broker API, according to TrueIP (third party); supports proxies. See "}<a href={"https://www.trueip.in/platforms/stoxxo-static-ip/"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"TrueIP"}</a>{". "}<B>{"Agent or MCP:"}</B>{" No AI agent or MCP support found. Includes a Telegram bot."}</>,
             <><a href={"https://fyers.in/products/tradeflow"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words"><B>{"FYERS TradeFlow"}</B></a>{" (Third-party app offered by FYERS). "}<B>{"Brokers:"}</B>{" FYERS only. "}<B>{"Key features:"}</B>{" No-code, semi-automated multi-leg options; up to 8 legs; rule-based entries, rolling and re-entry; basket P&L stop loss and target. "}<B>{"Static IP:"}</B>{" Not required for TradeFlow. FYERS' direct API still requires one for live orders. "}<B>{"Agent or MCP:"}</B>{" No AI agent or MCP support found."}</>,
             <><a href={"https://docs.openalgo.in/openalgo-desktop/openalgo-desktop"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words"><B>{"OpenAlgo Desktop"}</B></a>{" (OpenAlgo). "}<B>{"Brokers:"}</B>{" 40, including Delta Exchange and CoinDCX. "}<B>{"Key features:"}</B>{" Multi-leg options strategies; risk management with strategy stops and targets; Flow visual builder; sandbox paper trading; charts. "}<B>{"Static IP:"}</B>{" User-provided for live orders, under broker API rules. "}<B>{"Agent or MCP:"}</B>{" Built-in AI agent with order approval; built-in MCP server."}</>,
-            <><a href={"https://quantgrid.in/algotrader"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words"><B>{"QuantGrid AlgoTrader"}</B></a>{" (Tristack Technologies). "}<B>{"Brokers:"}</B>{" 5: Zerodha, Angel One, FYERS, Dhan, Upstox. "}<B>{"Key features:"}</B>{" Python strategies; visual Flow builder; multi-leg options with stop losses and targets; sandbox. "}<B>{"Static IP:"}</B>{" Required for live orders; dedicated static IP included in the licence. "}<B>{"Agent or MCP:"}</B>{" Optional AI assistant; local MCP server for Claude Desktop, Claude Code and Cursor."}</>,
             <><a href={"https://derivativesindicators.com/vyuh/"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words"><B>{"Vyuh"}</B></a>{" (Derivatives Indicators). "}<B>{"Brokers:"}</B>{" 31 brokers. "}<B>{"Key features:"}</B>{" Turns alerts into orders; up to 10 legs; exits on every leg; trailing stops; kill switch; paper trading. "}<B>{"Static IP:"}</B>{" Required for live API orders; paper trading works without one. "}<B>{"Agent or MCP:"}</B>{" Built-in AI assistant; connects to Claude Desktop, Claude Code and Cursor, with approval."}</>,
             <><a href={"https://quantower.in/pricing"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words"><B>{"Quantower India"}</B></a>{" (Quantower Technologies). "}<B>{"Brokers:"}</B>{" Multiple brokers through APIs, including Dhan, Zerodha, Upstox, FYERS, Angel One and XTS brokers such as RMoney. "}<B>{"Key features:"}</B>{" Multi-asset charts, order flow and market depth; free API for custom indicators and C# strategies; trading simulator. Does not supply ready-made strategies. "}<B>{"Static IP:"}</B>{" Required to execute trades. Every broker connection needs an API key, except Dhan. "}<B>{"Agent or MCP:"}</B>{" No AI agent or MCP support found on the Quantower India pages checked."}</>,
             <><a href={"https://symphonyfintech.com/blitz_retail_algo/"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words"><B>{"BlitzTrader"}</B></a>{" (Symphony Fintech, XTS). "}<B>{"Brokers:"}</B>{" Distributed through brokers; historically offered through brokers such as Finvasia. "}<B>{"Key features:"}</B>{" Installed Windows application built on Microsoft .NET Framework 4.7.1, not a web app. A BlitzTrader server application container hosts the strategies, with an OMS/RMS, market data server and a trading dashboard; custom strategies are C# DLLs; ready retail strategies (calendar spread, CSV/Excel call executor, AmiBroker automation, bracket order, candle breakout, multi-leg); execution algos (VWAP, TWAP, POV). "}<B>{"Pricing:"}</B>{" Distributed through brokers; retail pricing not published. "}<B>{"Static IP:"}</B>{" Not stated. "}<B>{"Agent or MCP:"}</B>{" No AI agent or MCP support found. "}<a href={"https://quantxpress.com/docs/Developer-Guide/blitztrader/introduction/sdk-architecture/"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"SDK docs"}</a>{"."}</>,
           ]} />
 
-          <p className="text-on-surface-variant leading-relaxed mb-4 break-words"><B>{"Desktop terminals trend:"}</B>{" Along with OpenAlgo Desktop and the self-hosted Volrix Trade, traders can now use third-party desktop apps offered by brokers. FYERS posted on "}<a href={"https://x.com/fyers1/status/2120545937005371653"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"X on 11 Nov 2026"}</a>{" about TradeFlow, a no-code Windows app for semi-automated multi-leg options trading, after first introducing the integration on "}<a href={"https://fyers.in/whats-new/introducing-tradeflow-integration-on-fyers"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"17 Oct 2026"}</a>{". TradeFlow supports straddles, strangles, spreads and up to 8 custom legs, with rule-based entries, rolling and re-entry. It connects through the FYERS API and needs no static IP. According to "}<a href={"https://fyers.in/products/tradeflow"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"FYERS"}</a>{" (checked 2 Jan 2027), FYERS users pay Rs 2,500 + GST a month after a 30-day free trial, 75% off the standard Rs 10,000 a month. OpenAlgo Desktop, QuantGrid AlgoTrader and Vyuh also offer an AI agent or assistant connection. Of these seven, only TradeFlow states that it needs no static IP."}</p>
+          <p className="text-on-surface-variant leading-relaxed mb-4 break-words"><B>{"Desktop terminals trend:"}</B>{" Along with OpenAlgo Desktop and the self-hosted Volrix Trade, traders can now use third-party desktop apps offered by brokers. FYERS posted on "}<a href={"https://x.com/fyers1/status/2120545937005371653"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"X on 11 Nov 2026"}</a>{" about TradeFlow, a no-code Windows app for semi-automated multi-leg options trading, after first introducing the integration on "}<a href={"https://fyers.in/whats-new/introducing-tradeflow-integration-on-fyers"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"17 Oct 2026"}</a>{". TradeFlow supports straddles, strangles, spreads and up to 8 custom legs, with rule-based entries, rolling and re-entry. It connects through the FYERS API and needs no static IP. According to "}<a href={"https://fyers.in/products/tradeflow"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"FYERS"}</a>{" (checked 2 Jan 2027), FYERS users pay Rs 2,500 + GST a month after a 30-day free trial, 75% off the standard Rs 10,000 a month. OpenAlgo Desktop and Vyuh also offer an AI agent or assistant connection. Of these six, only TradeFlow states that it needs no static IP."}</p>
 
           <p className="text-on-surface-variant leading-relaxed mb-4 break-words">{"Quantower India was formed in 2020 as a joint venture between Quantower LLC and IQN Data Solutions ("}<a href={"https://site.quantower.in/blog/quantower-announces-an-indian-venture"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"Quantower"}</a>{"). It connects through broker APIs and says it has no official arrangement with the brokers listed; every connection needs a broker API key except Dhan ("}<a href={"https://quantower.in/feature-matrix.html"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"feature matrix"}</a>{"). "}<a href={"https://rmoneyindia.com/support/rmoney-platforms/connect-quantower-rmoney-demat-account/"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"RMoney documents an XTS connection"}</a>{"."}</p>
 
-          <h3 id="openalgo-desktop-releases" className="scroll-mt-24 text-lg font-semibold text-on-surface mt-8 mb-4">{"OpenAlgo Desktop releases"}</h3>
+          <h3 id="openalgo-desktop-releases" className="scroll-mt-24 text-lg font-semibold text-on-surface mt-8 mb-4">{"OpenAlgo Desktop"}</h3>
 
-          <p className="text-on-surface-variant leading-relaxed mb-4 break-words"><a href={"https://docs.openalgo.in/openalgo-desktop/openalgo-desktop"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words"><B>{"OpenAlgo Desktop"}</B></a>{" is open source under AGPL-3.0 and built with Rust and Tauri 2. Its current version is "}<B>{"v1.0.16"}</B>{", released on 31 Dec 2026. Since that release, the Mac build for Apple Silicon and Intel has been signed and notarized; the Windows installers are not code-signed. macOS 13.3 or later has been required since v1.0.15, and v1.0.14 added the ability to run on a Linux server."}</p>
-
-          <p className="text-on-surface-variant leading-relaxed mb-4 break-words">{"GitHub lists "}<B>{"17 releases"}</B>{", dated in IST during 2026: "}<a href={"https://openalgo.in/download"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.0"}</a>{" 23 Oct; "}<a href={"https://openalgo.in/download"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.1"}</a>{" 23 Oct; "}<a href={"https://openalgo.in/download"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.2"}</a>{" 24 Oct; "}<a href={"https://openalgo.in/download"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.3"}</a>{" 27 Oct; "}<a href={"https://openalgo.in/download"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.4"}</a>{" 29 Oct; "}<a href={"https://openalgo.in/download"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.5"}</a>{" 31 Oct; "}<a href={"https://openalgo.in/download"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.6"}</a>{" 8 Nov; "}<a href={"https://openalgo.in/download"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.7"}</a>{" 10 Nov; "}<a href={"https://openalgo.in/download"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.8"}</a>{" 13 Nov; "}<a href={"https://openalgo.in/download"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.9"}</a>{" 18 Nov; "}<a href={"https://openalgo.in/download"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.10"}</a>{" 27 Nov; "}<a href={"https://openalgo.in/download"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.11"}</a>{" 7 Dec; "}<a href={"https://openalgo.in/download"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.12"}</a>{" 9 Dec; "}<a href={"https://openalgo.in/download"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.13"}</a>{" 18 Dec; "}<a href={"https://openalgo.in/download"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.14"}</a>{" 23 Dec; "}<a href={"https://openalgo.in/download"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.15"}</a>{" 26 Dec; "}<a href={"https://openalgo.in/download"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"v1.0.16"}</a>{" 31 Dec."}</p>
+          <p className="text-on-surface-variant leading-relaxed mb-4 break-words"><a href={"https://docs.openalgo.in/openalgo-desktop/openalgo-desktop"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words"><B>{"OpenAlgo Desktop"}</B></a>{" is a free, open-source desktop app under AGPL-3.0 for Windows, macOS and Linux, built with Rust and Tauri 2, and its current version is v1.0.16, released on 31 Dec 2026."}</p>
 
         </Section>
 
-        <Section id="broker-native" title={"5B. Broker-Native Algo Platforms (57 Offerings)"}>
+        <Section id="broker-native" title={"5B. Broker-Native Algo Platforms (56 Offerings)"}>
 
-          <p className="text-on-surface-variant leading-relaxed mb-4 break-words">{"We mapped "}<B>{"57 broker-native algo offerings"}</B>{" across Indian brokers (including Firstock and Arrow outside the NSE top 150): "}<B>{"51 active"}</B>{", "}<B>{"3 shut down"}</B>{" (Groww Cloud on 2 Sep 2026 via LinkedIn/Groww Support reply, and Streak at Zerodha and inside Angel One on 10 Dec 2026), "}<B>{"2 coming or launching soon"}</B>{" (Arrow, Navia Algo), and "}<B>{"1 at RFP stage"}</B>{" (SBI Securities). Active offerings span no-code builders (FYERS Automate, Definedge Algostra, Kotak Neo Strategy Bot, Alice Blue 1LyAlgos, Firstock Algos launched 7 Oct 2026, Lemonn Smart Invest, TradeSmart SmartAlgo), strategy marketplaces (Upstox Algoverse, Flattrade Qubit, 5paisa AlgoSpace, Motilal Oswal STRATX, IIFL Capital Algo Marketplace, HDFC Securities White Box Algos powered by AlgoBulls, Zebu Algo, mastertrust mtAlgoZ), and hosted Python clouds (Dhan Cloud, ICICI Direct Spring, Nubra Cloud)."}</p>
+          <p className="text-on-surface-variant leading-relaxed mb-4 break-words">{"We mapped "}<B>{"56 broker-native algo offerings"}</B>{" across Indian brokers (including Firstock and Arrow outside the NSE top 150): "}<B>{"50 active"}</B>{", "}<B>{"3 shut down"}</B>{" (Groww Cloud on 2 Sep 2026 via LinkedIn/Groww Support reply, and Streak at Zerodha and inside Angel One on 10 Dec 2026), "}<B>{"2 coming or launching soon"}</B>{" (Arrow, Navia Algo), and "}<B>{"1 at RFP stage"}</B>{" (SBI Securities). Active offerings span no-code builders (FYERS Automate, Definedge Algostra, Kotak Neo Strategy Bot, Alice Blue 1LyAlgos, Firstock Algos launched 7 Oct 2026, Lemonn Smart Invest, TradeSmart SmartAlgo), strategy marketplaces (Upstox Algoverse, Flattrade Qubit, 5paisa AlgoSpace, Motilal Oswal STRATX, IIFL Capital Algo Marketplace, HDFC Securities White Box Algos powered by AlgoBulls, Zebu Algo, mastertrust mtAlgoZ), and hosted Python clouds (Dhan Cloud, ICICI Direct Spring, Nubra Cloud)."}</p>
 
           <p className="text-on-surface-variant leading-relaxed mb-4 break-words"><B>{"TradeSmart SmartAlgo (#89):"}</B>{" "}<a href={"https://tradesmartonline.in/platforms/smart-algo/"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"TradeSmart SmartAlgo"}</a>{" is a web-based, no-code platform with AI-assisted strategy creation (describe your idea), TradingView alert automation, 40+ ready-made strategies, an options platform with multi-leg payoff analytics, Practice Mode (paper trading) and live deployment, plus entry, exit and risk rules. Users do not need to set up a VPS, static IP or servers. Currently there are no platform charges. SmartAlgo trades have zero brokerage for 1 year, excluding MA/AP-referred clients and unlimited plans; statutory charges apply."}</p>
 
-          <p className="text-on-surface-variant leading-relaxed mb-4 break-words">{"A sweep of the official websites of all 150 brokers in the NSE top 150 (2 Jan 2027) found "}<B>{"46 of 150 brokers"}</B>{" with an active no-code or algo offering. The sweep added 26 offerings to this list: 22 at brokers not previously listed, plus 4 extra products at brokers already listed (Dhan Algos, 5paisa partner pages, mastertrust mtQuant, Globe Capital AI Algo)."}</p>
+          <p className="text-on-surface-variant leading-relaxed mb-4 break-words">{"A sweep of the official websites of all 150 brokers in the NSE top 150 (2 Jan 2027) found "}<B>{"45 of 150 brokers"}</B>{" with an active no-code or algo offering. The sweep added 25 offerings to this list: 21 at brokers not previously listed, plus 4 extra products at brokers already listed (Dhan Algos, 5paisa partner pages, mastertrust mtQuant, Globe Capital AI Algo)."}</p>
 
           <Table
             head={["Broker", "Platform", "Type", "Powered by", "Pricing", "Status"]}
@@ -573,7 +574,6 @@ export default function ReportPage() {
               ["#117 Mansukh (Moneysukh)", <><a href={"https://www.moneysukh.com/Quantman"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"Trade Radar, FoxTrader, Quantman, AlgoBulls"}</a></>, "Partner algo tools", "Partners", "Not published", "Active"],
               ["#123 ProStocks (Sunlight Broking)", <><a href={"https://www.prostocks.com/fox-trader.html"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"FoxTrader"}</a></>, "Desktop strategy automation, no code", "FoxTrader (partner)", "Paid subscription; 7-day trial", "Active"],
               ["#131 RMoney (Raghunandan Capital)", <><a href={"https://rmoneyindia.com/marketplace/"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"TradeTron, AlgoTest, Market Maya, Stoxxo"}</a></>, "Partner marketplace", "Partners", "Not published", "Active"],
-              ["#137 India Advantage", <><a href={"https://indiaadvantage.co.in/algo-trading"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"Algofox"}</a></>, "No-code automation, TradingView/Chartink", "Algofox (partner)", "Not published", "Active"],
             ]}
           />
 
@@ -705,7 +705,7 @@ export default function ReportPage() {
             <><a href={"https://github.com/zanshash/nubra-options-backtest-claude-skills"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words"><B>{"Nubra"}</B></a>{" (rank 129): Community skill for options backtesting with the Nubra API."}</>,
           ]} />
 
-          <p className="text-on-surface-variant leading-relaxed mb-4 break-words">{"No broker-specific skill was found for the other 61 of the 73 brokers with a public or partner API. The remaining 77 of the 150 brokers, for which no public or partner API was found, were not individually checked. "}<a href={"https://docs.openalgo.in/skills"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words"><B>{"OpenAlgo"}</B></a>{" also publishes official agent skills; as a platform, it is counted separately. General multi-broker packs were not counted for each broker they support, and unrelated skills, such as Groww's web interface skills and Paytm's payment skills, were excluded. \"None found\" is not proof of absence."}</p>
+          <p className="text-on-surface-variant leading-relaxed mb-4 break-words">{"No broker-specific skill was found for the other 61 of the 73 brokers with a public or partner API. The remaining 77 of the 150 brokers, for which no public or partner API was found, were not individually checked. "}<a href={"https://docs.openalgo.in/skills"} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words"><B>{"OpenAlgo"}</B></a>{" also publishes official agent skills; as a platform, it is counted separately. General multi-broker packs were not counted for each broker they support, and unrelated skills, such as Groww's web interface skills and Paytm's payment skills, were excluded. \"None found\" is not proof of absence. The results are summarised in Appendix A of the "}<a href={PDF_PATH} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:no-underline break-words">{"PDF report"}</a>{"."}</p>
 
           <h3 className="scroll-mt-24 text-lg font-semibold text-on-surface mt-8 mb-4">{"The Open-Source Wave"}</h3>
 

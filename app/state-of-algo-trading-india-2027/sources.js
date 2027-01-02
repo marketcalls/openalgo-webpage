@@ -1,7 +1,7 @@
-// Sources for the State of Algo Trading in India 2027 report, matching the 283 sources in the PDF (sources_pdf.py).
+// Sources for the State of Algo Trading in India 2027 report, matching the 281 sources in the PDF (sources_pdf.py).
 const sources = [
   {
-    "title": "Full source list (283)",
+    "title": "Full source list (281)",
     "blocks": [
       {
         "type": "list",
@@ -648,7 +648,7 @@ const sources = [
           },
           {
             "n": 161,
-            "text": "Retail algo product releases, 2 Oct 2026 to 2 Jan 2027: all X post URLs and other sources. Publisher: OpenAlgo Research. Date: 2 Jan 2027. Internal research data."
+            "text": "Retail algo product releases, 2 Oct 2026 to 2 Jan 2027: official X posts and other sources. Publisher: OpenAlgo Research. Date: 2 Jan 2027. Compiled from official company announcements and X posts."
           },
           {
             "n": 162,
@@ -676,466 +676,458 @@ const sources = [
           },
           {
             "n": 168,
-            "text": "QuantGrid AlgoTrader: desktop trading platform. Publisher: Tristack Technologies. Date: Checked 2 Jan 2027. https://quantgrid.in/algotrader"
-          },
-          {
-            "n": 169,
             "text": "Vyuh: desktop trading platform. Publisher: Derivatives Indicators. Date: Checked 2 Jan 2027. https://derivativesindicators.com/vyuh/"
           },
           {
-            "n": 170,
+            "n": 169,
             "text": "Quantower India: desktop trading platform. Publisher: Quantower Technologies. Date: Checked 2 Jan 2027. https://quantower.in/pricing"
           },
           {
-            "n": 171,
+            "n": 170,
             "text": "Stoxxo desktop trading bridge (Windows). Publisher: 5paisa. Date: Checked 2 Jan 2027. https://www.5paisa.com/trading-partners/stoxxo"
           },
           {
-            "n": 172,
+            "n": 171,
             "text": "Stoxxo static IP requirements. Publisher: TrueIP (third party). Date: Checked 2 Jan 2027. https://www.trueip.in/platforms/stoxxo-static-ip/"
           },
           {
-            "n": 173,
+            "n": 172,
             "text": "OpenAlgo Desktop releases, v1.0.0 to v1.0.16. Publisher: OpenAlgo on GitHub. Date: Checked 2 Jan 2027. https://openalgo.in/download"
           },
           {
-            "n": 174,
+            "n": 173,
             "text": "OpenAlgo Desktop v1.0.16: signed and notarized Mac build. Publisher: OpenAlgo on GitHub. Date: Checked 2 Jan 2027. https://openalgo.in/download"
           },
           {
-            "n": 175,
+            "n": 174,
             "text": "Vyuh pricing. Publisher: Derivatives Indicators. Date: Checked 2 Jan 2027. https://derivativesindicators.com/pricing/"
           },
           {
-            "n": 176,
+            "n": 175,
             "text": "Quantower India feature matrix. Publisher: Quantower India. Date: Checked 2 Jan 2027. https://quantower.in/feature-matrix.html"
           },
           {
-            "n": 177,
+            "n": 176,
             "text": "Quantower India FAQ: trial and operating systems. Publisher: Quantower India. Date: Checked 2 Jan 2027. https://quantower.in/faq"
           },
           {
-            "n": 178,
+            "n": 177,
             "text": "Quantower India connections. Publisher: Quantower India. Date: Checked 2 Jan 2027. https://quantower.in/connections"
           },
           {
-            "n": 179,
+            "n": 178,
             "text": "Quantower announces an Indian venture. Publisher: Quantower India. Date: Checked 2 Jan 2027. https://site.quantower.in/blog/quantower-announces-an-indian-venture"
           },
           {
-            "n": 180,
+            "n": 179,
             "text": "Connect Quantower with RMoney. Publisher: RMoney. Date: Checked 2 Jan 2027. https://rmoneyindia.com/support/rmoney-platforms/connect-quantower-rmoney-demat-account/"
           },
           {
-            "n": 181,
+            "n": 180,
             "text": "Groww: community AI agent skills. Publisher: Community on GitHub. Date: Checked 2 Jan 2027. https://github.com/Shubham1992/groww-skill"
           },
           {
-            "n": 182,
+            "n": 181,
             "text": "Angel One: community AI agent skills. Publisher: Community on GitHub. Date: Checked 2 Jan 2027. https://github.com/santosh1664/Angle-agent-skills"
           },
           {
-            "n": 183,
+            "n": 182,
             "text": "Zerodha: official AI agent skills. Publisher: Zerodha. Date: Checked 2 Jan 2027. https://github.com/zerodha/kite-cli/blob/main/skills/kite/SKILL.md"
           },
           {
-            "n": 184,
+            "n": 183,
             "text": "Upstox: official AI agent skills. Publisher: Upstox. Date: Checked 2 Jan 2027. https://github.com/upstox/upstox-skills"
           },
           {
-            "n": 185,
+            "n": 184,
             "text": "Dhan: official AI agent skills. Publisher: Dhan. Date: Checked 2 Jan 2027. https://github.com/dhan-oss/dhanhq-skills"
           },
           {
-            "n": 186,
+            "n": 185,
             "text": "INDmoney: community AI agent skills. Publisher: Community on GitHub. Date: Checked 2 Jan 2027. https://github.com/vinodganesan/INDmoney-skill"
           },
           {
-            "n": 187,
+            "n": 186,
             "text": "FYERS: official AI agent skills. Publisher: FYERS. Date: Checked 2 Jan 2027. https://fyers.in/api-docs/ai/skills/"
           },
           {
-            "n": 188,
+            "n": 187,
             "text": "Shoonya: community AI agent skills. Publisher: Community on GitHub. Date: Checked 2 Jan 2027. https://github.com/adityaa-k/shoonya-finvasia-skill"
           },
           {
-            "n": 189,
+            "n": 188,
             "text": "Pocketful: official AI agent skills. Publisher: Pocketful. Date: Checked 2 Jan 2027. https://github.com/pocketful-tech/pocketful-cli/blob/production/SKILL.md"
           },
           {
-            "n": 190,
+            "n": 189,
             "text": "Rupeezy: official AI agent skills. Publisher: Rupeezy. Date: Checked 2 Jan 2027. https://github.com/RupeezyTech/algo_ai_skill"
           },
           {
-            "n": 191,
+            "n": 190,
             "text": "Smifs: official AI agent skills. Publisher: Smifs. Date: Checked 2 Jan 2027. https://smifsgq.smifs.com/"
           },
           {
-            "n": 192,
+            "n": 191,
             "text": "Nubra: community AI agent skills. Publisher: Community on GitHub. Date: Checked 2 Jan 2027. https://github.com/zanshash/nubra-options-backtest-claude-skills"
           },
           {
-            "n": 193,
+            "n": 192,
             "text": "OpenAlgo official AI agent skills. Publisher: OpenAlgo on GitHub. Date: Checked 2 Jan 2027. https://docs.openalgo.in/skills"
           },
           {
-            "n": 194,
+            "n": 193,
             "text": "FYERS agent skills repository. Publisher: FYERS on GitHub. Date: Checked 2 Jan 2027. https://github.com/FyersTech/fyers-skills"
           },
           {
-            "n": 195,
+            "n": 194,
             "text": "Upstox agent skills documentation. Publisher: Upstox. Date: Checked 2 Jan 2027. https://upstox.com/developer/api-documentation/agent-skills/"
           },
           {
-            "n": 196,
+            "n": 195,
             "text": "Pocketful CLI. Publisher: Pocketful on GitHub. Date: Checked 2 Jan 2027. https://github.com/pocketful-tech/pocketful-cli"
           },
           {
-            "n": 197,
+            "n": 196,
             "text": "QuantPower official platform, features and pricing. Publisher: QuantPower (Wisdom Tree Ventures). Date: Checked 2 Jan 2027. https://quantpower.tech/pricing"
           },
           {
-            "n": 198,
+            "n": 197,
             "text": "StockMock options backtesting and analytics (manual orders only). Publisher: StockMock. Date: Checked 2 Jan 2027. https://www.stockmock.in/"
           },
           {
-            "n": 199,
+            "n": 198,
             "text": "StockMock vs AlgoTest (manual execution and terms). Publisher: StockMock. Date: Checked 2 Jan 2027. https://www.stockmock.in/articles/stockmock-vs-algotest.html"
           },
           {
-            "n": 200,
+            "n": 199,
             "text": "Mirrorpip crypto copy trading and automation. Publisher: Mirrorpip. Date: Checked 2 Jan 2027. https://www.mirrorpip.com/"
           },
           {
-            "n": 201,
+            "n": 200,
             "text": "Mirrorpip FAQ (free plans, non-custodial copy trading). Publisher: Mirrorpip Docs. Date: Checked 2 Jan 2027. https://docs.mirrorpip.com/support/faq"
           },
           {
-            "n": 202,
+            "n": 201,
             "text": "Vecktor AI strategy engine for Indian crypto derivatives. Publisher: Vecktor (Kirubakaran Rajendran). Date: Checked 2 Jan 2027. https://vecktor.in/"
           },
           {
-            "n": 203,
+            "n": 202,
             "text": "CryptoBot no-code crypto backtesting and plans. Publisher: Simply Algo Fintech (maker of QuantMan). Date: Checked 2 Jan 2027. https://www.cryptobot.in/policy"
           },
           {
-            "n": 204,
+            "n": 203,
             "text": "Tradomate Newsroom (SEBI stockbroker registration INZ000339735). Publisher: Tradomate. Date: 30 Nov 2026. https://tradomate.one/newsroom/"
           },
           {
-            "n": 205,
+            "n": 204,
             "text": "Tradomate raises $2.5M seed round to build broking business. Publisher: Inc42. Date: 26 Dec 2026. https://inc42.com/buzz/tradomate-raises-2-5-mn-to-build-broking-business/"
           },
           {
-            "n": 206,
+            "n": 205,
             "text": "Tradomate gets SEBI stockbroker licence for AI trading platform. Publisher: Moneycontrol. Date: Dec 2026. https://www.moneycontrol.com/news/business/markets/tradomate-gets-sebi-stockbroker-licence-to-expand-ai-based-trading-platform-14111742.html"
           },
           {
-            "n": 207,
+            "n": 206,
             "text": "Arrow (iRage) trading API and infrastructure. Publisher: Arrow / iRage. Date: Checked 2 Jan 2027. https://arrow.trade/"
           },
           {
-            "n": 208,
+            "n": 207,
             "text": "Groww Charts in-house charting launch. Publisher: Groww. Date: Aug 2025. https://groww.in/updates/groww-charts"
           },
           {
-            "n": 209,
+            "n": 208,
             "text": "Groww GR-1 AI investing assistant. Publisher: Groww. Date: 23 Oct 2026. https://groww.in/updates/gr-1-ai-investing-assistant-groww"
           },
           {
-            "n": 210,
+            "n": 209,
             "text": "Dhan TradingCharts homegrown charting. Publisher: Dhan / Raise. Date: Nov 2026. https://tradingcharts.co/"
           },
           {
-            "n": 211,
+            "n": 210,
             "text": "Introducing fuzz (AskFuzz) on Dhan DEXT T3. Publisher: Dhan. Date: 29 Dec 2026. https://dhan.co/blog/feature-updates/introducing-fuzz-on-dext-t3/"
           },
           {
-            "n": 212,
+            "n": 211,
             "text": "Sahi Charts in-house charting engine. Publisher: Sahi. Date: Checked 2 Jan 2027. https://www.sahi.com/products/charts"
           },
           {
-            "n": 213,
+            "n": 212,
             "text": "Sahi Kyro AI assistant FAQ. Publisher: Sahi. Date: Checked 2 Jan 2027. https://www.sahi.com/faq/kyro/what-is-kyro"
           },
           {
-            "n": 214,
+            "n": 213,
             "text": "FYERS Smart Charts and product recap (Nov 2026). Publisher: FYERS. Date: Nov 2026. https://fyers.in/community/t/fyers-product-recap-november-2026/25616"
           },
           {
-            "n": 215,
+            "n": 214,
             "text": "FYERS Intelligent Assistant (FIA) overview. Publisher: FYERS. Date: Checked 2 Jan 2027. https://fyers.in/product-guide/fyers-ai/fia-overview"
           },
           {
-            "n": 216,
+            "n": 215,
             "text": "Photon by Pocketful in-house charting engine. Publisher: Pocketful. Date: 30 Nov 2026. https://photon.pocketful.in/"
           },
           {
-            "n": 217,
+            "n": 216,
             "text": "INDmoney mIND AI assistant updates. Publisher: INDmoney. Date: Feb 2026. https://www.indmoney.com/blog/updates/10-new-updates-on-indmoney"
           },
           {
-            "n": 218,
+            "n": 217,
             "text": "OpenAlgo Charts open-source charting library (Apache-2.0). Publisher: OpenAlgo on GitHub. Date: 24 Nov 2026. https://openalgo.in/charts"
           },
           {
-            "n": 219,
+            "n": 218,
             "text": "OpenScript free interactive course. Publisher: OpenAlgo Learn. Date: Checked 2 Jan 2027. https://openalgo.in/learn/openscript"
           },
           {
-            "n": 220,
+            "n": 219,
             "text": "OpenScript v1 language reference. Publisher: OpenAlgo. Date: Checked 2 Jan 2027. https://www.openalgo.in/script/reference/v1"
           },
           {
-            "n": 221,
+            "n": 220,
             "text": "AlgoTest AI (Signals AI, Agent 920, AlgoTest MCP). Publisher: AlgoTest Docs. Date: Checked 2 Jan 2027. https://docs.algotest.in/AI/"
           },
           {
-            "n": 222,
+            "n": 221,
             "text": "AlgoTest Virtual Execution Environment (VEE) static IP. Publisher: AlgoTest Docs. Date: Checked 2 Jan 2027. https://docs.algotest.in/Virtual-Execution-Environment/"
           },
           {
-            "n": 223,
+            "n": 222,
             "text": "Tradetron AI Assistant MCP documentation (Live Offline only). Publisher: Tradetron. Date: 17 Nov 2026. https://mcp.tradetron.tech/docs"
           },
           {
-            "n": 224,
+            "n": 223,
             "text": "uTrade Algos pricing and uTrade Intelligence credits. Publisher: uTrade Algos. Date: Checked 2 Jan 2027. https://www.utradealgos.com/pricing"
           },
           {
-            "n": 225,
+            "n": 224,
             "text": "OpenAlgo Options & Portfolio Suite (web and desktop tools). Publisher: OpenAlgo Docs. Date: Checked 2 Jan 2027. https://docs.openalgo.in/analytics-and-options-tools"
           },
           {
-            "n": 226,
+            "n": 225,
             "text": "OpenAlgo Strategy Builder release. Publisher: OpenAlgo on GitHub. Date: Checked 2 Jan 2027. https://docs.openalgo.in/analytics-and-options-tools"
           },
           {
-            "n": 227,
+            "n": 226,
             "text": "OpenAlgo Flow visual automation editor. Publisher: OpenAlgo Docs. Date: Checked 2 Jan 2027. https://docs.openalgo.in/flow-editor/flow-editor"
           },
           {
-            "n": 228,
+            "n": 227,
             "text": "Sensibull options platform (free for Zerodha users, Rainmatter-backed). Publisher: Zerodha / Sensibull. Date: Checked 2 Jan 2027. https://zerodha.com/z-connect/featured/sensibull-is-now-free-for-all-our-customers"
           },
           {
-            "n": 229,
+            "n": 228,
             "text": "NxtOption by IOURING (HDFC SKY, Axis Direct, Groww). Publisher: IOURING / NxtOption. Date: Checked 2 Jan 2027. https://nxtoption.com/"
           },
           {
-            "n": 230,
+            "n": 229,
             "text": "Hedgewall options analytics (analytics only). Publisher: Hedgewall. Date: Checked 2 Jan 2027. https://hedgewall.in/"
           },
           {
-            "n": 231,
+            "n": 230,
             "text": "Opstra options analytics and strategy builder. Publisher: Definedge. Date: Checked 2 Jan 2027. https://opstra.definedge.com/"
           },
           {
-            "n": 232,
+            "n": 231,
             "text": "Quantsapp options analytics and execution. Publisher: Quantsapp. Date: Checked 2 Jan 2027. https://www.quantsapp.com/"
           },
           {
-            "n": 233,
+            "n": 232,
             "text": "InstaOptions by Simply Algo Fintech. Publisher: Simply Algo Fintech. Date: Checked 2 Jan 2027. https://www.instaoptions.in/"
           },
           {
-            "n": 234,
+            "n": 233,
             "text": "Stolo options trading platform. Publisher: Stolo. Date: Checked 2 Jan 2027. https://stolo.in/"
           },
           {
-            "n": 235,
+            "n": 234,
             "text": "FNOTrader options analytics and automation. Publisher: FNOTrader. Date: Checked 2 Jan 2027. https://fnotrader.com/"
           },
           {
-            "n": 236,
+            "n": 235,
             "text": "Dhan Options Trader. Publisher: Dhan. Date: Checked 2 Jan 2027. https://dhan.co/options-trader/"
           },
           {
-            "n": 237,
+            "n": 236,
             "text": "FYERS Options Analytics & Strategy Builder. Publisher: FYERS. Date: Checked 2 Jan 2027. https://fyers.in/"
           },
           {
-            "n": 238,
+            "n": 237,
             "text": "TradeSmart SmartAlgo no-code algo and options platform. Publisher: TradeSmart. Date: Checked 2 Jan 2027. https://tradesmartonline.in/platforms/smart-algo/"
           },
           {
-            "n": 239,
+            "n": 238,
             "text": "FYERS Prime plans: monthly and annual subscription. Publisher: FYERS. Date: Checked 2 Jan 2027. https://fyers.in/product-guide/fyers-prime/prime-plans"
           },
           {
-            "n": 240,
+            "n": 239,
             "text": "Dhan API subscription plans: Trading API, Data API and Pro Traders API. Publisher: Dhan Support. Date: Checked 2 Jan 2027. https://dhan.co/support/platforms/dhanhq-api/what-are-the-available-api-subscription-plans-and-how-can-i-subscribe-to-them/"
           },
           {
-            "n": 241,
+            "n": 240,
             "text": "Upstox Plus advanced trading features. Publisher: Upstox. Date: Checked 2 Jan 2027. https://upstox.com/plus/"
           },
           {
-            "n": 242,
+            "n": 241,
             "text": "Upstox Plus plan terms and conditions. Publisher: Upstox. Date: Checked 2 Jan 2027. https://upstox.com/files/terms-and-condition/plus-pack.pdf"
           },
           {
-            "n": 243,
+            "n": 242,
             "text": "Does the brokerage plan change with Upstox Plus?. Publisher: Upstox Help Center. Date: Checked 2 Jan 2027. https://upstox.com/help-center/does-the-brokerage-plan-change-with-upstox-plus-264072/"
           },
           {
-            "n": 244,
+            "n": 243,
             "text": "Aagman AI trading desk. Publisher: Aagman (Koti Labs). Date: Checked 2 Jan 2027. https://www.aagman.ai/"
           },
           {
-            "n": 245,
+            "n": 244,
             "text": "Aagman terms and conditions. Publisher: Aagman (Koti Labs). Date: Checked 2 Jan 2027. https://www.aagman.ai/terms"
           },
           {
-            "n": 246,
+            "n": 245,
             "text": "Aagman risk disclosure. Publisher: Aagman (Koti Labs). Date: Checked 2 Jan 2027. https://www.aagman.ai/risk-disclosure"
           },
           {
-            "n": 247,
+            "n": 246,
             "text": "Aagman deploy: brokers and order routing. Publisher: Aagman (Koti Labs). Date: Checked 2 Jan 2027. https://www.aagman.ai/deploy"
           },
           {
-            "n": 248,
+            "n": 247,
             "text": "Dhan Dhan Algos: broker no-code or algo offering. Publisher: Dhan. Date: Checked 2 Jan 2027. https://algos.dhan.co/"
           },
           {
-            "n": 249,
+            "n": 248,
             "text": "Sharekhan Algo Solutions: AlgoScalp; Greek Software; AmiBroker bridge: broker no-code or algo offering. Publisher: Sharekhan. Date: Checked 2 Jan 2027. https://www.sharekhan.com/algo-solutions"
           },
           {
-            "n": 250,
+            "n": 249,
             "text": "Axis Securities Greeksoft Algorithmic Trading Strategies: broker no-code or algo offering. Publisher: Axis Securities. Date: Checked 2 Jan 2027. https://simplehai.axisdirect.in/markets/greeksoft"
           },
           {
-            "n": 251,
+            "n": 250,
             "text": "5paisa API Market Place partners: Stoxxo, Algocrabs, Modern Algos, Algobazar: broker no-code or algo offering. Publisher: 5paisa. Date: Checked 2 Jan 2027. https://www.5paisa.com/trading-partners/stoxxo"
           },
           {
-            "n": 252,
+            "n": 251,
             "text": "5paisa API Market Place partners: Stoxxo, Algocrabs, Modern Algos, Algobazar: broker no-code or algo offering. Publisher: 5paisa. Date: Checked 2 Jan 2027. https://www.5paisa.com/trusted-partners/algocrabs"
           },
           {
-            "n": 253,
+            "n": 252,
             "text": "5paisa API Market Place partners: Stoxxo, Algocrabs, Modern Algos, Algobazar: broker no-code or algo offering. Publisher: 5paisa. Date: Checked 2 Jan 2027. https://www.5paisa.com/trusted-partners/modernalgos"
           },
           {
-            "n": 254,
+            "n": 253,
             "text": "5paisa API Market Place partners: Stoxxo, Algocrabs, Modern Algos, Algobazar: broker no-code or algo offering. Publisher: 5paisa. Date: Checked 2 Jan 2027. https://www.5paisa.com/trading-partners/algobazar"
           },
           {
-            "n": 255,
+            "n": 254,
             "text": "m.Stock (Mirae Asset) Cirrus.trade: broker no-code or algo offering. Publisher: m.Stock. Date: Checked 2 Jan 2027. https://www.mstock.com/articles/how-to-use-a-mstock-demat-account-for-algo-trading-using-cirrus-trade"
           },
           {
-            "n": 256,
+            "n": 255,
             "text": "Jainam Broking AlgoTrendz: broker no-code or algo offering. Publisher: Jainam Broking. Date: Checked 2 Jan 2027. https://www.jainam.in/product/algotrendz"
           },
           {
-            "n": 257,
+            "n": 256,
             "text": "Finvasia (Shoonya) Supported platforms: Quantiply, AlgoTest, Quantman: broker no-code or algo offering. Publisher: Finvasia. Date: Checked 2 Jan 2027. https://shoonya.com/algo-trading"
           },
           {
-            "n": 258,
+            "n": 257,
             "text": "Bajaj Broking AlgoTrade: broker no-code or algo offering. Publisher: Bajaj Broking. Date: Checked 2 Jan 2027. https://www.bajajbroking.in/algo-trading"
           },
           {
-            "n": 259,
+            "n": 258,
             "text": "mastertrust (Master Capital) mtQuant: broker no-code or algo offering. Publisher: mastertrust. Date: Checked 2 Jan 2027. https://mastertrust.co.in/mtquant"
           },
           {
-            "n": 260,
+            "n": 259,
             "text": "Indiabulls Securities IB Algo: broker no-code or algo offering. Publisher: Indiabulls Securities. Date: Checked 2 Jan 2027. https://www.indiabullssecurities.com/ib-algo"
           },
           {
-            "n": 261,
+            "n": 260,
             "text": "Arihant Capital ArihantPlus Algo Trading: broker no-code or algo offering. Publisher: Arihant Capital. Date: Checked 2 Jan 2027. https://www.arihantplus.com/algotrading"
           },
           {
-            "n": 262,
+            "n": 261,
             "text": "Bonanza Portfolio (Bigul) Bigul Algos / Bigul Quant Algo: broker no-code or algo offering. Publisher: Bonanza Portfolio. Date: Checked 2 Jan 2027. https://bigul.co/bigul-algos"
           },
           {
-            "n": 263,
+            "n": 262,
             "text": "Bonanza Portfolio (Bigul) Bigul Algos / Bigul Quant Algo: broker no-code or algo offering. Publisher: Bonanza Portfolio. Date: Checked 2 Jan 2027. https://bigul.co/quant-algo-strategies"
           },
           {
-            "n": 264,
+            "n": 263,
             "text": "Globe Capital AI Algo: broker no-code or algo offering. Publisher: Globe Capital. Date: Checked 2 Jan 2027. https://globecapital.com/ai-algo-platform/"
           },
           {
-            "n": 265,
+            "n": 264,
             "text": "Swastika Investmart Live algo strategies: broker no-code or algo offering. Publisher: Swastika Investmart. Date: Checked 2 Jan 2027. https://www.swastika.co.in/algo-trading"
           },
           {
-            "n": 266,
+            "n": 265,
             "text": "Goodwill GIGA Algo: broker no-code or algo offering. Publisher: Goodwill. Date: Checked 2 Jan 2027. https://gigaalgo.gwcindia.in/"
           },
           {
-            "n": 267,
+            "n": 266,
             "text": "ANS Pvt Ltd Greeksoft Algo Platform; Symphony XTS: broker no-code or algo offering. Publisher: ANS Pvt Ltd. Date: Checked 2 Jan 2027. https://ansplshares.com/algo-trading/"
           },
           {
-            "n": 268,
+            "n": 267,
             "text": "Navia Markets Navia Algo: broker no-code or algo offering. Publisher: Navia Markets. Date: Checked 2 Jan 2027. https://navia.co.in/algo-trading"
           },
           {
-            "n": 269,
+            "n": 268,
             "text": "Acumen Capital Modern Algos (partner link): broker no-code or algo offering. Publisher: Acumen Capital. Date: Checked 2 Jan 2027. https://acumengroup.in/best-algo-trading-platform/"
           },
           {
-            "n": 270,
+            "n": 269,
             "text": "Pocketful Cirrus: broker no-code or algo offering. Publisher: Pocketful. Date: Checked 2 Jan 2027. https://cirrus.pocketful.in/"
           },
           {
-            "n": 271,
+            "n": 270,
             "text": "Enrich ORCA Algo: broker no-code or algo offering. Publisher: Enrich. Date: Checked 2 Jan 2027. https://enrichmoney.in/algo-strategy"
           },
           {
-            "n": 272,
+            "n": 271,
             "text": "Indira Securities Fox Trader: broker no-code or algo offering. Publisher: Indira Securities. Date: Checked 2 Jan 2027. https://www.indiratrade.com/fox-trader"
           },
           {
-            "n": 273,
+            "n": 272,
             "text": "Share India uTrade Algos: broker no-code or algo offering. Publisher: Share India. Date: Checked 2 Jan 2027. https://www.shareindia.com/algo-trading"
           },
           {
-            "n": 274,
+            "n": 273,
             "text": "Mansukh (Moneysukh) Trade Radar, FoxTrader, Quantman, AlgoBulls: broker no-code or algo offering. Publisher: Mansukh. Date: Checked 2 Jan 2027. https://www.moneysukh.com/Quantman"
           },
           {
-            "n": 275,
+            "n": 274,
             "text": "Mansukh (Moneysukh) Trade Radar, FoxTrader, Quantman, AlgoBulls: broker no-code or algo offering. Publisher: Mansukh. Date: Checked 2 Jan 2027. https://learn.moneysukh.com/top-features-of-algo-trading-in-traderadar/"
           },
           {
-            "n": 276,
+            "n": 275,
             "text": "ProStocks (Sunlight Broking) FoxTrader: broker no-code or algo offering. Publisher: ProStocks. Date: Checked 2 Jan 2027. https://www.prostocks.com/fox-trader.html"
           },
           {
-            "n": 277,
+            "n": 276,
             "text": "RMoney (Raghunandan Capital) TradeTron, AlgoTest, Market Maya, Stoxxo: broker no-code or algo offering. Publisher: RMoney. Date: Checked 2 Jan 2027. https://rmoneyindia.com/marketplace/"
           },
           {
-            "n": 278,
-            "text": "India Advantage Algofox: broker no-code or algo offering. Publisher: India Advantage. Date: Checked 2 Jan 2027. https://indiaadvantage.co.in/algo-trading"
-          },
-          {
-            "n": 279,
+            "n": 277,
             "text": "Univest TradeZapp (described on a Univest blog; product page unavailable). Publisher: Univest. Date: Checked 2 Jan 2027. https://univest.in/blogs/best-algo-trading-platform-india"
           },
           {
-            "n": 280,
+            "n": 278,
             "text": "BlitzTrader Retail Algo: ready strategies. Publisher: Symphony Fintech. Date: Checked 2 Jan 2027. https://symphonyfintech.com/blitz_retail_algo/"
           },
           {
-            "n": 281,
+            "n": 279,
             "text": "BlitzTrader .NET SDK architecture. Publisher: QuantXpress. Date: Checked 2 Jan 2027. https://quantxpress.com/docs/Developer-Guide/blitztrader/introduction/sdk-architecture/"
           },
           {
-            "n": 282,
+            "n": 280,
             "text": "Symphony products and APIs. Publisher: Symphony Fintech. Date: Checked 2 Jan 2027. https://symphonyfintech.com/product-api-inner/"
           },
           {
-            "n": 283,
+            "n": 281,
             "text": "BlitzTrader product page. Publisher: QuantXpress. Date: Checked 2 Jan 2027. https://www.quantxpress.com/products/blitztrader"
           }
         ]
