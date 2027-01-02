@@ -6,7 +6,7 @@ import { SITE, PAGE_PATH, PDF_PATH, OG_PATH, pdfInfo, imageInfo } from './report
 
 const TITLE = 'State of Algo Trading in India 2027: Retail Market, Platforms, Costs, MCPs and TAM'
 const DESCRIPTION =
-  'OpenAlgo research report on retail algo trading in India in 2027: demat growth, SEBI F&O losses, NSE empanelled vendors, broker APIs, crypto fees, MCPs, monthly costs and retail TAM. Free PDF.'
+  'OpenAlgo research report on retail algo trading in India in 2027 across 36 platforms: demat growth, SEBI F&O losses, NSE empanelled vendors, broker APIs, crypto fees, MCPs, monthly costs and retail TAM. Free PDF.'
 
 export const metadata = {
   title: { absolute: 'State of Algo Trading in India 2027 | OpenAlgo Research Report' },
@@ -196,6 +196,7 @@ export default function ReportPage() {
         <h1 className="text-display-md mb-4 text-on-surface">State of Algo Trading in India 2027</h1>
         <p className="text-lg text-on-surface-variant max-w-2xl mx-auto">Retail Market, Platforms, Costs, MCPs and TAM</p>
         <p className="font-label text-label-md text-on-surface-variant mt-3">OpenAlgo (openalgo.in) | Data snapshot: 2 January 2027</p>
+        <p className="text-sm text-on-surface-variant mt-2">Published by OpenAlgo in collaboration with Marketcalls Agentic Bots</p>
         <DownloadButton pdfMeta={pdfMeta} className="mt-7" />
       </header>
 
@@ -214,8 +215,8 @@ export default function ReportPage() {
 
       <dl className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-12">
         {[
+          ['36', 'Platforms reviewed (27 stock and 9 crypto)'],
           ['24.65 Cr', 'Demat accounts (Nov 2026), 4.95x since Dec 2020'],
-          ['20', 'Effective NSE-empanelled algo vendors (1 Jan 2027)'],
           ['11', 'Official broker and crypto MCP servers'],
           ['Rs 1,448 Cr', 'Estimated retail TAM per year (approx.)'],
         ].map(([v, l]) => (
@@ -328,6 +329,7 @@ export default function ReportPage() {
             <><B>Tradetron</B> (Provisional): Starter Rs 300, Retail Rs 1,200, Retail+ Rs 2,500 per month, before GST.</>,
             <><B>AlgoTest</B> (Provisional): credits Rs 499 to Rs 14,999; Signals Rs 1,599 per 30 days + GST.</>,
             <><B>QuantMan</B> (Final): Basic Rs 1,300, Premium Rs 3,300 per month + GST. <B>Quantiply</B> (Final): Rs 250 to Rs 2,000 per month, GST included. <B>uTrade Algos</B>: Rs 99 to Rs 4,999 per month + GST.</>,
+            <><B>Volrix Trade</B> (new open-source contender): free, Apache 2.0, self-hosted with Docker Compose. Python strategies, paper trading on live prices, multi-account execution, kill switch and a built-in MCP server. Brokers: Zerodha, Angel One, Upstox, FYERS, 5paisa, Kotak Neo, Nubra, Arrow, Pocketful and Delta Exchange India, plus Paper. Backtesting is pointed to the separate volrix.ai research product (Free Rs 0; Pro Rs 999/month). GitHub: 14 stars, 7 forks; latest release v0.1.4 (2 Jan 2027).</>,
             <><B>Streak</B>: closed 10 Dec 2026.</>,
           ]} />
         </Section>
@@ -363,11 +365,12 @@ export default function ReportPage() {
             <><B>OpenAlgo ranks #4 at 64,423</B>, ahead of Upstox (63,220) and Dhan (58,296).</>,
             'delta-rest-client leads Indian crypto SDKs at 13,701.',
           ]} />
-          <Figure name={IMG.mcp} alt="Agentic readiness scorecard of official broker and crypto MCP servers in India as of Jan 2027, listing MCP status, transport and order execution for each platform" />
+          <Figure name={IMG.mcp} alt="Agentic readiness scorecard of official broker and crypto MCP servers in India as of Jan 2027, including OpenAlgo and Volrix Trade, listing MCP status, transport and order execution for each platform" />
           <Bullets items={[
             'Kite MCP is free; orders ask for confirmation by default, but GTT and alert changes sit outside that guard.',
             'Upstox MCP and Kotak Neo MCP are read-only. Upstox order placement uses its separate upstox-skill.',
             'Delta MCP is read-only unless real-funds trading is enabled and never withdraws. Mudrex write actions need confirmation.',
+            <><B>Volrix Trade</B> ships a built-in MCP server on the user&apos;s own install (localhost:8080/api/mcp, bearer token). Assistants can read the desk and act only with confirmation. It is an open-source platform MCP, not a broker MCP, so it is not counted in the 11 official broker and exchange MCPs.</>,
             'No official MCP found for Angel One, ICICI Breeze, Shoonya or CoinDCX. "None found" is not proof of absence.',
           ]} />
         </Section>
@@ -417,6 +420,7 @@ export default function ReportPage() {
               ['CoinDCX', '2.33 cr users, OpenAlgo plugin', '0.50% spot fee; no official MCP'],
               ['Pi42', '20 orders/s, TV webhooks', 'No spot'],
               ['Mudrex', 'Official MCP', 'No sandbox'],
+              ['Volrix Trade', 'Free Apache 2.0 self-hosted desk; 10 brokers incl. Delta Exchange; paper trading; built-in MCP with confirmation', 'Very new (repo created 21 Dec 2026, v0.1.x, 14 GitHub stars); no backtesting inside Trade (volrix.ai is separate); user runs Docker server and static IP'],
             ]}
           />
         </Section>

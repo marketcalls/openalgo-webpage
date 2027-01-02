@@ -205,6 +205,27 @@ const sources = [
         "text": "ZebPay Pricing & API Services: https://zebpay.com/in/features/pricing and https://zebpay.com/in/api-services-for-spot-and-futures"
       }
     ]
+  },
+  {
+    "title": "Volrix (added 2 Jan 2027)",
+    "items": [
+      {
+        "n": 46,
+        "text": "Volrix Trade product site, \"Give your AI agent a trading desk\" (checked 2 Jan 2027): https://volrix.trade"
+      },
+      {
+        "n": 47,
+        "text": "Volrix Trade GitHub repository, README and Apache 2.0 LICENSE, volrixqt/volrix-trade (created 21 Dec 2026; 14 stars and 7 forks on 2 Jan 2027): https://github.com/volrixqt/volrix-trade"
+      },
+      {
+        "n": 48,
+        "text": "Volrix Trade releases, v0.1.0 (21 Dec 2026) to v0.1.4 (published 1 Jan 2027 23:01 UTC, 2 Jan 2027 04:31 IST): https://github.com/volrixqt/volrix-trade/releases"
+      },
+      {
+        "n": 49,
+        "text": "Volrix (volrix.ai) plans and pricing, research, simulation and MCP backtesting product (checked 2 Jan 2027): https://volrix.ai/pricing/"
+      }
+    ]
   }
 ]
 
